@@ -1,0 +1,43 @@
+# Testing status and known problems
+
+Back to the [front page](README.md).
+
+## Testing status
+
+Finished: every patch rebuilds its target byte for byte from my own dump, from a second independent decrypt, and from copies with the file header scrambled. The patched game boots all four titles (Inazuma Eleven 1, 2, and 3 Ogre and Spark) to English menus in Azahar. The HOME Menu banner, icon and Manual are English inside the patched file (I checked the file, not HOME itself).
+
+Not tried yet: a real 3DS, and dumps from any console but mine. Until a tester reports back, it's tested on Azahar only. If you try it on a console, please tell me your 3DS model, its firmware version and whether you installed the update. The encrypted hashes on the [hashes page](HASHES.md) come from one console, so if you're one of the first to try it, please also tell me your encrypted base CIA's SHA-256, whether it matches or not.
+
+Routes 2 and 3 are new in this build and were tried on Azahar only, with both English and Japanese voices, and on Route 3 with both the no-update and the update pack. If you use one of them, please tell me which one, your console and how it went. A report from a real 3DS is the most useful thing you can send.
+
+If you hit a crash, garbled text or a line that doesn't fit its box, I'd like to hear about it. A screenshot and where in the game it happened is plenty.
+
+## Please check these if you get there
+
+I don't have saves that far in, a second console or a real 3DS, so I haven't seen these. If you get there, please tell me how they look:
+
+- Later Inazuma Eleven 1: a match with a goal shout, half time, the second half or extra time, the Items rows and Play Records.
+- Later Inazuma Eleven 2: the training result labels and the Friends page.
+- Inazuma Eleven 3 (Ogre and Spark) past the first chapter: the team screens, the pre-match team intros, Substitution, Continue after a lost match, a team of 11 or more players, the Spark Premium Link screen and the Spark Extras.
+- A save from the unpatched Japanese game, on any of the three: whether the first screen after Continue shows the English place name and Task line.
+- Inazuma Eleven 3 Bomber: it shares its files with Spark and its title and opening are in English, but nobody has played further on it yet.
+- Inazuma Eleven 2 Blizzard: it shares its files with Firestorm and its opening is in English, but nobody has played further on it yet.
+- The Ogre Info, Records and Album pages.
+- The names on the match screen in the bigger font, especially letter pairs like "co", "as" and "ea". They should sit close without touching.
+- Anything over local wireless with a second console: hosting, joining, trading, team plates on linked screens and the result screens, in all three games.
+- StreetPass.
+- A real 3DS: whether all three games boot, whether the HOME Menu banner and HOME Manual look right, and the team names and Objective line before an Inazuma Eleven 2 match.
+
+## Known problems
+
+- In Inazuma Eleven 1 and 2, names longer than about six letters get cut short on the VS plate before a duel.
+- On Inazuma Eleven 2 field screens, a few letter pairs in the name boxes run into each other.
+- A few words in the small font have a slightly loose gap between two letters.
+- A few small Inazuma Eleven 2 menu labels (in formation, team edit and the exit menu) may still be Japanese.
+- The name-entry keyboard in Inazuma Eleven 3 has no accent key yet.
+- On Inazuma Eleven 2's Special Moves screen, the name in the box between the arrows can lose the right edge of its last letter when the name is eight letters long, so Bookworm can look like Bookworn. I haven't seen that one in the game yet. A name like Edmonds can also show as Edmond in the same box. If you see either, a screenshot helps.
+- On Inazuma Eleven 3, a few long names are shortened to fit, like "Stonew'l".
+- Routes 2 and 3: I haven't seen the HOME Menu banner or HOME Manual in English on these routes, and I don't expect them to change. Use Route 1 if you want them.
+- Route 3: the English title in HOME's Data Management only appears for extra data created after you install the pack.
+- Routes 2 and 3: I couldn't judge the voices, only the screen.
+- Route 1: I checked the English HOME banner, icon and Manual inside the patched game file, but I haven't seen them in HOME on a real 3DS. If yours looks wrong, tell me what you see.
