@@ -1,8 +1,8 @@
-# Inazuma Eleven 1, 2, 3!! English patch (3DS), tester build 1
+# Inazuma Eleven 1, 2, 3!! English patch (3DS), tester build 2
 
 An unofficial English patch for the Japanese 3DS compilation that has Inazuma Eleven 1, 2 and 3!! (the Ogre and Spark versions of the third game) in one title. The English is British, and I've tried to match the official English releases wherever they exist. This download has no game data in it, only patches.
 
-This is the first build I'm handing to testers. It's been tested on the Azahar emulator only, so real 3DS reports are wanted. Problems and screenshots go to the [Issues page](https://github.com/Akoi89/ie123-3ds-english-patch/issues).
+This is the second build I'm handing to testers. It fixes new games of Inazuma Eleven 1 and 3 getting stuck before the first text box in build 1, so if you have build 1, redo your route with these files. Your saves carry over. It's been tested on the Azahar emulator only, so real 3DS reports are wanted. Problems and screenshots go to the [Issues page](https://github.com/Akoi89/ie123-3ds-english-patch/issues).
 
 ## What you need
 
@@ -52,7 +52,7 @@ Full walkthroughs, with the commands, are in the [install guide](INSTALL.md).
 2. Remove any Luma game-patching folder for this game from the SD card.
 3. On a 3DS, back up your save with Checkpoint first.
 4. Azahar: File, Install CIA. 3DS: open FBI and choose Install CIA, over the game you already have.
-5. Start the game from its normal icon. The game select screen comes first and always says Ver.1.1, with or without the patch, so don't go by that. Pick a game: its title screen should be in English (New Game, Continue). On a 3DS you can also check in FBI: in Titles, highlight the update entry (Title ID 0004000E000BB800), and its version on the top screen should now say 1104 (1.5.0).
+5. Start the game from its normal icon. The game select screen comes first and should say `Test  2` in the bottom right corner. If it still says Ver.1.1, the update didn't apply. Pick a game: its title screen should be in English (New Game, Continue). On a 3DS you can also check in FBI: in Titles, highlight the update entry (Title ID 0004000E000BB800), and its version on the top screen should now say 1104 (1.5.0).
 6. If the menus are still Japanese, the update entry is missing, or its version still says 1088 (1.4.0), the patch didn't apply. Tell me on the [Issues page](https://github.com/Akoi89/ie123-3ds-english-patch/issues) which route you used, which device (for example New 3DS, Old 3DS, 2DS or Azahar), and what FBI or Azahar said at the end of the install.
 
 **Route 3, Luma pack** ([full steps](INSTALL.md#route-3-luma-pack))
@@ -78,6 +78,7 @@ If something goes wrong, see [Troubleshooting](TROUBLESHOOTING.md).
 - On Inazuma Eleven 2 field screens, a few letter pairs in the name boxes run into each other, and a few words in the small font have a slightly loose gap between two letters.
 - A few small Inazuma Eleven 2 menu labels may still be Japanese.
 - The name-entry keyboard in Inazuma Eleven 3 has no accent key yet.
+- If you continue a save from the unpatched Japanese Inazuma Eleven 1 or 3, the place name and Task line start in Japanese and switch to English as you play.
 - On Routes 2 and 3 I expect the HOME banner and Manual to stay Japanese, though I haven't seen HOME on them. I could only check the screens there, so I haven't heard the voices on those routes yet.
 
 The full list, and what I'd like testers to look at, is on the [testing page](TESTING.md). Sizes and hashes for every file are on the [hashes page](HASHES.md).

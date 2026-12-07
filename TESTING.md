@@ -19,7 +19,7 @@ I don't have saves that far in, a second console or a real 3DS, so I haven't see
 - Later Inazuma Eleven 1: a match with a goal shout, half time, the second half or extra time, the Items rows and Play Records.
 - Later Inazuma Eleven 2: the training result labels and the Friends page.
 - Inazuma Eleven 3 (Ogre and Spark) past the first chapter: the team screens, the pre-match team intros, Substitution, Continue after a lost match, a team of 11 or more players, the Spark Premium Link screen and the Spark Extras.
-- A save from the unpatched Japanese game, on any of the three: whether the first screen after Continue shows the English place name and Task line.
+- A save from the unpatched Japanese Inazuma Eleven 2: whether the first screen after Continue shows the English place name and Task line. In Inazuma Eleven 1 and 3 they start in Japanese (see Known problems).
 - Inazuma Eleven 3 Bomber: it shares its files with Spark and its title and opening are in English, but nobody has played further on it yet.
 - Inazuma Eleven 2 Blizzard: it shares its files with Firestorm and its opening is in English, but nobody has played further on it yet.
 - The Ogre Info, Records and Album pages.
@@ -35,6 +35,7 @@ I don't have saves that far in, a second console or a real 3DS, so I haven't see
 - A few words in the small font have a slightly loose gap between two letters.
 - A few small Inazuma Eleven 2 menu labels (in formation, team edit and the exit menu) may still be Japanese.
 - The name-entry keyboard in Inazuma Eleven 3 has no accent key yet.
+- If you continue a save from the unpatched Japanese Inazuma Eleven 1 or 3, the place name in the top left and the Task line start in Japanese. The place name switches to English when you move to another area, and the Task line when the story gives you a new objective, which can take a while. If you save before then, the Japanese stays in the save and clears the same way later. New games and saves made with the patch aren't affected, and Inazuma Eleven 2 isn't either.
 - On Inazuma Eleven 2's Special Moves screen, the name in the box between the arrows can lose the right edge of its last letter when the name is eight letters long, so Bookworm can look like Bookworn. I haven't seen that one in the game yet. A name like Edmonds can also show as Edmond in the same box. If you see either, a screenshot helps.
 - On Inazuma Eleven 3, a few long names are shortened to fit, like "Stonew'l".
 - Routes 2 and 3: I haven't seen the HOME Menu banner or HOME Manual in English on these routes, and I don't expect them to change. Use Route 1 if you want them.
