@@ -32,11 +32,10 @@ The files are on the [Releases page](https://github.com/Akoi89/ie123-3ds-english
 | Route | English voices | Japanese voices |
 |---|---|---|
 | 2. Install-over update | `IE123_EN_update_v1.5.0.7z` | `IE123_EN_update_v1.5.0_jpvoices.7z` |
-| 3. Luma pack, v1.4.0 update installed | `IE123_EN_luma_with_update.zip` | `IE123_EN_luma_with_update_jpvoices.zip` |
-| 3. Luma pack, no update installed | `IE123_EN_luma_base.zip` | `IE123_EN_luma_base_jpvoices.zip` |
+| 3. Luma pack | `IE123_EN_luma_with_update.zip` | `IE123_EN_luma_with_update_jpvoices.zip` |
 | 1. Patch your dump (you need both files) | `IE123_EN_base.xdelta` and `IE123_EN_update.xdelta` | `IE123_EN_base_jpvoices.xdelta` and `IE123_EN_update_jpvoices.xdelta` |
 
-Not sure whether the update is installed? Open FBI and check whether the game has an update listed. The two Luma packs are built for different game code, so the wrong one won't work properly.
+Every route needs the v1.4.0 update installed. Not sure whether it is? Open FBI and check whether the game has an update listed.
 
 ## The steps
 

@@ -17,8 +17,8 @@ The Route 1 patch is built against one specific file: an **encrypted** dump made
 - The eShop version only. Cartridge dumps aren't supported in this build, on any route.
 - Base game: **v2.5.0**, title ID 00040000000BB800. The encrypted CIA hash on the [hashes page](HASHES.md) is that version.
 - Update: the **v1.4.0** update.
-- Route 1 needs your own dumps of both, so the version matters most there. Routes 2 and 3 need no dump and no decrypting, but I only tried them on the same versions: Route 2 on base v2.5.0 with the v1.4.0 update installed, Route 3 on base v2.5.0 with no update (base pack) and with the v1.4.0 update (update pack).
-- Route 2 with no update installed at all, and anything other than v2.5.0 and v1.4.0, is untested.
+- Route 1 needs your own dumps of both, so the version matters most there. Routes 2 and 3 need no dump and no decrypting, but I only tried them on the same versions: Route 2 on base v2.5.0 with the v1.4.0 update installed, Route 3 on base v2.5.0 with the v1.4.0 update installed.
+- Routes 2 and 3 need the v1.4.0 update installed. Anything other than v2.5.0 and v1.4.0 is untested.
 - A different version is a different file. Route 1's patch tool refuses it with "target window checksum mismatch" and nothing usable comes out.
 
 ## Route 1: patch your dump (xdelta)
@@ -140,18 +140,16 @@ Luma3DS can load replacement game files from the SD card in place of the ones in
 
 ### What you need
 
-- A 3DS with Luma3DS and the Japanese game (base v2.5.0, the eShop version) installed.
+- A 3DS with Luma3DS and the Japanese game (base v2.5.0, the eShop version) installed, with the v1.4.0 update.
 - About 2.4 GB free on the SD card for English voices, 2.0 GB for Japanese voices (the unzipped sizes are in the table).
-- Two choices to make. First the voices, then which update you have.
+- One choice to make: the voices.
 
-| Voices | Your game | Pack | Files | Unzipped size (bytes) |
-|---|---|---|---:|---:|
-| English (default) | No update installed | IE123_EN_luma_base.zip | 1,233 | 2,436,140,748 |
-| English (default) | v1.4.0 update installed | IE123_EN_luma_with_update.zip | 1,233 | 2,436,140,748 |
-| Japanese | No update installed | IE123_EN_luma_base_jpvoices.zip | 8 | 2,021,708,412 |
-| Japanese | v1.4.0 update installed | IE123_EN_luma_with_update_jpvoices.zip | 8 | 2,021,708,412 |
+| Voices | Pack | Files | Unzipped size (bytes) |
+|---|---|---:|---:|
+| English (default) | IE123_EN_luma_with_update.zip | 1,233 | 2,436,140,748 |
+| Japanese | IE123_EN_luma_with_update_jpvoices.zip | 8 | 2,021,708,412 |
 
-The "no update" and "update" packs look the same from outside, but they're built for different game code. The wrong one won't work properly. If you aren't sure, open FBI and check whether the game has an update listed. The English pack has far more files because the English voices are loose sound files; the Japanese pack keeps the voices that are already in your game. The zip sizes and hashes are on the [hashes page](HASHES.md).
+The pack is built for the game code in the v1.4.0 update, so it won't work properly without the update. If you aren't sure, open FBI and check whether the game has an update listed. The English pack has far more files because the English voices are loose sound files; the Japanese pack keeps the voices that are already in your game. The zip sizes and hashes are on the [hashes page](HASHES.md).
 
 ### Install it
 
@@ -163,7 +161,7 @@ The "no update" and "update" packs look the same from outside, but they're built
 
 ### How to tell it worked
 
-Same as Route 2: English game select and title menu (New Game, Continue, and Multiplayer, or Connect in Inazuma Eleven 3), English field screens and menus. If the game is still Japanese, check three things: game patching is on, the folder name is exactly `00040000000BB800`, and you took the pack that matches your update status. Then tell me.
+Same as Route 2: English game select and title menu (New Game, Continue, and Multiplayer, or Connect in Inazuma Eleven 3), English field screens and menus. If the game is still Japanese, check three things: game patching is on, the folder name is exactly `00040000000BB800`, and the v1.4.0 update is installed. Then tell me.
 
 ### Going back
 
@@ -171,7 +169,7 @@ Delete the folder `SD:\luma\titles\00040000000BB800`. The game goes back to Japa
 
 ### What I checked and what I didn't
 
-Checked in Azahar, with the same folder layout Luma uses: the no-update pack on a game with no update, and the update pack on a game with the v1.4.0 update, for both English and Japanese voices. In all four, all three games reached English title screens, the Inazuma Eleven 2 Task line, Items popup and Special Moves names showed whole, and Azahar's log showed every file in the pack being picked up (and, for the Japanese pack, no sound files being replaced). I couldn't judge the voices themselves, only the screen.
+Checked in Azahar, with the same folder layout Luma uses: the pack on a game with the v1.4.0 update, for both English and Japanese voices. In both, all three games reached English title screens, the Inazuma Eleven 2 Task line, Items popup and Special Moves names showed whole, and Azahar's log showed every file in the pack being picked up (and, for the Japanese pack, no sound files being replaced). I couldn't judge the voices themselves, only the screen.
 
 Not checked: a real 3DS and real Luma3DS. That matters more here than for the other routes, because I couldn't confirm which game-ID folder Luma uses when the update is installed, or that it replaces the update's own files. If it doesn't, the update pack would show English text but miss a few fixes, or do nothing at all. I also haven't seen how Luma copes with the English pack's 1,233 loose files on a slow SD card.
 

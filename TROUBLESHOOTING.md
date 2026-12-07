@@ -14,7 +14,7 @@ The first five are about Route 1, patching your dump.
 - **Wrong region or edition.** This is for the Japanese compilation only.
 - **Route 2: the file won't install on a console.** The file isn't signed, so the console needs Luma3DS (the usual 3ds.hacks.guide setup). Or use Azahar.
 - **Route 2: the game stays Japanese.** Check the file's size and SHA-256 first, then that no `code.ips` or old test folder for this game is left on the SD card. Tell me your 3DS model, firmware and how you installed it. To undo it, see Going back under [Route 2](INSTALL.md#route-2-install-over-update-cia).
-- **Route 3: the game stays Japanese.** Game patching is off, the folder name isn't exactly `00040000000BB800`, or you took the wrong pack for your update status.
+- **Route 3: the game stays Japanese.** Game patching is off, the folder name isn't exactly `00040000000BB800`, or the v1.4.0 update isn't installed (the pack needs it).
 - **Routes 2 and 3 together.** Not supported. Undo one before using the other.
 
 If you're stuck, open an issue and tell me which route you used. For Route 1, also tell me how you dumped the game and the size in bytes of your decrypted file. Those two usually sort it.

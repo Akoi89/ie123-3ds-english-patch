@@ -8,7 +8,7 @@ Finished: every patch rebuilds its target byte for byte from my own dump, from a
 
 Not tried yet: a real 3DS, and dumps from any console but mine. Until a tester reports back, it's tested on Azahar only. If you try it on a console, please tell me your 3DS model, its firmware version and whether you installed the update. The encrypted hashes on the [hashes page](HASHES.md) come from one console, so if you're one of the first to try it, please also tell me your encrypted base CIA's SHA-256, whether it matches or not.
 
-Routes 2 and 3 are new in this build and were tried on Azahar only, with both English and Japanese voices, and on Route 3 with both the no-update and the update pack. If you use one of them, please tell me which one, your console and how it went. A report from a real 3DS is the most useful thing you can send.
+Routes 2 and 3 are new in this build and were tried on Azahar only, with both English and Japanese voices. If you use one of them, please tell me which one, your console and how it went. A report from a real 3DS is the most useful thing you can send.
 
 If you hit a crash, garbled text or a line that doesn't fit its box, I'd like to hear about it. A screenshot and where in the game it happened is plenty.
 
