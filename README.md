@@ -35,7 +35,12 @@ The files are on the [Releases page](https://github.com/Akoi89/ie123-3ds-english
 | 3. Luma pack | `IE123_EN_luma_with_update.zip` | `IE123_EN_luma_with_update_jpvoices.zip` |
 | 1. Patch your dump (you need both files) | `IE123_EN_base.xdelta` and `IE123_EN_update.xdelta` | `IE123_EN_base_jpvoices.xdelta` and `IE123_EN_update_jpvoices.xdelta` |
 
-Every route needs the v1.4.0 update installed. Not sure whether it is? Open FBI and check whether the game has an update listed.
+Every route needs Nintendo's v1.4.0 update installed. To check on a 3DS, open FBI, go to Titles (not SD) and find the game. It should have two entries. Highlight each one and read its Title ID and Version on the top screen:
+
+- Base game: Title ID 00040000000BB800
+- Update: Title ID 0004000E000BB800, Version 1088 (1.4.0)
+
+If there's no update entry, or its version is lower than 1088 (1.4.0), install Nintendo's v1.4.0 update first. In Azahar, you install the update with File, Install CIA.
 
 ## The steps
 
@@ -43,11 +48,12 @@ Full walkthroughs, with the commands, are in the [install guide](INSTALL.md).
 
 **Route 2, install-over update** ([full steps](INSTALL.md#route-2-install-over-update-cia))
 
-1. Unpack the `.7z` (7-Zip, or File Explorer on Windows 11). You need about 2.7 GB free. The `.cia` inside is numbered v1.5.0, so it installs over your v1.4.0 update.
+1. Make sure Nintendo's v1.4.0 update is installed (see the FBI check above). Unpack the `.7z` on a PC (7-Zip, or File Explorer on Windows 11) to get the `.cia` file inside; FBI can't install the `.7z` itself. You need about 2.7 GB free. The `.cia` is numbered v1.5.0, so it installs over your v1.4.0 update.
 2. Remove any Luma game-patching folder for this game from the SD card.
 3. On a 3DS, back up your save with Checkpoint first.
 4. Azahar: File, Install CIA. 3DS: open FBI and choose Install CIA, over the game you already have.
-5. Start the game from its normal icon. The game select screen should show Ver.1.1, and the title screens should be in English.
+5. Start the game from its normal icon. The game select screen comes first and always says Ver.1.1, with or without the patch, so don't go by that. Pick a game: its title screen should be in English (New Game, Continue). On a 3DS you can also check in FBI: in Titles, highlight the update entry (Title ID 0004000E000BB800), and its version on the top screen should now say 1104 (1.5.0).
+6. If the menus are still Japanese, the update entry is missing, or its version still says 1088 (1.4.0), the patch didn't apply. Tell me on the [Issues page](https://github.com/Akoi89/ie123-3ds-english-patch/issues) which route you used, which device (for example New 3DS, Old 3DS, 2DS or Azahar), and what FBI or Azahar said at the end of the install.
 
 **Route 3, Luma pack** ([full steps](INSTALL.md#route-3-luma-pack))
 

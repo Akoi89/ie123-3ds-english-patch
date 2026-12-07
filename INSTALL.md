@@ -103,7 +103,7 @@ One update file carries the patched game files and has a newer version number (v
 
 ### What you need
 
-- The Japanese game already installed, base v2.5.0 and the v1.4.0 update (the eShop version, same as Route 1). The base game has to be installed as a title, not just sitting as a file.
+- The Japanese game already installed, base v2.5.0 and the v1.4.0 update (the eShop version, same as Route 1). The base game has to be installed as a title, not just sitting as a file. To check on a 3DS, open FBI, go to Titles (not SD) and find the game. Highlight each of its entries and read the Title ID and Version on the top screen. The base game is 00040000000BB800. The update is 0004000E000BB800 and should say 1088 (1.4.0). If there's no update entry, or its version is lower, install Nintendo's v1.4.0 update first.
 - On a 3DS: Luma3DS (the usual 3ds.hacks.guide setup) and FBI. The file isn't signed by Nintendo, so a console without custom firmware won't install it.
 - In Azahar: the Install CIA command.
 - About 2.7 GB free on the SD card (or the Azahar drive). The `.cia` itself is 2.64 GB.
@@ -114,7 +114,7 @@ Both are the same update (title 0004000E000BB800, version 1.5.0). The text, menu
 
 ### Install it
 
-1. Unpack the `.7z` on your PC. Check the `.cia`'s size and SHA-256 against the hashes page (the PowerShell commands are on the [hashes page](HASHES.md#checking-a-file-in-windows-powershell)).
+1. Unpack the `.7z` on your PC. FBI can't install the `.7z` itself, or a download link to it. Check the `.cia`'s size and SHA-256 against the hashes page (the PowerShell commands are on the [hashes page](HASHES.md#checking-a-file-in-windows-powershell)).
 2. If you have any Luma `code.ips` or game-patching folder for this game on the SD card (from Route 3 or an older test), remove it first. It would change the same files.
 3. If you're on a console, back up your save with Checkpoint first. It's a precaution: I tried this on Azahar only, and I haven't seen how FBI treats the save.
 4. Azahar: File, Install CIA, and pick the file. 3DS: copy it to the SD card (a folder called `cia` works), open FBI, find it and choose "Install CIA". Install it as an update, over the game you already have. You don't need to remove anything yourself.
@@ -122,7 +122,7 @@ Both are the same update (title 0004000E000BB800, version 1.5.0). The text, menu
 
 ### How to tell it worked
 
-The game select screen shows Ver.1.1, and the title screens are in English: New Game, Continue, and Multiplayer (Connect in Inazuma Eleven 3). In the games I tried (Inazuma Eleven 1 and 2, and Team Ogre Attacks) the field screens, the menus and the Items popup in Inazuma Eleven 2 ("Special Moves" fits inside its box) all showed English. If you still see はじめから / つづきから, the file didn't take over: tell me which route and which console.
+The title screens are in English: New Game, Continue, and Multiplayer (Connect in Inazuma Eleven 3). In the games I tried (Inazuma Eleven 1 and 2, and Team Ogre Attacks) the field screens, the menus and the Items popup in Inazuma Eleven 2 ("Special Moves" fits inside its box) all showed English. The game select screen comes first and says Ver.1.1 with or without the patch, so don't go by that. On a 3DS, highlight the update entry in FBI's Titles (Title ID 0004000E000BB800): its version on the top screen should say 1104 (1.5.0). If you still see はじめから / つづきから, or there's no update entry, or it still says 1088 (1.4.0), the patch didn't apply: tell me on the [Issues page](https://github.com/Akoi89/ie123-3ds-english-patch/issues) which route you used, which device (for example New 3DS, Old 3DS, 2DS or Azahar), and what FBI or Azahar said at the end of the install.
 
 ### Going back
 
@@ -149,7 +149,7 @@ Luma3DS can load replacement game files from the SD card in place of the ones in
 | English (default) | IE123_EN_luma_with_update.zip | 1,233 | 2,436,140,748 |
 | Japanese | IE123_EN_luma_with_update_jpvoices.zip | 8 | 2,021,708,412 |
 
-The pack is built for the game code in the v1.4.0 update, so it won't work properly without the update. If you aren't sure, open FBI and check whether the game has an update listed. The English pack has far more files because the English voices are loose sound files; the Japanese pack keeps the voices that are already in your game. The zip sizes and hashes are on the [hashes page](HASHES.md).
+The pack is built for the game code in the v1.4.0 update, so it won't work properly without the update. To check on a 3DS, open FBI, go to Titles (not SD), find the game and highlight each of its entries. One should show Title ID 0004000E000BB800 and Version 1088 (1.4.0) on the top screen. If there's no update entry, or its version is lower, install Nintendo's v1.4.0 update first. The English pack has far more files because the English voices are loose sound files; the Japanese pack keeps the voices that are already in your game. The zip sizes and hashes are on the [hashes page](HASHES.md).
 
 ### Install it
 
@@ -161,7 +161,7 @@ The pack is built for the game code in the v1.4.0 update, so it won't work prope
 
 ### How to tell it worked
 
-Same as Route 2: English game select and title menu (New Game, Continue, and Multiplayer, or Connect in Inazuma Eleven 3), English field screens and menus. If the game is still Japanese, check three things: game patching is on, the folder name is exactly `00040000000BB800`, and the v1.4.0 update is installed. Then tell me.
+English title menu (New Game, Continue, and Multiplayer, or Connect in Inazuma Eleven 3), English field screens and menus. If the game is still Japanese, check three things: game patching is on, the folder name is exactly `00040000000BB800`, and the v1.4.0 update is installed. Then tell me on the [Issues page](https://github.com/Akoi89/ie123-3ds-english-patch/issues).
 
 ### Going back
 
