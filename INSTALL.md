@@ -73,7 +73,7 @@ There are two variants. **English voices is the default.** The Japanese-voice va
 
 ### Installing on a 3DS console
 
-This route hasn't been tried on a real 3DS with build 2.1 yet. One tester installed it with build 2, but the console skipped the update then (see [Coming from build 1 or 2](#coming-from-build-1-or-2)). I checked every file it makes on the PC, so please tell me how it goes.
+This route hasn't been tried on a real 3DS with build 3 or 2.1 yet. One tester installed it with build 2, but the console skipped the update then (see [Coming from an earlier build](#coming-from-an-earlier-build)). I checked every file it makes on the PC, so please tell me how it goes.
 
 You need a 3DS with Luma3DS and FBI (the usual 3ds.hacks.guide setup), and about 8 GB free on the PC for this part. The patched game won't run without Luma3DS.
 
@@ -101,9 +101,9 @@ A 3DS can't install the patched base `.cci`, so it gets turned into a `.cia` fir
 8. Open FBI, go to that folder, pick the base game `.cia` and choose "Install CIA". When it's done, do the same with the update `.cia`. Base first, then the update. You don't need to remove the Japanese game yourself; FBI replaces it.
 9. If you backed up a save in step 7, restore it with Checkpoint before you start the game.
 
-### Coming from build 1 or 2
+### Coming from an earlier build
 
-Build 2.1 changed only the update patches. In builds 1 and 2 a real 3DS skipped the patched update and ran the patched base on its own. If you already made your patched base from build 2, you don't need to redo it: apply the new update patch to your original v1.4.0 update dump.
+Build 3 changes both patches, so redo both: apply the new base patch to your decrypted base dump and the new update patch to your original v1.4.0 update dump, then install the results as in the steps above. (In builds 1 and 2 a real 3DS skipped the patched update and ran the patched base on its own; build 2.1 fixed that and build 3 keeps it.)
 
 ## Route 2: install-over update CIA
 
@@ -132,16 +132,16 @@ Each `.7z` holds one `.cia`. Their sizes and SHA-256 hashes, and those of the `.
 
 ### How to tell it worked
 
-- The game select screen comes first and says `Test  2` in the bottom right corner. If it still says Ver.1.1, the console is running the Japanese game and the update isn't in use.
+- The game select screen comes first and says `Test  3` in the bottom right corner. If it still says Ver.1.1, the console is running the Japanese game and the update isn't in use. If it says `Test  2`, the old file is still installed.
 - The title screens are in English: New Game, Continue, and Multiplayer (Connect in Inazuma Eleven 3).
 - In the games I tried (Inazuma Eleven 1 and 2, and Team Ogre Attacks), the field screens and menus showed English, and in Inazuma Eleven 2 "Special Moves" fits inside the Items popup.
-- On a 3DS, highlight the update entry in FBI's Titles (Title ID 0004000E000BB800). Its version on the top screen should say 1104 (1.5.0).
+- On a 3DS, highlight the update entry in FBI's Titles (Title ID 0004000E000BB800). Its version on the top screen should say 1104 (1.5.0). Build 2.1 has the same number, so the `Test  3` on the game select is what tells them apart.
 
 If you still see はじめから / つづきから, or there's no update entry, or it still says 1088 (1.4.0), the patch didn't apply. Tell me on the [Issues page](https://github.com/Akoi89/ie123-3ds-english-patch/issues) which route you used, which device (for example New 3DS, Old 3DS, 2DS or Azahar), and what FBI or Azahar said at the end of the install.
 
-### Coming from build 1 or 2
+### Coming from an earlier build
 
-The update in builds 1 and 2 carried a revision number that a real 3DS didn't accept, so the console skipped it and ran the Japanese game. Azahar doesn't check this, so my tests missed it. Build 2.1 raises that number. If you installed build 1 or 2, install the new `.cia` over the old one.
+Install the new `.cia` over the old one, whichever earlier build you have. The update in builds 1 and 2 carried a revision number that a real 3DS didn't accept, so the console skipped it and ran the Japanese game. Azahar doesn't check this, so my tests missed it. Build 2.1 raised that number and build 3 keeps it, so the version in FBI stays 1104 (1.5.0). Whether FBI accepts the same version installed over itself hasn't been tried by me, so if it refuses, tell me what it says.
 
 ### Going back
 
@@ -152,9 +152,10 @@ I haven't tried going back with FBI on a real 3DS, or switching between the Engl
 ### What I checked and what I didn't
 
 - **Azahar, both voice files:** the file's contents against the build, all three games booting to English (Inazuma Eleven 1 and 2, and the Ogre game), the Task line and Items popup in Inazuma Eleven 2 showing whole, and the saves staying the same after each boot. The one file that changed was the game select screen's own `Menu.sav`, because it remembers which game you picked last. The Ogre save itself was the same.
+- **Azahar, build 3, English voices:** the patched update was put next to the patched base by hand (not through Install CIA), and Inazuma Eleven 1 started a New Game into English. The install-over `.cia` itself was checked as a file but not installed.
 - **My own original 3DS, English-voices file of build 2.1:** the game select in English with `Test  2`, the Inazuma Eleven 1 title screen and save-slot screen in English, and Inazuma Eleven 1 as far as the clubroom with English text and English voices. Nothing further was tried there.
 - **Not checked:**
-  - On a real 3DS: the Japanese-voice file, Inazuma Eleven 2 and 3, and anything later in Inazuma Eleven 1.
+  - On a real 3DS: anything from build 3, the Japanese-voice file, Inazuma Eleven 2 and 3, and anything later in Inazuma Eleven 1.
   - Installing through Azahar's Install CIA menu. When testing, I put the files into Azahar's folders directly.
   - A cartridge copy.
   - The voices and the title music on Azahar. I only had the screen there.
@@ -174,10 +175,10 @@ Luma3DS can load replacement game files from the SD card in place of the ones in
 
 | Where you play | Voices | Pack | Files | Unzipped size (bytes) |
 |---|---|---|---:|---:|
-| Real 3DS, or Azahar without the update | English (default) | IE123_EN_luma_base.zip | 1,233 | 2,436,140,689 |
-| Real 3DS, or Azahar without the update | Japanese | IE123_EN_luma_base_jpvoices.zip | 8 | 2,021,708,353 |
-| Azahar with the v1.4.0 update | English (default) | IE123_EN_luma_with_update.zip | 1,233 | 2,436,140,748 |
-| Azahar with the v1.4.0 update | Japanese | IE123_EN_luma_with_update_jpvoices.zip | 8 | 2,021,708,412 |
+| Real 3DS, or Azahar without the update | English (default) | IE123_EN_luma_base.zip | 1,233 | 2,442,248,329 |
+| Real 3DS, or Azahar without the update | Japanese | IE123_EN_luma_base_jpvoices.zip | 8 | 2,027,815,993 |
+| Azahar with the v1.4.0 update | English (default) | IE123_EN_luma_with_update.zip | 1,233 | 2,442,248,388 |
+| Azahar with the v1.4.0 update | Japanese | IE123_EN_luma_with_update_jpvoices.zip | 8 | 2,027,816,052 |
 
 The English pack has far more files because the English voices are loose sound files; the Japanese pack keeps the voices that are already in your game. The zip sizes and hashes are on the [hashes page](HASHES.md).
 
@@ -208,8 +209,9 @@ Delete the folder `SD:\luma\titles\00040000000BB800`. The game goes back to Japa
 - **Azahar, with the same folder layout Luma uses, both voice packs, on a game with the v1.4.0 update:** all three games reached English title screens, the Inazuma Eleven 2 Task line, Items popup and Special Moves names showed whole, and Azahar's log showed every file in the pack being picked up (and, for the Japanese pack, no sound files being replaced). I couldn't judge the voices themselves, only the screen.
 - **Real 3DS with real Luma3DS (my original 3DS, eShop base v2.5.0), base pack with English voices:** Inazuma Eleven 1 past the name entry to the football club, and Inazuma Eleven 2 and 3 walking around town, all in English with no crash. I ran Inazuma Eleven 1 again with Nintendo's v1.4.0 update installed and it was the same. With the update installed, the with_update pack crashed right after the Inazuma Eleven 1 opening video.
 - **Azahar, base pack without the update:** all three games reached their first text box in English.
+- **Azahar, build 3:** I ran the same files from a test setup, not from the zips themselves, and Inazuma Eleven 1, Firestorm, Blizzard, Bomber, Spark and Ogre reached their first text boxes in English. Every file inside the four zips matches what I built, byte for byte.
 - **Not checked:**
-  - The Japanese-voice packs on a real 3DS.
+  - Build 3's packs on a real 3DS, and the Japanese-voice packs on a real 3DS.
   - How Luma copes with the English pack's 1,233 loose files on a slow SD card.
 
 ## Known differences between the routes
@@ -224,7 +226,7 @@ Delete the folder `SD:\luma\titles\00040000000BB800`. The game goes back to Japa
 | Needs a dump and a PC | yes | no | no |
 | Needs custom firmware on a 3DS | yes, to install the patched copy | yes | yes |
 | Changes your game | yes, you install a patched copy | yes, installs over the update | no, delete the folder to undo |
-| Tested on a console | not with build 2.1 | yes, English voices on one original 3DS | yes, base pack with English voices on one original 3DS |
+| Tested on a console | not yet | build 2.1 only, English voices on one original 3DS | build 2.1 only, base pack with English voices on one original 3DS |
 
 - **Banner and Manual.** Route 2's update carries no banner file, and the HOME Manual is read from the base game, which this update doesn't change. Route 3's pack holds no banner or Manual file, because HOME reads those, not the running game. So on Routes 2 and 3 I expect the banner and Manual to stay as they are on your Japanese game. I haven't seen HOME on those two routes (I couldn't reach it in my tests), so that's what I expect, not what I've seen. Use Route 1 if you want them English.
 - **The English extra-data title (Route 3).** HOME's Data Management only shows the English title for extra data created after the pack is in place. An old extra-data save keeps its Japanese title.
