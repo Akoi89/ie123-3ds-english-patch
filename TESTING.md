@@ -33,10 +33,12 @@ I don't have saves that far in or a second console, and on a real 3DS I've only 
 ## Known problems
 
 - In Inazuma Eleven 1 and 2, names longer than about six letters get cut short on the VS plate before a duel.
+- In Inazuma Eleven 1's binder, the Rival Teams page shows junk after the school name for players from seven schools with longer English names (Royal Academy, Brainwashing, Shuriken, Kirkwood, Inazuma Kids, Umbrella and Veterans). A fix is in testing for the next build.
 - On Inazuma Eleven 2 field screens, a few letter pairs in the name boxes run into each other.
 - A few words in the small font have a slightly loose gap between two letters.
 - A few small Inazuma Eleven 2 menu labels (in formation, team edit and the exit menu) may still be Japanese.
 - On Inazuma Eleven 2's wireless and StreetPass screens, the match rules and some link messages are still Japanese pictures.
+- On Inazuma Eleven 2's wireless "Organise team" screen, longer player names are cut to 5 letters ("Natha" for Nathan). The story menus show them in full.
 - The name-entry keyboard has no accent key yet.
 - If you continue a save from the unpatched Japanese Inazuma Eleven 1 or 3, the place name in the top left and the Task line start in Japanese. The place name switches to English when you move to another area, and the Task line when the story gives you a new objective, which can take a while. If you save before then, the Japanese stays in the save and clears the same way later. New games and saves made with the patch aren't affected, and Inazuma Eleven 2 isn't either.
 - On Inazuma Eleven 3, a few long names are shortened to fit, like "Stonew'l".
