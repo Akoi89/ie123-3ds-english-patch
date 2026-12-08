@@ -29,7 +29,7 @@ You patch your own dump on the PC, then play the result in Azahar or install it 
 
 - A Japanese 3DS with custom firmware and the eShop version of the game installed, to dump it, or your own dump from one.
 - Your own encrypted dumps of the base game (v2.5.0) and of the v1.4.0 update.
-- GodMode9 on the console. Batch CIA 3DS Decryptor and xdelta3 (3.2.0 is what I used) on the PC.
+- GodMode9 on the console. Batch CIA 3DS Decryptor and xdelta3 on the PC. xdelta3 is on its [official releases page](https://github.com/jmacd/xdelta/releases): on Windows get `xdelta3-3.2.2-windows-x86_64.zip` (I used 3.2.0, and any 3.x should work). It runs from a terminal, so unzip it and run the commands below from that folder.
 - Room on the PC: about 6 GB for one base patch run (source, patch and output together), plus the original dump if you keep it.
 - Somewhere to play it: the Azahar emulator, or a 3DS (see Installing on a 3DS console, below).
 
