@@ -74,6 +74,10 @@ For now this route is for Azahar only: on a real 3DS it crashes.
 
 If something goes wrong, see [Troubleshooting](TROUBLESHOOTING.md).
 
+## StreetPass players
+
+Some players in all three games only unlock through StreetPass. If your 3DS has the Homebrew Launcher, my [StreetPass Tool](streetpass_tool/README.md) unlocks all of them without anyone to pass. It only changes the StreetPass count in your save, and it can back the save up first.
+
 ## Known problems
 
 - Names longer than about six letters get cut short on the VS plate before a duel in Inazuma Eleven 1 and 2, and a few long names in Inazuma Eleven 3 are shortened.
