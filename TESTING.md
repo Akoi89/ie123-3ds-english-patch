@@ -36,9 +36,9 @@ I don't have saves that far in or a second console, and on a real 3DS I've only 
 - On Inazuma Eleven 2 field screens, a few letter pairs in the name boxes run into each other.
 - A few words in the small font have a slightly loose gap between two letters.
 - A few small Inazuma Eleven 2 menu labels (in formation, team edit and the exit menu) may still be Japanese.
-- The name-entry keyboard in Inazuma Eleven 3 has no accent key yet.
+- On Inazuma Eleven 2's wireless and StreetPass screens, the match rules and some link messages are still Japanese pictures.
+- The name-entry keyboard has no accent key yet.
 - If you continue a save from the unpatched Japanese Inazuma Eleven 1 or 3, the place name in the top left and the Task line start in Japanese. The place name switches to English when you move to another area, and the Task line when the story gives you a new objective, which can take a while. If you save before then, the Japanese stays in the save and clears the same way later. New games and saves made with the patch aren't affected, and Inazuma Eleven 2 isn't either.
-- On Inazuma Eleven 2's Special Moves screen, the name in the box between the arrows can lose the right edge of its last letter when the name is eight letters long, so Bookworm can look like Bookworn. I haven't seen that one in the game yet. A name like Edmonds can also show as Edmond in the same box. If you see either, a screenshot helps.
 - On Inazuma Eleven 3, a few long names are shortened to fit, like "Stonew'l".
 - Routes 2 and 3: I haven't seen the HOME Menu banner or HOME Manual in English on these routes, and I don't expect them to change. Use Route 1 if you want them.
 - Route 3: the English title in HOME's Data Management only appears for extra data created after you install the pack.

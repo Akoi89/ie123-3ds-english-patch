@@ -4,6 +4,8 @@ An unofficial English patch for the Japanese 3DS compilation that has Inazuma El
 
 This is a small hotfix on build 2. On a real 3DS, the console skipped the update in builds 1 and 2. On Route 2 that left the plain Japanese game, and on Route 1 it ran my patched base game on its own, which I'd barely tested. Azahar doesn't check this, so my tests missed it. Build 2.1 fixes it, so if you have build 1 or 2, redo your route with these files (Route 1: just the update patch, Route 2: install the new file over the old one, Route 3: nothing new). Your saves carry over. I've tested it on the Azahar emulator, and Route 2 with English voices on one original 3DS, so more reports from consoles are wanted. Problems and screenshots go to the [Issues page](https://github.com/Akoi89/ie123-3ds-english-patch/issues).
 
+Everything the patch changes, and where it follows the official English releases, is on the [change list](CHANGES.md).
+
 ## What you need
 
 - Your own copy of the game, the eShop version: base v2.5.0 plus the v1.4.0 update. That's the only combination I've tried. Cartridge dumps aren't supported yet.
@@ -83,7 +85,7 @@ Some players in all three games only unlock through StreetPass. If your 3DS has 
 - Names longer than about six letters get cut short on the VS plate before a duel in Inazuma Eleven 1 and 2, and a few long names in Inazuma Eleven 3 are shortened.
 - On Inazuma Eleven 2 field screens, a few letter pairs in the name boxes run into each other, and a few words in the small font have a slightly loose gap between two letters.
 - A few small Inazuma Eleven 2 menu labels may still be Japanese.
-- The name-entry keyboard in Inazuma Eleven 3 has no accent key yet.
+- The name-entry keyboard has no accent key yet.
 - If you continue a save from the unpatched Japanese Inazuma Eleven 1 or 3, the place name and Task line start in Japanese and switch to English as you play.
 - Route 3 crashes on a real 3DS, for example when you start a new Inazuma Eleven 1 game. Luma writes its own file-redirect code into the same spare space in the game code that my code patch uses. I haven't fixed it yet, so for now Route 3 is for Azahar only.
 - A tester's console crashed when choosing side tackle in the first Inazuma Eleven 1 match. That was Route 1 with build 2, while the console was skipping my update and running my patched base game on its own. Build 2.1 makes the console use the update, so I expect it's gone, but I haven't checked, so please tell me if it still happens.
