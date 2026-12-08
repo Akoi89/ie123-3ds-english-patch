@@ -2,7 +2,7 @@
 
 An unofficial English patch for the Japanese 3DS compilation that has Inazuma Eleven 1, 2 and 3!! (the Ogre and Spark versions of the third game) in one title. The English is British, and I've tried to match the official English releases wherever they exist. This download has no game data in it, only patches.
 
-This is a small hotfix on build 2. On a real 3DS, the console skipped the update in builds 1 and 2. On Route 2 that left the plain Japanese game, and on Route 1 it ran my patched base game on its own, which I'd barely tested. Azahar doesn't check this, so my tests missed it. Build 2.1 fixes it, so if you have build 1 or 2, redo your route with these files (Route 1: just the update patch, Route 2: install the new file over the old one, Route 3: nothing new). Your saves carry over. I've tested it on the Azahar emulator, and Route 2 with English voices on one New 3DS, so more reports from consoles are wanted. Problems and screenshots go to the [Issues page](https://github.com/Akoi89/ie123-3ds-english-patch/issues).
+This is a small hotfix on build 2. On a real 3DS, the console skipped the update in builds 1 and 2. On Route 2 that left the plain Japanese game, and on Route 1 it ran my patched base game on its own, which I'd barely tested. Azahar doesn't check this, so my tests missed it. Build 2.1 fixes it, so if you have build 1 or 2, redo your route with these files (Route 1: just the update patch, Route 2: install the new file over the old one, Route 3: nothing new). Your saves carry over. I've tested it on the Azahar emulator, and Route 2 with English voices on one original 3DS, so more reports from consoles are wanted. Problems and screenshots go to the [Issues page](https://github.com/Akoi89/ie123-3ds-english-patch/issues).
 
 ## What you need
 
@@ -87,7 +87,7 @@ Some players in all three games only unlock through StreetPass. If your 3DS has 
 - If you continue a save from the unpatched Japanese Inazuma Eleven 1 or 3, the place name and Task line start in Japanese and switch to English as you play.
 - Route 3 crashes on a real 3DS, for example when you start a new Inazuma Eleven 1 game. Luma writes its own file-redirect code into the same spare space in the game code that my code patch uses. I haven't fixed it yet, so for now Route 3 is for Azahar only.
 - A tester's console crashed when choosing side tackle in the first Inazuma Eleven 1 match. That was Route 1 with build 2, while the console was skipping my update and running my patched base game on its own. Build 2.1 makes the console use the update, so I expect it's gone, but I haven't checked, so please tell me if it still happens.
-- On Routes 2 and 3 I expect the HOME banner and Manual to stay Japanese, though I haven't seen HOME on them. The only voices I've heard on those routes are Route 2's English voices, on one New 3DS.
+- On Routes 2 and 3 I expect the HOME banner and Manual to stay Japanese, though I haven't seen HOME on them. The only voices I've heard on those routes are Route 2's English voices, on one original 3DS.
 
 The full list, and what I'd like testers to look at, is on the [testing page](TESTING.md). Sizes and hashes for every file are on the [hashes page](HASHES.md).
 

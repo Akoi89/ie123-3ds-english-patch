@@ -2,7 +2,7 @@
 
 A small Homebrew Launcher app for Inazuma Eleven 1･2･3!! on 3DS. Some players in all three games only unlock when you pass people on StreetPass, which is hard to do now. This app raises the StreetPass count in your save so the game unlocks all of them itself.
 
-It works with the Japanese game and with my English patch. I've tested it on the Azahar emulator and on one New 3DS (installed game, English patch tester build 2.1). I haven't tried it with a cartridge yet.
+It works with the Japanese game and with my English patch. I've tested it on the Azahar emulator and on one original 3DS (installed game, English patch tester build 2.1). I haven't tried it with a cartridge yet.
 
 Download `IE123_StreetPass_Tool.3dsx` from the [releases page](https://github.com/Akoi89/ie123-3ds-english-patch/releases).
 

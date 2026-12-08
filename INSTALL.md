@@ -119,7 +119,7 @@ Build 2.1: the update in builds 1 and 2 carried a revision number that a real 3D
 
 1. Unpack the `.7z` on your PC. FBI can't install the `.7z` itself, or a download link to it. Check the `.cia`'s size and SHA-256 against the hashes page (the PowerShell commands are on the [hashes page](HASHES.md#checking-a-file-in-windows-powershell)).
 2. If you have any Luma `code.ips` or game-patching folder for this game on the SD card (from Route 3 or an older test), remove it first. It would change the same files.
-3. If you're on a console, back up your save with Checkpoint first. It's a precaution: I tried this on Azahar and on one New 3DS (installed there with Custom Install, not FBI), and I haven't seen how FBI treats the save.
+3. If you're on a console, back up your save with Checkpoint first. It's a precaution: I tried this on Azahar and on one original 3DS (installed there with Custom Install, not FBI), and I haven't seen how FBI treats the save.
 4. Azahar: File, Install CIA, and pick the file. 3DS: copy it to the SD card (a folder called `cia` works), open FBI, find it and choose "Install CIA". Install it as an update, over the game you already have. You don't need to remove anything yourself.
 5. Start the game from the normal game icon. There's no new icon for the update.
 
@@ -135,7 +135,7 @@ The update only adds to the Japanese game, and the game's save belongs to the ba
 
 Checked in Azahar, for both the English-voice and the Japanese-voice file: the file's contents against the build, all three games booting to English (Inazuma Eleven 1 and 2, and the Ogre game), the Task line and Items popup in Inazuma Eleven 2 showing whole, and the saves staying the same after each boot. One note: after I booted the Ogre game from the Azahar game-select screen, the select screen's own file (`Menu.sav`) had changed, because it remembers which game you picked last. The Ogre save itself was the same.
 
-Checked on a real 3DS (my own New 3DS, the English-voices file of build 2.1): the game select in English with `Test  2`, the Inazuma Eleven 1 title screen and save-slot screen in English, and Inazuma Eleven 1 as far as the clubroom with English text and English voices. Nothing further was tried there.
+Checked on a real 3DS (my own original 3DS, the English-voices file of build 2.1): the game select in English with `Test  2`, the Inazuma Eleven 1 title screen and save-slot screen in English, and Inazuma Eleven 1 as far as the clubroom with English text and English voices. Nothing further was tried there.
 
 Not checked: the Japanese-voice file, Inazuma Eleven 2 and 3 and anything later in Inazuma Eleven 1 on a real 3DS, installing it through Azahar's Install CIA menu (I put the files into Azahar's folders directly when testing), a cartridge copy, and, on Azahar, listening to the voices and the title music (I only had the screen there). Whether HOME shows the English extra-data icon after this install is also unchecked.
 
@@ -192,7 +192,7 @@ On a real 3DS with real Luma3DS this route crashes (see the note at the top of t
 | Needs a dump and a PC | yes | no | no |
 | Needs custom firmware on a 3DS | yes, to install the patched copy | yes | yes |
 | Changes your game | yes, you install a patched copy | yes, installs over the update | no, delete the folder to undo |
-| Tested on a console | not with build 2.1 | yes, English voices on one New 3DS | crashes |
+| Tested on a console | not with build 2.1 | yes, English voices on one original 3DS | crashes |
 
 - **Banner and Manual.** Route 2's update carries no banner file, and the HOME Manual is read from the base game, which this update doesn't change. Route 3's pack holds no banner or Manual file, because HOME reads those, not the running game. So on Routes 2 and 3 I expect the banner and Manual to stay as they are on your Japanese game. I haven't seen HOME on those two routes (I couldn't reach it in my tests), so that's what I expect, not what I've seen. Use Route 1 if you want them English.
 - **The English extra-data title (Route 3).** HOME's Data Management only shows the English title for extra data created after the pack is in place. An old extra-data save keeps its Japanese title.

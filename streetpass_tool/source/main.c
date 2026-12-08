@@ -15,7 +15,7 @@
  * Every error prints "STOPPED: ..." and nothing further is written.
  *
  * Tested on Azahar (0 -> 48, then 27 popups, Menu.sav 0,0,48,9,9,8; backup, restore of Menu.sav only) and on
- * one New 3DS (installed game, unlock without backup, popups shown).
+ * one original 3DS (installed game, unlock without backup, popups shown).
  */
 #include <3ds.h>
 #include <stdio.h>
