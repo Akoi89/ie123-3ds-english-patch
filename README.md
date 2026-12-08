@@ -2,7 +2,7 @@
 
 An unofficial English patch for the Japanese 3DS compilation that has Inazuma Eleven 1, 2 and 3!! (the Ogre and Spark versions of the third game) in one title. The English is British, and I've tried to match the official English releases wherever they exist. This download has no game data in it, only patches.
 
-This is a small hotfix on build 2. On a real 3DS, the console skipped the update in builds 1 and 2. On Route 2 that left the plain Japanese game, and on Route 1 it ran my patched base game on its own, which I'd barely tested. Azahar doesn't check this, so my tests missed it. Build 2.1 fixes it, so if you have build 1 or 2, redo your route with these files (Route 1: just the update patch, Route 2: install the new file over the old one, Route 3: nothing new). Your saves carry over. I've tested it on the Azahar emulator, and Route 2 with English voices on one original 3DS, so more reports from consoles are wanted. Problems and screenshots go to the [Issues page](https://github.com/Akoi89/ie123-3ds-english-patch/issues).
+This is a small hotfix on build 2. On a real 3DS, the console skipped the update in builds 1 and 2. On Route 2 that left the plain Japanese game, and on Route 1 it ran my patched base game on its own, which I'd barely tested. Azahar doesn't check this, so my tests missed it. Build 2.1 fixes it, so if you have build 1 or 2, redo your route with these files (Route 1: just the update patch, Route 2: install the new file over the old one). Since then I've also fixed Route 3 on a real 3DS: consoles need its new base pack, and that one played into the start of all three games on my original 3DS. Your saves carry over. I've tested it on the Azahar emulator, and Routes 2 and 3 with English voices on one original 3DS, so more reports from consoles are wanted. Problems and screenshots go to the [Issues page](https://github.com/Akoi89/ie123-3ds-english-patch/issues).
 
 Everything the patch changes, and where it follows the official English releases, is on the [change list](CHANGES.md).
 
@@ -22,7 +22,7 @@ Everything the patch changes, and where it follows the official English releases
 You only need one.
 
 - **Route 2** if you have the Japanese game installed with the v1.4.0 update and want the least work: one download, one install.
-- **Route 3** if you're using Azahar and want something you can delete in ten seconds. It crashes on a real 3DS for now (see Known problems), so don't use it on a console.
+- **Route 3** if you want something you can delete in ten seconds. It works on a 3DS with Luma3DS and on Azahar, but the pack you need depends on which (see the table below).
 - **Route 1** if you can dump your own game and want everything English, including the HOME banner and Manual. It's the only route that has them.
 
 Don't combine routes. Routes 2 and 3 change the same game files, so use one or the other. If you move from one to the other, undo the first (its Going back section in the [install guide](INSTALL.md)) before you start the second.
@@ -34,10 +34,11 @@ The files are on the [Releases page](https://github.com/Akoi89/ie123-3ds-english
 | Route | English voices | Japanese voices |
 |---|---|---|
 | 2. Install-over update | `IE123_EN_update_v1.5.0.7z` | `IE123_EN_update_v1.5.0_jpvoices.7z` |
-| 3. Luma pack | `IE123_EN_luma_with_update.zip` | `IE123_EN_luma_with_update_jpvoices.zip` |
+| 3. Luma pack, real 3DS | `IE123_EN_luma_base.zip` | `IE123_EN_luma_base_jpvoices.zip` |
+| 3. Luma pack, Azahar with the v1.4.0 update | `IE123_EN_luma_with_update.zip` | `IE123_EN_luma_with_update_jpvoices.zip` |
 | 1. Patch your dump (you need both files) | `IE123_EN_base.xdelta` and `IE123_EN_update.xdelta` | `IE123_EN_base_jpvoices.xdelta` and `IE123_EN_update_jpvoices.xdelta` |
 
-Every route needs Nintendo's v1.4.0 update installed. To check on a 3DS, open FBI, go to Titles (not SD) and find the game. It should have two entries. Highlight each one and read its Title ID and Version on the top screen:
+Routes 1 and 2 need Nintendo's v1.4.0 update installed. Route 3's base pack works on a real 3DS with or without it. To check on a 3DS, open FBI, go to Titles (not SD) and find the game. It should have two entries. Highlight each one and read its Title ID and Version on the top screen:
 
 - Base game: Title ID 00040000000BB800
 - Update: Title ID 0004000E000BB800, Version 1088 (1.4.0)
@@ -59,7 +60,7 @@ Full walkthroughs, with the commands, are in the [install guide](INSTALL.md).
 
 **Route 3, Luma pack** ([full steps](INSTALL.md#route-3-luma-pack))
 
-For now this route is for Azahar only: on a real 3DS it crashes.
+On a real 3DS, use the base pack, whether or not the v1.4.0 update is installed. The console doesn't use that update with this base game, so it runs the base game's code, and the base pack is built for that. In Azahar, use the with_update pack if the update is installed and the base pack if it isn't. The wrong pack crashes.
 
 1. Unzip the pack onto the root of the SD card. The zip already holds the `luma/titles/00040000000BB800` folders, so the files land in the right place. Merge it with the `luma` folder that's already there; don't replace the whole folder. You need about 2.4 GB free for English voices, 2.0 GB for Japanese.
 2. In Luma3DS, turn on Enable game patching (hold Select while the console boots).
@@ -87,7 +88,7 @@ Some players in all three games only unlock through StreetPass. If your 3DS has 
 - A few small Inazuma Eleven 2 menu labels may still be Japanese.
 - The name-entry keyboard has no accent key yet.
 - If you continue a save from the unpatched Japanese Inazuma Eleven 1 or 3, the place name and Task line start in Japanese and switch to English as you play.
-- Route 3 crashes on a real 3DS, for example when you start a new Inazuma Eleven 1 game. Luma writes its own file-redirect code into the same spare space in the game code that my code patch uses. I haven't fixed it yet, so for now Route 3 is for Azahar only.
+- On a real 3DS, Route 3's with_update pack crashes right after the Inazuma Eleven 1 opening video. Use the base pack on a console; the with_update pack is for Azahar with the update installed.
 - A tester's console crashed when choosing side tackle in the first Inazuma Eleven 1 match. That was Route 1 with build 2, while the console was skipping my update and running my patched base game on its own. Build 2.1 makes the console use the update, so I expect it's gone, but I haven't checked, so please tell me if it still happens.
 - On Routes 2 and 3 I expect the HOME banner and Manual to stay Japanese, though I haven't seen HOME on them. The only voices I've heard on those routes are Route 2's English voices, on one original 3DS.
 

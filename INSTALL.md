@@ -164,18 +164,20 @@ I haven't tried going back with FBI on a real 3DS, or switching between the Engl
 
 Luma3DS can load replacement game files from the SD card in place of the ones inside the game (Luma calls this game patching). This pack is a folder of those files. You copy it to the SD card and Luma3DS uses it when the game starts. Nothing is installed and your game isn't modified.
 
-**For now this route is for Azahar only.** On a real 3DS it crashes, for example when you start a new Inazuma Eleven 1 game: Luma writes its own file-redirect code into the same spare space in the game code that my code patch uses. I haven't fixed it in build 2.1. An old Route 3 folder left on the SD card crashes Routes 1 and 2 the same way, so delete it before you switch.
+**Pick the pack by where you play.** On a real 3DS, use the base pack, whether or not Nintendo's v1.4.0 update is installed. The console doesn't use that update with the v2.5.0 base game, because the base carries a newer revision number, so it runs the base game's code, and the base pack is built for that. Azahar uses the update whenever it's installed, so there you take the with_update pack if the update is installed and the base pack if it isn't. The wrong pack crashes, for example right after the Inazuma Eleven 1 opening video. A Route 3 folder left on the SD card can also break Routes 1 and 2, so delete it before you switch.
 
 ### What you need
 
-- A 3DS with Luma3DS and the Japanese game (base v2.5.0, the eShop version) installed, with the v1.4.0 update (see [Which game version you need](#which-game-version-you-need)). The pack is built for the game code in that update, so it won't work properly without it.
+- A 3DS with Luma3DS, or Azahar, with the Japanese game (base v2.5.0, the eShop version) installed (see [Which game version you need](#which-game-version-you-need)). On a 3DS the v1.4.0 update makes no difference to this route. In Azahar it decides the pack, as above.
 - About 2.4 GB free on the SD card for English voices, 2.0 GB for Japanese voices.
-- One choice to make: the voices.
+- Two choices to make: the pack for where you play, and the voices.
 
-| Voices | Pack | Files | Unzipped size (bytes) |
-|---|---|---:|---:|
-| English (default) | IE123_EN_luma_with_update.zip | 1,233 | 2,436,140,748 |
-| Japanese | IE123_EN_luma_with_update_jpvoices.zip | 8 | 2,021,708,412 |
+| Where you play | Voices | Pack | Files | Unzipped size (bytes) |
+|---|---|---|---:|---:|
+| Real 3DS, or Azahar without the update | English (default) | IE123_EN_luma_base.zip | 1,233 | 2,436,140,689 |
+| Real 3DS, or Azahar without the update | Japanese | IE123_EN_luma_base_jpvoices.zip | 8 | 2,021,708,353 |
+| Azahar with the v1.4.0 update | English (default) | IE123_EN_luma_with_update.zip | 1,233 | 2,436,140,748 |
+| Azahar with the v1.4.0 update | Japanese | IE123_EN_luma_with_update_jpvoices.zip | 8 | 2,021,708,412 |
 
 The English pack has far more files because the English voices are loose sound files; the Japanese pack keeps the voices that are already in your game. The zip sizes and hashes are on the [hashes page](HASHES.md).
 
@@ -193,7 +195,7 @@ You get the English title menu (New Game, Continue, and Multiplayer, or Connect 
 
 - Game patching is on.
 - The folder name is exactly `00040000000BB800`.
-- The v1.4.0 update is installed.
+- You have the right pack: the base pack on a real 3DS, and in Azahar the with_update pack only if the update is installed.
 
 Then tell me on the [Issues page](https://github.com/Akoi89/ie123-3ds-english-patch/issues).
 
@@ -204,9 +206,10 @@ Delete the folder `SD:\luma\titles\00040000000BB800`. The game goes back to Japa
 ### What I checked and what I didn't
 
 - **Azahar, with the same folder layout Luma uses, both voice packs, on a game with the v1.4.0 update:** all three games reached English title screens, the Inazuma Eleven 2 Task line, Items popup and Special Moves names showed whole, and Azahar's log showed every file in the pack being picked up (and, for the Japanese pack, no sound files being replaced). I couldn't judge the voices themselves, only the screen.
-- **Real 3DS with real Luma3DS:** it crashes (see the note at the top of this section).
+- **Real 3DS with real Luma3DS (my original 3DS, eShop base v2.5.0), base pack with English voices:** Inazuma Eleven 1 past the name entry to the football club, and Inazuma Eleven 2 and 3 walking around town, all in English with no crash. I ran Inazuma Eleven 1 again with Nintendo's v1.4.0 update installed and it was the same. With the update installed, the with_update pack crashed right after the Inazuma Eleven 1 opening video.
+- **Azahar, base pack without the update:** all three games reached their first text box in English.
 - **Not checked:**
-  - Which game-ID folder Luma uses when the update is installed, and whether it replaces the update's own files. If it doesn't, the pack would show English text but miss a few fixes, or do nothing at all.
+  - The Japanese-voice packs on a real 3DS.
   - How Luma copes with the English pack's 1,233 loose files on a slow SD card.
 
 ## Known differences between the routes
@@ -221,7 +224,7 @@ Delete the folder `SD:\luma\titles\00040000000BB800`. The game goes back to Japa
 | Needs a dump and a PC | yes | no | no |
 | Needs custom firmware on a 3DS | yes, to install the patched copy | yes | yes |
 | Changes your game | yes, you install a patched copy | yes, installs over the update | no, delete the folder to undo |
-| Tested on a console | not with build 2.1 | yes, English voices on one original 3DS | crashes |
+| Tested on a console | not with build 2.1 | yes, English voices on one original 3DS | yes, base pack with English voices on one original 3DS |
 
 - **Banner and Manual.** Route 2's update carries no banner file, and the HOME Manual is read from the base game, which this update doesn't change. Route 3's pack holds no banner or Manual file, because HOME reads those, not the running game. So on Routes 2 and 3 I expect the banner and Manual to stay as they are on your Japanese game. I haven't seen HOME on those two routes (I couldn't reach it in my tests), so that's what I expect, not what I've seen. Use Route 1 if you want them English.
 - **The English extra-data title (Route 3).** HOME's Data Management only shows the English title for extra data created after the pack is in place. An old extra-data save keeps its Japanese title.

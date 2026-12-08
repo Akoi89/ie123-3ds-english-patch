@@ -20,23 +20,25 @@ Sizes are in bytes. Back to the [front page](README.md) or the [install guide](I
 | Route 2, Japanese voices, download: IE123_EN_update_v1.5.0_jpvoices.7z | 1,936,946,363 | 31cd15cbd464af3c26eb01ed3a1fc83132a76646f04b7299085e381d2823debb |
 | Route 2, English voices: IE123_EN_update_v1.5.0.cia | 2,636,731,328 | 2ebf41b71e9fc3532450a2d13a919091ad077999be4949117d95fc9aef5df1da |
 | Route 2, Japanese voices: IE123_EN_update_v1.5.0_jpvoices.cia | 2,625,348,544 | 7a46f9d9bf61e7e6abe4d4ad05582b398583ccdcc4a83829824f64410b3a1014 |
-| Route 3, English voices: IE123_EN_luma_with_update.zip | 2,041,874,902 | 0a3f0bc5351ba6688511e557d322b2f89e5838c4242fe6b6bbcdfee0c6876b8d |
-| Route 3, Japanese voices: IE123_EN_luma_with_update_jpvoices.zip | 1,679,505,141 | a16378423706e26eda94d9fc5a99eb2606291118737be8a105ea3d86803a4960 |
+| Route 3, real 3DS, English voices: IE123_EN_luma_base.zip | 2,041,850,113 | be4fcc600c70fb3b752d341ca85a1c7ea02041936ad2d9d2517a1dc84464c249 |
+| Route 3, real 3DS, Japanese voices: IE123_EN_luma_base_jpvoices.zip | 1,679,504,855 | d994d20d52eaec8d1fe02f294fe9aecbb6f99b47673d1a8315bbcb548c5eb633 |
+| Route 3, Azahar with the update, English voices: IE123_EN_luma_with_update.zip | 2,041,874,902 | 0a3f0bc5351ba6688511e557d322b2f89e5838c4242fe6b6bbcdfee0c6876b8d |
+| Route 3, Azahar with the update, Japanese voices: IE123_EN_luma_with_update_jpvoices.zip | 1,679,505,141 | a16378423706e26eda94d9fc5a99eb2606291118737be8a105ea3d86803a4960 |
 
-The rows down to the patched update files are for Route 1. The last six are for Routes 2 and 3.
+The rows down to the patched update files are for Route 1. The last eight are for Routes 2 and 3.
 
 - The decrypted base file's hash won't match anyone else's, and that's expected. Two decrypts of the same CIA differ in a few bytes near the start of the file, and the patch is built to ignore them. Check the encrypted CIA instead, then let the patch tool do the rest. The output hash is the real check.
 - The decrypted update works the same way. Its hash changes every time you decrypt it, even from the same CIA, so check the encrypted update's hash instead. The update patch takes either the encrypted or the decrypted update, and the output hash is the real check.
 - The patched `.cci` is bigger than 2 GiB. Azahar opens it fine.
 
-For Route 3, check the unzipped folder too. The big game file is `romfs\archive.fa`:
+For Route 3, check the unzipped folder too. The big game file is `romfs\archive.fa`, the same in the base and with_update packs:
 
 | Inside the pack | Size (bytes) | SHA-256 |
 |---|---:|---|
 | English voices, `romfs\archive.fa` | 2,011,472,248 | b1b7b061e2e8268fab50e4a4b1fd404a3e9b44ef28ab6ceb0789ff17b57eaf90 |
 | Japanese voices, `romfs\archive.fa` | 2,013,242,696 | f2547a29e7800da37c39efd52f840b05c94b3d66158651d6307610d0328fc53b |
 
-The unzipped English pack is 1,233 files and 2,436,140,748 bytes. The unzipped Japanese pack is 8 files and 2,021,708,412 bytes.
+Unzipped, the English packs are 1,233 files and the Japanese packs 8 files. In bytes: English base pack 2,436,140,689, English with_update pack 2,436,140,748, Japanese base pack 2,021,708,353, Japanese with_update pack 2,021,708,412.
 
 ### Checking a file in Windows PowerShell
 
