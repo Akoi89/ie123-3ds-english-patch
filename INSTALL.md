@@ -44,6 +44,7 @@ There are two variants. **English voices is the default.** The Japanese-voice va
 
 - Use the update patch that matches your base patch. English base with English update, Japanese base with Japanese update.
 - The English HOME Manual is inside the base game patch. There's no separate manual file.
+- Build 2.1 changed only the update patches: in builds 1 and 2 a real 3DS skipped the patched update and ran the patched base on its own. If you already made your patched base from build 2, you don't need to redo it: apply the new update patch to your original v1.4.0 update dump.
 
 ### Apply the patch
 
@@ -69,7 +70,7 @@ There are two variants. **English voices is the default.** The Japanese-voice va
 
 ### Installing on a 3DS console
 
-This route hasn't been tried on a real 3DS yet. I checked every file it makes on the PC, but nobody has installed it on a console so far, so please tell me how it goes.
+This route hasn't been tried on a real 3DS with build 2.1 yet. One tester installed it with build 2, but the console skipped the update then (see the build 2.1 note above). I checked every file it makes on the PC, so please tell me how it goes.
 
 You need a 3DS with Luma3DS and FBI (the usual 3ds.hacks.guide setup), and about 8 GB free on the PC for this part. The patched game won't run without Luma3DS.
 
@@ -112,17 +113,19 @@ One update file carries the patched game files and has a newer version number (v
 
 Both are the same update (title 0004000E000BB800, version 1.5.0). The text, menus and pictures are the same in both. Only the voice and music files differ.
 
+Build 2.1: the update in builds 1 and 2 carried a revision number that a real 3DS didn't accept, so the console skipped it and ran the Japanese game. Azahar doesn't check this, so my tests missed it. Build 2.1 raises that number. If you installed build 1 or 2, install the new `.cia` over the old one.
+
 ### Install it
 
 1. Unpack the `.7z` on your PC. FBI can't install the `.7z` itself, or a download link to it. Check the `.cia`'s size and SHA-256 against the hashes page (the PowerShell commands are on the [hashes page](HASHES.md#checking-a-file-in-windows-powershell)).
 2. If you have any Luma `code.ips` or game-patching folder for this game on the SD card (from Route 3 or an older test), remove it first. It would change the same files.
-3. If you're on a console, back up your save with Checkpoint first. It's a precaution: I tried this on Azahar only, and I haven't seen how FBI treats the save.
+3. If you're on a console, back up your save with Checkpoint first. It's a precaution: I tried this on Azahar and on one New 3DS (installed there with Custom Install, not FBI), and I haven't seen how FBI treats the save.
 4. Azahar: File, Install CIA, and pick the file. 3DS: copy it to the SD card (a folder called `cia` works), open FBI, find it and choose "Install CIA". Install it as an update, over the game you already have. You don't need to remove anything yourself.
 5. Start the game from the normal game icon. There's no new icon for the update.
 
 ### How to tell it worked
 
-The title screens are in English: New Game, Continue, and Multiplayer (Connect in Inazuma Eleven 3). In the games I tried (Inazuma Eleven 1 and 2, and Team Ogre Attacks) the field screens, the menus and the Items popup in Inazuma Eleven 2 ("Special Moves" fits inside its box) all showed English. The game select screen comes first and says `Test  2` in the bottom right corner with this build. If it still says Ver.1.1, the patch didn't apply. On a 3DS, highlight the update entry in FBI's Titles (Title ID 0004000E000BB800): its version on the top screen should say 1104 (1.5.0). If you still see はじめから / つづきから, or there's no update entry, or it still says 1088 (1.4.0), the patch didn't apply: tell me on the [Issues page](https://github.com/Akoi89/ie123-3ds-english-patch/issues) which route you used, which device (for example New 3DS, Old 3DS, 2DS or Azahar), and what FBI or Azahar said at the end of the install.
+The title screens are in English: New Game, Continue, and Multiplayer (Connect in Inazuma Eleven 3). In the games I tried (Inazuma Eleven 1 and 2, and Team Ogre Attacks) the field screens, the menus and the Items popup in Inazuma Eleven 2 ("Special Moves" fits inside its box) all showed English. The game select screen comes first and says `Test  2` in the bottom right corner with this build. If it still says Ver.1.1, the console is running the Japanese game and the update isn't in use. On a 3DS, highlight the update entry in FBI's Titles (Title ID 0004000E000BB800): its version on the top screen should say 1104 (1.5.0). If you still see はじめから / つづきから, or there's no update entry, or it still says 1088 (1.4.0), the patch didn't apply: tell me on the [Issues page](https://github.com/Akoi89/ie123-3ds-english-patch/issues) which route you used, which device (for example New 3DS, Old 3DS, 2DS or Azahar), and what FBI or Azahar said at the end of the install.
 
 ### Going back
 
@@ -132,11 +135,15 @@ The update only adds to the Japanese game, and the game's save belongs to the ba
 
 Checked in Azahar, for both the English-voice and the Japanese-voice file: the file's contents against the build, all three games booting to English (Inazuma Eleven 1 and 2, and the Ogre game), the Task line and Items popup in Inazuma Eleven 2 showing whole, and the saves staying the same after each boot. One note: after I booted the Ogre game from the Azahar game-select screen, the select screen's own file (`Menu.sav`) had changed, because it remembers which game you picked last. The Ogre save itself was the same.
 
-Not checked: a real 3DS, installing it through Azahar's Install CIA menu (I put the files into Azahar's folders directly when testing), a cartridge copy, and listening to the voices and the title music (I only had the screen, so I can't say yet which voices play). Whether HOME shows the English extra-data icon after this install is also unchecked.
+Checked on a real 3DS (my own New 3DS, the English-voices file of build 2.1): the game select in English with `Test  2`, the Inazuma Eleven 1 title screen and save-slot screen in English, and Inazuma Eleven 1 as far as the clubroom with English text and English voices. Nothing further was tried there.
+
+Not checked: the Japanese-voice file, Inazuma Eleven 2 and 3 and anything later in Inazuma Eleven 1 on a real 3DS, installing it through Azahar's Install CIA menu (I put the files into Azahar's folders directly when testing), a cartridge copy, and, on Azahar, listening to the voices and the title music (I only had the screen there). Whether HOME shows the English extra-data icon after this install is also unchecked.
 
 ## Route 3: Luma pack
 
 Luma3DS can load replacement game files from the SD card in place of the ones inside the game (Luma calls this game patching). This pack is a folder of those files. You copy it to the SD card and Luma3DS uses it when the game starts. Nothing is installed and your game isn't modified.
+
+**For now this route is for Azahar only.** On a real 3DS it crashes, for example when you start a new Inazuma Eleven 1 game: Luma writes its own file-redirect code into the same spare space in the game code that my code patch uses. I haven't fixed it in build 2.1. An old Route 3 folder left on the SD card crashes Routes 1 and 2 the same way, so delete it before you switch.
 
 ### What you need
 
@@ -171,7 +178,7 @@ Delete the folder `SD:\luma\titles\00040000000BB800`. The game goes back to Japa
 
 Checked in Azahar, with the same folder layout Luma uses: the pack on a game with the v1.4.0 update, for both English and Japanese voices. In both, all three games reached English title screens, the Inazuma Eleven 2 Task line, Items popup and Special Moves names showed whole, and Azahar's log showed every file in the pack being picked up (and, for the Japanese pack, no sound files being replaced). I couldn't judge the voices themselves, only the screen.
 
-Not checked: a real 3DS and real Luma3DS. That matters more here than for the other routes, because I couldn't confirm which game-ID folder Luma uses when the update is installed, or that it replaces the update's own files. If it doesn't, the update pack would show English text but miss a few fixes, or do nothing at all. I also haven't seen how Luma copes with the English pack's 1,233 loose files on a slow SD card.
+On a real 3DS with real Luma3DS this route crashes (see the note at the top of this section). I also couldn't confirm which game-ID folder Luma uses when the update is installed, or that it replaces the update's own files. If it doesn't, the update pack would show English text but miss a few fixes, or do nothing at all. I also haven't seen how Luma copes with the English pack's 1,233 loose files on a slow SD card.
 
 ## Known differences between the routes
 
@@ -185,7 +192,7 @@ Not checked: a real 3DS and real Luma3DS. That matters more here than for the ot
 | Needs a dump and a PC | yes | no | no |
 | Needs custom firmware on a 3DS | yes, to install the patched copy | yes | yes |
 | Changes your game | yes, you install a patched copy | yes, installs over the update | no, delete the folder to undo |
-| Tested on a console | no | no | no |
+| Tested on a console | not with build 2.1 | yes, English voices on one New 3DS | crashes |
 
 - **Banner and Manual.** Route 2's update carries no banner file, and the HOME Manual is read from the base game, which this update doesn't change. Route 3's pack holds no banner or Manual file, because HOME reads those, not the running game. So on Routes 2 and 3 I expect the banner and Manual to stay as they are on your Japanese game. I haven't seen HOME on those two routes (I couldn't reach it in my tests), so that's what I expect, not what I've seen. Use Route 1 if you want them English.
 - **The English extra-data title (Route 3).** HOME's Data Management only shows the English title for extra data created after the pack is in place. An old extra-data save keeps its Japanese title.

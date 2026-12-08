@@ -10,16 +10,16 @@ Sizes are in bytes. Back to the [front page](README.md) or the [install guide](I
 | Update after decrypting on the PC | 9,855,936 | varies, see the note below |
 | IE123_EN_base.xdelta | 950,012,538 | 38b9ff1db77b148f2e9df82b72630a62d0fcf4202acf998ca0cf23aba6310099 |
 | IE123_EN_base_jpvoices.xdelta | 727,436,741 | 07210be7e1e55a7ce917474b2f931c1404c73f21787fa55810c7b60b261101b1 |
-| IE123_EN_update.xdelta | 4,854,137 | fec768e3b4414cb1898faa6ce8ba623204a428f925bff92bc248feb8b8bb6137 |
-| IE123_EN_update_jpvoices.xdelta | 4,854,086 | e38c43f57f9f900354f872f4b0d01be933c757fe4cfdff035725a31913f45ddc |
+| IE123_EN_update.xdelta | 4,854,087 | 79446aa13a2368a554079d202ac002f6bb5ecc1ba3d11ff98497de30f301f918 |
+| IE123_EN_update_jpvoices.xdelta | 4,854,082 | 2e4d0888c48e7cd4c7d7ba3f81bbe7867000a741b1fabb9161e351d4fcdf0a12 |
 | Patched base, English voices (.cci) | 2,636,898,304 | d146c5d806213f4f9282d811806963a05c0bcd456b5e6d1263a52ba2c8adf83b |
 | Patched base, Japanese voices (.cci) | 2,625,609,728 | a00a70a6e3bc74f9d1723caed4cb12b3c760b2178b16592b964f840efdf43f87 |
-| Patched update, English voices (.cia) | 9,855,936 | 64e764d7c3708e5b72b96be34b5012c0c75c6f184b6de9ee989e599300da1496 |
-| Patched update, Japanese voices (.cia) | 9,855,936 | e8c4028a41493827ae9cfd27b59311967a2ea91196b5a8120978d2012d5c503f |
-| Route 2, English voices, download: IE123_EN_update_v1.5.0.7z | 1,942,146,003 | 4a16a4cd9f472f297982c490988f8d6108d6dbdbe657fdbc842f95785f061d55 |
-| Route 2, Japanese voices, download: IE123_EN_update_v1.5.0_jpvoices.7z | 1,936,956,757 | 96b1b890625d973fecbc9355bf0591317974f2ef91e5861d3bd64cf75826fb15 |
-| Route 2, English voices: IE123_EN_update_v1.5.0.cia | 2,636,731,328 | 5bbad66cfe730333a5d3e6b89897f27382facbb9e61f93db3d2c04894eb1c978 |
-| Route 2, Japanese voices: IE123_EN_update_v1.5.0_jpvoices.cia | 2,625,348,544 | bd52784633c922e57e8992d97fd5efbdbec00d2072986d4855c7ab9d55ca684a |
+| Patched update, English voices (.cia) | 9,855,936 | 004179395a654ed7ae52c059bcf46b4c111f8cd1d866917ec3a11d0fe0c0e0dd |
+| Patched update, Japanese voices (.cia) | 9,855,936 | 6826d62fcb978d12c7bdff707f15f45dccd1d95f20d05c0c968c94552c7a560e |
+| Route 2, English voices, download: IE123_EN_update_v1.5.0.7z | 1,942,142,123 | 61d0e21a7eb61c3d570316426691768b27e414f3b814e52d8e5fd5736d0cb55c |
+| Route 2, Japanese voices, download: IE123_EN_update_v1.5.0_jpvoices.7z | 1,936,946,363 | 31cd15cbd464af3c26eb01ed3a1fc83132a76646f04b7299085e381d2823debb |
+| Route 2, English voices: IE123_EN_update_v1.5.0.cia | 2,636,731,328 | 2ebf41b71e9fc3532450a2d13a919091ad077999be4949117d95fc9aef5df1da |
+| Route 2, Japanese voices: IE123_EN_update_v1.5.0_jpvoices.cia | 2,625,348,544 | 7a46f9d9bf61e7e6abe4d4ad05582b398583ccdcc4a83829824f64410b3a1014 |
 | Route 3, English voices: IE123_EN_luma_with_update.zip | 2,041,874,902 | 0a3f0bc5351ba6688511e557d322b2f89e5838c4242fe6b6bbcdfee0c6876b8d |
 | Route 3, Japanese voices: IE123_EN_luma_with_update_jpvoices.zip | 1,679,505,141 | a16378423706e26eda94d9fc5a99eb2606291118737be8a105ea3d86803a4960 |
 

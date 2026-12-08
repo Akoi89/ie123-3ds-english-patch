@@ -4,17 +4,19 @@ Back to the [front page](README.md).
 
 ## Testing status
 
-Finished: every patch rebuilds its target byte for byte from my own dump, from a second independent decrypt, and from copies with the file header scrambled. The patched game boots all four titles (Inazuma Eleven 1, 2, and 3 Ogre and Spark) to English menus in Azahar. The HOME Menu banner, icon and Manual are English inside the patched file (I checked the file, not HOME itself).
+Finished: every patch rebuilds its target byte for byte from my own dump, from a second independent decrypt, and from copies with the file header scrambled. The patched game boots all four titles (Inazuma Eleven 1, 2, and 3 Ogre and Spark) to English menus in Azahar. The HOME Menu banner, icon and Manual are English inside the patched file (I checked the file, not HOME itself). On a real 3DS (my own New 3DS, eShop base v2.5.0), Route 2 with the English-voices file of build 2.1 reaches the game select in English with `Test  2` in the bottom right corner, then the Inazuma Eleven 1 title screen and save-slot screen in English, and Inazuma Eleven 1 as far as the clubroom with English text and English voices.
 
-Not tried yet: a real 3DS, and dumps from any console but mine. Until a tester reports back, it's tested on Azahar only. If you try it on a console, please tell me your 3DS model, its firmware version and whether you installed the update. The encrypted hashes on the [hashes page](HASHES.md) come from one console, so if you're one of the first to try it, please also tell me your encrypted base CIA's SHA-256, whether it matches or not.
+Not tried yet: Route 1 and the Japanese-voice files on a real 3DS, Inazuma Eleven 2 and 3 on a real 3DS, anything past the clubroom in Inazuma Eleven 1 on a real 3DS, and dumps from any console but mine. Apart from the run above, it's tested on Azahar only. If you try it on a console, please tell me your 3DS model, its firmware version and whether you installed the update. The encrypted hashes on the [hashes page](HASHES.md) come from one console, so if you're one of the first to try it, please also tell me your encrypted base CIA's SHA-256, whether it matches or not.
 
-Routes 2 and 3 are new in this build and were tried on Azahar only, with both English and Japanese voices. If you use one of them, please tell me which one, your console and how it went. A report from a real 3DS is the most useful thing you can send.
+Routes 2 and 3 were tried on Azahar, with both English and Japanese voices. Route 3 crashes on a real 3DS for now (see Known problems), so please use it on Azahar only. If you use Route 1 or 2, please tell me which one, your console and how it went. A report from a real 3DS is the most useful thing you can send.
+
+If you tried build 1 or 2 on a console, the console skipped my update. On Route 2 you saw the plain Japanese game, and on Route 1 my patched base game ran on its own, a version I'd only checked as far as the first text box of each game. Azahar doesn't check this, which is why my tests missed it. On Route 2 the game select shows `Test  2` once the update is in use; if it still shows Ver.1.1, the update isn't in use.
 
 If you hit a crash, garbled text or a line that doesn't fit its box, I'd like to hear about it. A screenshot and where in the game it happened is plenty.
 
 ## Please check these if you get there
 
-I don't have saves that far in, a second console or a real 3DS, so I haven't seen these. If you get there, please tell me how they look:
+I don't have saves that far in or a second console, and on a real 3DS I've only got as far as the Inazuma Eleven 1 clubroom, so I haven't seen these. If you get there, please tell me how they look:
 
 - Later Inazuma Eleven 1: a match with a goal shout, half time, the second half or extra time, the Items rows and Play Records.
 - Later Inazuma Eleven 2: the training result labels and the Friends page.
@@ -40,5 +42,7 @@ I don't have saves that far in, a second console or a real 3DS, so I haven't see
 - On Inazuma Eleven 3, a few long names are shortened to fit, like "Stonew'l".
 - Routes 2 and 3: I haven't seen the HOME Menu banner or HOME Manual in English on these routes, and I don't expect them to change. Use Route 1 if you want them.
 - Route 3: the English title in HOME's Data Management only appears for extra data created after you install the pack.
-- Routes 2 and 3: I couldn't judge the voices, only the screen.
+- Route 3 crashes on a real 3DS, for example when you start a new Inazuma Eleven 1 game. Luma writes its own file-redirect code into the same spare space in the game code that my code patch uses. Not fixed in build 2.1, so use Route 3 on Azahar only for now.
+- A tester's console crashed when choosing side tackle in the first Inazuma Eleven 1 match. That was Route 1 with build 2, while the console was skipping my update and running my patched base game on its own. Build 2.1 makes the console use the update, so I expect it's gone, but I haven't checked, so please tell me if it still happens.
+- Routes 2 and 3: I couldn't judge the voices on Azahar, only the screen. On a real 3DS I've heard the English voices of Route 2 only.
 - Route 1: I checked the English HOME banner, icon and Manual inside the patched game file, but I haven't seen them in HOME on a real 3DS. If yours looks wrong, tell me what you see.
