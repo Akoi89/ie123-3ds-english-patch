@@ -1,10 +1,10 @@
-# Inazuma Eleven 1, 2, 3!! English patch (3DS), tester build 3
+# Inazuma Eleven 1, 2, 3!! English patch (3DS), tester build 3.1
 
 An unofficial English patch for the Japanese 3DS compilation that has Inazuma Eleven 1, 2 and 3!! (the Ogre and Spark versions of the third game) in one title. The English is British, and I've tried to match the official English releases wherever they exist. This download has no game data in it, only patches.
 
-Build 3 is a large update on 2.1. It fixes the scout screens in the first game, names cut off on the duel plates, dropped accents, a lot of small pictures and menus in the second and third games, and more (the full list is on the change list). Every route has new files, so if you have an earlier build, redo your route with these: Route 1 needs both patches again, Route 2 needs the new file installed over the old one, and Route 3 needs the old folder deleted and the new pack unzipped. Your saves carry over. If you have build 1 or 2, note that a real 3DS skipped the update in those; build 2.1 fixed that and build 3 keeps it.
+Build 3.1 is build 3 plus three fixes: Inazuma Eleven 1's Equip screen crashed a real 3DS on Route 3's base pack and on Route 1 without the update, two Swap Members messages in Inazuma Eleven 1 were empty or split partway through a word, and a few song pictures in Extras needed cleaning up. Build 3 was a large update on 2.1 that fixed the scout screens in the first game, names cut off on the duel plates, dropped accents, a lot of small pictures and menus in the second and third games, and more (the full list is on the change list). Every route has new files, so if you have an earlier build, redo your route with these: Route 1 needs both patches again, Route 2 needs the new file installed over the old one, and Route 3 needs the old folder deleted and the new pack unzipped. Your saves carry over. If you have build 1 or 2, note that a real 3DS skipped the update in those; build 2.1 fixed that and later builds keep it.
 
-I've tested build 3 on the Azahar emulator. It hasn't been on a real 3DS yet. My earlier test of build 2.1 on one original 3DS (Routes 2 and 3, English voices) went fine, so reports from consoles are wanted. Problems and screenshots go to the [Issues page](https://github.com/Akoi89/ie123-3ds-english-patch/issues).
+I've tested 3.1 on the Azahar emulator, and briefly on my original 3DS with Route 3's base pack and English voices, where the Equip screen now opens. Build 3 on that console is how the Equip crash turned up, and build 2.1 went fine there on Routes 2 and 3. Other routes and consoles haven't run 3.1 yet, so reports from consoles are wanted. Problems and screenshots go to the [Issues page](https://github.com/Akoi89/ie123-3ds-english-patch/issues).
 
 Everything the patch changes, and where it follows the official English releases, is on the [change list](CHANGES.md).
 
@@ -57,7 +57,7 @@ Full walkthroughs, with the commands, are in the [install guide](INSTALL.md).
 2. Remove any Luma game-patching folder for this game from the SD card.
 3. On a 3DS, back up your save with Checkpoint first.
 4. Azahar: File, Install CIA. 3DS: open FBI and choose Install CIA, over the game you already have.
-5. Start the game from its normal icon. The game select screen comes first and should say `Test  3` in the bottom right corner. If it still says Ver.1.1, the update didn't apply, and if it says `Test  2` you're still on the old file. Pick a game: its title screen should be in English (New Game, Continue). On a 3DS you can also check in FBI: in Titles, highlight the update entry (Title ID 0004000E000BB800), and its version on the top screen should say 1104 (1.5.0). That's the same number as build 2.1, so use the `Test  3` on the game select to tell the builds apart.
+5. Start the game from its normal icon. The game select screen comes first and should say `Test  3.1` in the bottom right corner. If it still says Ver.1.1, the update didn't apply, and if it says `Test  3` or `Test  2` you're still on an old file. Pick a game: its title screen should be in English (New Game, Continue). On a 3DS you can also check in FBI: in Titles, highlight the update entry (Title ID 0004000E000BB800), and its version on the top screen should say 1104 (1.5.0). That's the same number as builds 2.1 and 3, so use the `Test  3.1` on the game select to tell the builds apart.
 6. If the menus are still Japanese, the update entry is missing, or its version still says 1088 (1.4.0), the patch didn't apply. Tell me on the [Issues page](https://github.com/Akoi89/ie123-3ds-english-patch/issues) which route you used, which device (for example New 3DS, Old 3DS, 2DS or Azahar), and what FBI or Azahar said at the end of the install.
 
 **Route 3, Luma pack** ([full steps](INSTALL.md#route-3-luma-pack))
@@ -91,8 +91,8 @@ Some players in all three games only unlock through StreetPass. If your 3DS has 
 - Accented letters in a name take the room of two ordinary letters, and a name with one shows odd characters on a game without this build, over wireless included.
 - If you continue a save from the unpatched Japanese Inazuma Eleven 1 or 3, the place name and Task line should now be English straight away. I've only seen that on one Inazuma Eleven 1 test save.
 - On a real 3DS, Route 3's with_update pack crashes right after the Inazuma Eleven 1 opening video. Use the base pack on a console; the with_update pack is for Azahar with the update installed.
-- A tester's console crashed when choosing side tackle in the first Inazuma Eleven 1 match. That was Route 1 with build 2, while the console was skipping my update and running my patched base game on its own. Builds 2.1 and 3 make the console use the update, so I expect it's gone, but I haven't checked, so please tell me if it still happens.
-- On Routes 2 and 3 I expect the HOME banner and Manual to stay Japanese, though I haven't seen HOME on them. The only voices I've heard on those routes are Route 2's English voices, on one original 3DS.
+- A tester's console crashed when choosing side tackle in the first Inazuma Eleven 1 match. That was Route 1 with build 2, while the console was skipping my update and running my patched base game on its own. From 2.1 on, the console uses the update, so I expect it's gone, but I haven't checked, so please tell me if it still happens.
+- On Routes 2 and 3 the HOME banner and Manual stay Japanese. I've seen that on Route 3 on an original 3DS, and I expect the same on Route 2. I've heard the English voices on Routes 2 and 3 on an original 3DS, but not the Japanese voices on either.
 
 The full list, and what I'd like testers to look at, is on the [testing page](TESTING.md). Sizes and hashes for every file are on the [hashes page](HASHES.md).
 

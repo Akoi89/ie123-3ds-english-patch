@@ -2,7 +2,14 @@
 
 Back to the [front page](README.md).
 
-This is the change list for tester build 3 of my English patch for Inazuma Eleven 1, 2, 3!! on 3DS. Part A is what you'll see compared with the Japanese game, apart from the few spots listed on the [testing page](TESTING.md). Part B is where I followed the official English releases (the DS games, the American 3DS Inazuma Eleven 1 and the European 3DS Inazuma Eleven 3), and where I didn't.
+This is the change list for tester build 3.1 of my English patch for Inazuma Eleven 1, 2, 3!! on 3DS. Part A is what you'll see compared with the Japanese game, apart from the few spots listed on the [testing page](TESTING.md). Part B is where I followed the official English releases (the DS games, the American 3DS Inazuma Eleven 1 and the European 3DS Inazuma Eleven 3), and where I didn't.
+
+## Version history
+
+- 3.1: Inazuma Eleven 1's Equip screen no longer crashes a real 3DS on Route 3's base pack or on Route 1 without the update; the Swap Members messages in Inazuma Eleven 1 show in full; a few song pictures in Extras are cleaned up.
+- 3: the scout screens, duel name plates, move-name banners, accents, Super Link screens, Organise team, name entry and many small pictures and menus.
+- 2.1: a real 3DS uses my update now (builds 1 and 2 had it skipped).
+- 1 and 2: the first tester builds.
 
 ## Part A: what the patch changes
 
