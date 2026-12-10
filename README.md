@@ -91,6 +91,7 @@ Some players in all three games only unlock through StreetPass. If your 3DS has 
 - Accented letters in a name take the room of two ordinary letters, and a name with one shows odd characters on a game without this build, over wireless included.
 - If you continue a save from the unpatched Japanese Inazuma Eleven 1 or 3, the place name and Task line should now be English straight away. I've only seen that on one Inazuma Eleven 1 test save.
 - On a real 3DS, Route 3's with_update pack crashes right after the Inazuma Eleven 1 opening video. Use the base pack on a console; the with_update pack is for Azahar with the update installed.
+- One tester's Azahar crashed right after the opening song on Route 3, and Route 2 booted fine on the same setup. I haven't been able to make it crash here. If Route 3 crashes in Azahar for you, undo it and use Route 2.
 - A tester's console crashed when choosing side tackle in the first Inazuma Eleven 1 match. That was Route 1 with build 2, while the console was skipping my update and running my patched base game on its own. From 2.1 on, the console uses the update, so I expect it's gone, but I haven't checked, so please tell me if it still happens.
 - On Routes 2 and 3 the HOME banner and Manual stay Japanese. I've seen that on Route 3 on an original 3DS, and I expect the same on Route 2. I've heard the English voices on Routes 2 and 3 on an original 3DS, but not the Japanese voices on either.
 
