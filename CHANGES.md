@@ -2,10 +2,13 @@
 
 Back to the [front page](README.md).
 
-This is the change list for tester build 4 of my English patch for Inazuma Eleven 1, 2, 3!! on 3DS. Part A is what you'll see compared with the Japanese game, apart from the few spots listed on the [testing page](TESTING.md). Part B is where I followed the official English releases (the DS games, the American 3DS Inazuma Eleven 1 and the European 3DS Inazuma Eleven 3), and where I didn't.
+This is the change list for version 5, the first version for everyone rather than just testers, of my English patch for Inazuma Eleven 1, 2, 3!! on 3DS. Part A is what you'll see compared with the Japanese game, apart from the few spots listed on the [testing page](TESTING.md). Part B is where I followed the official English releases (the DS games, the American 3DS Inazuma Eleven 1 and the European 3DS Inazuma Eleven 3), and where I didn't.
+
+**What you need:** your own eShop copy of the game (base v2.5.0 plus the v1.4.0 update), and a 3DS with custom firmware or the Azahar emulator on PC. Cartridge dumps aren't supported.
 
 ## Version history
 
+- 5: the first version for everyone, with a batch of fixes I finished before tester build 4 that never made it into that build; the detail is in Part A below. The program file changed, so new and old files must not be mixed.
 - 4: the scout search screens in Inazuma Eleven 1 and 2 are fixed (Inazuma Eleven 1's school name plate broke up, Inazuma Eleven 2's school plates had wrong letters and its header now shows the school name, "Search again" no longer spills onto the Cancel button, and Inazuma Eleven 2's "Same search / Change search / Cancel" screen no longer overprints), the name tags over players on the pitch in Inazuma Eleven 1 and 3 are evenly spaced, long team names no longer run into the page number on Inazuma Eleven 1's Rival Teams list, team names on the pre-match plates, full names on Inazuma Eleven 1's binder cards, the "Team name" label, the key item message, and stray letters on an Ogre result card are fixed. The Player Binder's squeezed "Confirm" button reads OK, Inazuma Eleven 2's Inablog "Comment" label, the God Hand and Majin lines on its Commands screen, its item pickup messages and the training "cleared!" pop-up are fixed, the "Friends" label on its Organise team screen no longer touches the L button, "0 Wins" and "4 mins" on Inazuma Eleven 3's save slots have a gap before the word, the SD Card Link title and a museum picture in Extras are cleaned up, and some lettering was smoothed. The main program file matches 3.1's, but some game code in the data changed.
 - 3.1: Inazuma Eleven 1's Equip screen no longer crashes a real 3DS on Route 3's base pack or on Route 1 without the update; the Swap Members messages in Inazuma Eleven 1 show in full; a few song pictures in Extras are cleaned up.
 - 3: the scout screens, duel name plates, move-name banners, accents, Super Link screens, Organise team, name entry and many small pictures and menus.
@@ -22,7 +25,12 @@ This is the change list for tester build 4 of my English patch for Inazuma Eleve
 - Lines from the official English script that have an accent, like "Chi è?" and "Sì! Certo!", now show it. Before, the accent was missing.
 - In Inazuma Eleven 2 conversations, the speaker's name shown with each line is in English.
 - The place name in the top left and the Task line (your current objective) are English. If you continue a save from the unpatched Japanese Inazuma Eleven 1 or 3, they should now be English straight away. I've only seen that on a test save for Inazuma Eleven 1.
-- The English is British in all three games. Where the official English text says "soccer", I kept it.
+- Many spellings are corrected, and leftover Japanese in item names and descriptions, and in Inazuma Eleven 3 and Ogre tournament names, is now English.
+- Inazuma Eleven 1's objective "Hit thelocker" reads "Hit the locker", and a line that used to show a code on screen now reads in full.
+- The scout message in Inazuma Eleven 1 and 2 puts the player's name on its own line and says where to type it. Blog posts use the game's own "Connect Mode" wording.
+- In Inazuma Eleven 3, team lists sort by English names.
+- In Inazuma Eleven 2, a console could crash when a scouted player joined the team. I moved the message, and the recruit scene now plays through on my original 3DS.
+- The English is British in all three games. Where the official English text says "soccer", I kept it, except in the subtitles of Inazuma Eleven 1's story movies (see Part B).
 
 ### Menus and pictures
 
@@ -32,17 +40,22 @@ This is the change list for tester build 4 of my English patch for Inazuma Eleve
 - The chapter title cards are English in Inazuma Eleven 1, Inazuma Eleven 2 and Ogre.
 - Inazuma Eleven 2's Multiplayer menus are English. Some pictures on its wireless and StreetPass screens are still Japanese (see the testing page).
 - The Records screen in Inazuma Eleven 2 is laid out to fit English.
-- In Inazuma Eleven 3's Extras, the Super Link screens (Lightning Bolt and Ogre) have an English "2→3 Super Link" logo, "2→3 Premium Scouting" and "2→3 Premium Items" headers in place of "Ogre Premium Link", and the Movies list shows one hand pointer instead of two.
+- In Inazuma Eleven 3's Extras, the Super Link screens for Lightning Bolt (Spark) and Ogre have an English "2→3 Super Link" logo, "2→3 Premium Scouting" and "2→3 Premium Items" headers in place of "Ogre Premium Link", and the Movies list shows one hand pointer instead of two.
 - Names with a slash, like "Bolt/Bomb" on the Scout and Items boxes in Ogre's Premium Link, keep the slash. Before, the slash vanished.
 - Spark's Secret Collection page no longer shows a stray "2" in its title, and Bomber's "Alien Invaders Set" is whole.
 - In Inazuma Eleven 2, "Commands" sits inside its button, and "Connect Formation" has a normal gap between its words.
+- In Spark and Ogre, the Super Link help pictures are English.
+- Inazuma Eleven 2's recruit card spells Hokkaido right, and Ogre's name plate no longer draws a "Q" over the portrait.
+- The points box showed "pts" cut in two with a six-figure total. It reads "999999 P" now.
+- Small lettering is spaced better, and on Inazuma Eleven 1's wireless cards "R a i mon" reads "Raimon". I redrew %, Q, W and w, and removed a faint fringe around some menu letters. The letters on the Zombie and Nathan plate and in "Condor" no longer touch.
+- Yes, No and OK buttons had a wide hole in the middle, like "N o". I closed it wherever I could find one.
 - Several Inazuma Eleven 2 local wireless pictures and messages are fixed: a greyed button that said "Save" where the active one says "OK", a stray full stop after "Set", the host's match rules box ("Choose match rules.") wrapping onto the Confirm button, and the team name question sitting far to the right. Most of these screens need a second console, so I've seen some of them only in a local wireless test on Azahar.
 
 ### Title, logo, HOME banner and Manual
 
 - The HOME Menu banner shows the official English logo, and the game icon has English names.
 - The HOME Manual is in English.
-- Only the patch for your own dump (Route 1) changes the banner and Manual. The install-over update (Route 2) and the Luma folder (Route 3) don't, so I expect them to stay Japanese there.
+- Only the patch for your own dump (Route 1) changes the banner and Manual. The install-over update (Route 2) and the Luma folder (Route 3) don't, so on those routes they stay Japanese.
 
 ### Voices and music
 
@@ -59,11 +72,15 @@ This is the change list for tester build 4 of my English patch for Inazuma Eleve
 
 ### Fitting English on screen
 
-- Letter spacing is adjusted for English in the game's fonts, so letters mostly sit evenly instead of touching or drifting apart, on the Task line too.
+- Letter spacing is adjusted for English in the game's fonts, including on the Task line, so letters mostly sit evenly instead of touching or drifting apart.
 - Long Task lines are no longer cut off partway through.
 - Long player names in Inazuma Eleven 2's Special Moves screen now fit in the box between the arrows.
 - Long English menu lines in Inazuma Eleven 2 are split or fitted so they stay inside their boxes.
-- Long names on Inazuma Eleven 2's player cards are no longer cut off partway, and stray gaps inside some names on Inazuma Eleven 1's cards are closed.
+- Lines that ran long once a name was filled in used to split mid-word or run past their box. They wrap between words now, including "is leaving the team", the reward box, the stat rise box, the sell prompt and Inazuma Eleven 2's "Learn" prompt.
+- Team Strip lists no longer cut names off after ten letters, move manual names are whole, and long names show in full on the Items screens and player cards. Inazuma Eleven 1 and 2 full names use proper English letters, evenly spaced on scout lists and cards.
+- On Inazuma Eleven 1's scout card, the nickname of a player with a long name no longer gets pushed onto the edge of the plate, and its Items screen centres names.
+- Two overflows, in the substitution banner and Ogre's points shop, are fixed.
+- Stray gaps inside some names on Inazuma Eleven 1's cards are closed.
 - In Inazuma Eleven 1's scout screens, the club list had its "Search again" option wrapping into "Back", and long club names ("Athletics Club") wrapped onto the next row or over the "Required Friendship pts" label on the scout card. They sit on one line now.
 - Player names on the VS plate before a duel were cut off after six letters in all three games. Names up to eight letters fit now.
 - The move-name banner in Inazuma Eleven 1 matches (Illusion Ball, Wrath Shot, Death Zone and so on) was cut off at its right edge. It shows whole, and so do the Inazuma Eleven 2 banners that were cut by a letter or two.

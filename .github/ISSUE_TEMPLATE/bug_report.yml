@@ -1,0 +1,78 @@
+name: Bug report
+description: Something looks wrong, crashes or stays Japanese
+title: "[bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for trying the patch. A few quick answers help me work out what happened. If you're not sure about one, pick "not sure".
+  - type: dropdown
+    id: game
+    attributes:
+      label: Which game?
+      options:
+        - Inazuma Eleven 1
+        - Inazuma Eleven 2
+        - Inazuma Eleven 3
+        - Menu / launcher (the game select screen)
+        - Not sure
+    validations:
+      required: true
+  - type: dropdown
+    id: route
+    attributes:
+      label: Which route?
+      options:
+        - Route 1, xdelta patch (patched your own dump)
+        - Route 2, install-over update CIA
+        - Route 3, Luma pack
+    validations:
+      required: true
+  - type: dropdown
+    id: voices
+    attributes:
+      label: Which voices?
+      options:
+        - English
+        - Japanese
+    validations:
+      required: true
+  - type: dropdown
+    id: device
+    attributes:
+      label: Console or emulator?
+      options:
+        - Old 3DS / 2DS
+        - New 3DS / 2DS
+        - Azahar
+        - Other emulator
+    validations:
+      required: true
+  - type: dropdown
+    id: dump
+    attributes:
+      label: How was the game dumped? (Route 1 only)
+      options:
+        - GodMode9 encrypted dump, decrypted on the PC
+        - GodMode9 decrypt or trim
+        - Other
+        - Not sure
+        - Not applicable (Route 2 or 3)
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected and what you saw instead. If a message appeared, copy it as written.
+    validations:
+      required: true
+  - type: textarea
+    id: where
+    attributes:
+      label: Where in the game?
+      description: Which screen, scene or menu, and roughly how far into the game you were.
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot (optional)
+      description: A screenshot or photo helps a lot. Drag it into this box, or say here that you'll add one in a comment.
