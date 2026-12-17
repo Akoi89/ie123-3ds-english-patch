@@ -14,7 +14,7 @@ People on Discord have been testing the earlier tester builds on their own New 3
 
 Apart from the runs above, version 5 is tested on Azahar only, and I played only as far as my saves reach. If you try it on a console, please tell me your 3DS model, its firmware version and whether you installed the update. The encrypted hashes on the [hashes page](HASHES.md) come from one console, so if you're one of the first to try it, please also tell me your encrypted base CIA's SHA-256, whether it matches or not.
 
-On Azahar I started the final Route 3 packs for use with the update, with both English and Japanese voices, and the runs on my real 3DS above cover all three routes. On a real 3DS, Route 3 needs the base pack (see the [install guide](INSTALL.md#route-3-luma-pack)). Whichever route you use, please tell me which one, your console and how it went. A report from a real 3DS is the most useful thing you can send.
+On Azahar I started the final files of every route with both English and Japanese voices, apart from Route 3's base packs, and the runs on my real 3DS above cover all three routes. On a real 3DS, Route 3 needs the base pack (see the [install guide](INSTALL.md#route-3-luma-pack)). Whichever route you use, please tell me which one, your console and how it went. A report from a real 3DS is the most useful thing you can send.
 
 If you tried build 1 or 2 on a console, the console skipped my update. On Route 2 you saw the plain Japanese game, and on Route 1 my patched base game ran on its own. Azahar doesn't check this, which is why my tests missed it. Build 2.1 fixed it and later builds keep the fix. On Route 2 the game select shows a version starting with `v5` once the update is in use; if it still shows Ver.1.1, the update isn't in use.
 
