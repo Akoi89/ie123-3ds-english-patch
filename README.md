@@ -164,6 +164,7 @@ What you should end up with:
 
 - luishidalgoa, for the Spanish patch for this compilation (inazuma-eleven-123-spanish), and its English fork by cyrilistuff (inazuma-eleven-123-english). They're the starting point for the text tools and the file layout. luishidalgoa agreed on their issue 110 that forks and glossary reuse are fine with credit.
 - The Spanish v3.0 team: the title banner pieces in the first game's menu come from their work.
+- Everyone on Discord who tried the tester builds and told me what broke. A lot of the fixes in version 5 started with your reports.
 - Official English text, pictures and audio from the European and American releases and the DS versions are the reference wherever this patch matches them.
 - GodMode9, Batch CIA 3DS Decryptor, xdelta3, makerom, Luma3DS, FBI and Checkpoint.
 - The tooling was written with LLM assistance (Claude, through Claude Code).

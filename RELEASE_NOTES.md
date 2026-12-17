@@ -59,6 +59,7 @@ A screenshot and where you were is plenty for the [Issues page](https://github.c
 
 - luishidalgoa, for the Spanish patch for this compilation, and its English fork by cyrilistuff, the starting point for the text tools and file layout.
 - The Spanish v3.0 team, whose title banner pieces are in the first game's menu.
+- Everyone on Discord who tried the tester builds and told me what broke. A lot of the fixes in version 5 started with your reports.
 - The official English releases, the reference for text, pictures and audio.
 - GodMode9, Batch CIA 3DS Decryptor, xdelta3, makerom, Luma3DS, FBI and Checkpoint.
 - The tooling was written with LLM assistance (Claude, through Claude Code).
