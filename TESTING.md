@@ -22,7 +22,7 @@ If you hit a crash, garbled text or a line that doesn't fit its box, I'd like to
 
 I don't have saves that far in or a second console, so I haven't seen these. If you get there, please tell me how they look:
 
-- New in 5: quit a game back to the collection menu, in each of the three games. The loading logo should be English. I've seen it on Azahar, not on a real 3DS.
+- New in 5: quit a game back to the collection menu, in each of the three games. The loading logo should be English. I've seen it on Azahar and on my original 3DS.
 - New in 5: in Inazuma Eleven 2, win a scouting battle and let the new player join. The "Add a player" popup should read "Add the new team member.", its OK button should sit tight, and the game should carry on. I've seen this once on a real 3DS; I'd like to know about other saves and the Japanese-voice and Luma files.
 - New in 5: Yes, No and OK buttons in boxes: the shops, "Learn this move?" in Inazuma Eleven 2, the Help pictures called Trade complete, "Loading complete" and "Save complete". The letters should sit together, with no wide gap like "N o" or "O K".
 - New in 5: the Items screen in Inazuma Eleven 1 and 2, in the four-player view with long names such as Samantha Moonlight or Charlie Boardfield. Every letter should show in both columns, and each name should sit in the middle of its bar.
