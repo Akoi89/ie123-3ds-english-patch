@@ -84,7 +84,7 @@ The packing scripts themselves are one-offs.
 - **Hashes.** Each patch has to rebuild its target byte for byte from my own dump, from a copy with the header scrambled again, and from a fresh decrypt. A patch made without the scrambling has to fail on that fresh decrypt, which confirms the test would catch the problem.
 - **Path scan.** Every file I publish is scanned for my own folder and user names (`tools/scan_paths.py`).
 - **Byte checks.** The new build is compared against the previous one, so only the intended files changed and every fix accepted earlier is still in. These checks are one-off scripts.
-- **Emulator.** Builds ran on Azahar throughout, driven by one-off scripts, and the final Luma packs were started there with both voice sets.
+- **Emulator.** Builds ran on Azahar throughout, driven by one-off scripts, and the final Luma packs for use with the update were started there with both voice sets.
 - **Hardware.** The final version 5 files ran on my own original 3DS. The README's "How tested it is" section says which routes and voice sets that covered and what hasn't been run on a console yet. Discord testers ran earlier tester builds on their own New 3DS, New 2DS and Azahar.
 
 ## Credits

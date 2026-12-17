@@ -135,7 +135,7 @@ The save belongs to the base title, not the update. To go back, install your own
 
 ### What I checked and what I didn't
 
-- **Azahar, both voice files:** the file's contents against the build, all three games starting in English, and the saves staying the same (apart from the game select's own `Menu.sav`, which remembers your last pick).
+- **Azahar, both voice files, earlier builds:** all three games starting in English, and the saves staying the same (apart from the game select's own `Menu.sav`, which remembers your last pick). For version 5 I checked the file's contents against the build but didn't start it on Azahar.
 - **My original 3DS, English-voice file of version 5:** installed with FBI over the game, started, and the game select opening played with its subtitles. The Inazuma Eleven 2 recruit scene that used to crash a console played through on a late build of version 5.
 - **Not checked:** the Japanese-voice file on a real 3DS, and on the final English-voice file anything past the game select opening, such as long play, saving and loading. Azahar's Install CIA menu (I installed from the command line). A cartridge copy. The voices and title music on Azahar. Whether HOME shows the English extra-data icon.
 
@@ -182,7 +182,7 @@ Delete `SD:\luma\titles\00040000000BB800`. The game goes back to Japanese and no
 
 ### What I checked and what I didn't
 
-- **Azahar, same folder layout Luma uses, both voice packs:** all three games reached English title screens and first text boxes, and the log showed every file in the pack being picked up. Every file inside the zips matches what I built. I couldn't judge the voices, only the screen.
+- **Azahar, same folder layout Luma uses, both voice packs, earlier builds:** all three games reached English title screens and first text boxes, and the log showed every file in the pack being picked up. For version 5 I started the two packs for use with the update and watched the openings with their subtitles. Every file inside the zips matches what I built. I couldn't judge the voices, only the screen.
 - **My original 3DS with real Luma3DS, base pack with English voices, earlier tester builds:** Inazuma Eleven 1 to the football club, Inazuma Eleven 2 and 3 walking around town, and the Equip screen from Friends, all in English with no crash, with or without the v1.4.0 update installed. With the update installed, the with_update pack crashed after the Inazuma Eleven 1 opening video, which is why a console needs the base pack.
 - **My original 3DS with real Luma3DS, Japanese-voice base pack of version 5, update deleted:** the game select opening and all four game openings played with their subtitles.
 - **Not checked:** anything past the openings on that pack, the Japanese-voice pack with the v1.4.0 update installed, the English-voice base pack of version 5 on a real 3DS, and how Luma copes with its 1,233 loose files on a slow SD card.

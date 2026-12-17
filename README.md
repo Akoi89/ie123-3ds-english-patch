@@ -1,6 +1,6 @@
 # Inazuma Eleven 1, 2, 3!! English patch (3DS), version 5
 
-An unofficial English patch for the Japanese 3DS collection with Inazuma Eleven 1, 2 and 3!!. It translates all three games, including Firestorm, Blizzard, Spark, Bomber and Ogre, into British English and follows the official English releases wherever they exist. The download has no game data in it, only patches, so you need your own copy of the game.
+An unofficial English patch for the Japanese 3DS collection with Inazuma Eleven 1, 2 and 3!!. It translates all three games, including Firestorm, Blizzard, Spark, Bomber and Ogre, into British English and follows the official English releases wherever they exist. You need your own copy of the game: Route 1 patches a dump you make yourself, and Routes 2 and 3 go on top of the game you already have installed.
 
 **New here?** Check [what you need](#what-you-need), [pick a route](#which-route), [download one file](#which-file-do-i-download) and follow [its steps](#the-steps). Full walkthroughs are in the [install guide](INSTALL.md).
 
@@ -81,7 +81,7 @@ Every route has new files. Route 1 needs both patches again, from your original 
 
 ## How tested it is
 
-Finished: every patch rebuilds its target byte for byte from my own dump, from a copy with the file header scrambled, and from a fresh decrypt. The files of every route have been installed and started on the Azahar emulator with both voice sets, and I've looked at the changes on screen wherever a save reached them.
+Finished: every patch rebuilds its target byte for byte from my own dump, from a copy with the file header scrambled, and from a fresh decrypt. On the Azahar emulator I started the final Route 3 packs for use with the update, with both voice sets, and over the whole project I've looked at the changes on screen wherever a save reached them.
 
 On a real 3DS (my original 3DS, eShop base v2.5.0), I ran the final version 5 files on all three routes: Route 1 and Route 2 with English voices, and Route 3 (with the update deleted) with Japanese voices. On Route 1 I went through the HOME Manual, the videos and the menus of every game, and the English HOME Menu voice and text came up as they should. On Route 2 I checked the game select opening, and on Route 3 the game select opening and all four game openings. Earlier builds have been on my original 3DS too. Not run on a console with version 5 yet: Route 1 and Route 2 with Japanese voices, Route 3 with English voices, and long play or saves.
 
