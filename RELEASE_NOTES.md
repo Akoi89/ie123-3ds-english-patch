@@ -44,16 +44,22 @@ Redo your route with the new files and don't mix them with old ones, as the game
 
 The testing status is on the [testing page](TESTING.md).
 
-- A few small-font words still have a loose gap, as does a name with a "k" in Inazuma Eleven 2's blog. In dialogue, "a" and "t" sit a little apart, as in the official English release.
+- A few small-font words still have a loose gap, as does a name with a "k" in Inazuma Eleven 2's blog.
 - A few Yes, No and OK buttons may still have a wide gap, on screens I couldn't reach.
 - Two Inazuma Eleven 2 help pictures (the team match screens) still show Japanese team names inside their screenshot.
 - The captions in Inazuma Eleven 3's promo videos are part of the video and are still Japanese.
 - Some Inazuma Eleven 2 wireless and StreetPass pictures may still be Japanese, since one console can't reach them.
-- On a real 3DS, use the Route 3 base pack. The with_update pack is for Azahar with the update installed, and on a console it can crash after the Inazuma Eleven 1 opening video.
 - One tester's Azahar crashed on Route 3; if it happens, use Route 2.
-- On Routes 2 and 3 the HOME banner and Manual stay Japanese. Route 1 changes them.
 
 A screenshot and where you were is plenty for the [Issues page](https://github.com/Akoi89/ie123-3ds-english-patch/issues).
+
+## Good to know
+
+These aren't bugs, just things that work differently from what you might expect.
+
+- In dialogue, "a" and "t" sit a little apart, as in the official English release.
+- On a real 3DS, use the Route 3 base pack. The with_update pack is for Azahar with the update installed, and on a console it can crash after the Inazuma Eleven 1 opening video.
+- On Routes 2 and 3 the HOME banner and Manual stay Japanese. Route 1 changes them.
 
 ## Credits
 

@@ -92,19 +92,24 @@ Cartridge copies aren't supported, and I don't have a second console, so most lo
 Most of the game is finished and these are the rough edges I know about. If you hit one of them, or one that isn't here, I'd like to hear about it.
 
 - A few words in the small font can still have a slightly loose gap between two letters, and the same goes for a few letters on Inazuma Eleven 1's player card. The spacing was reworked for version 5 and I'm still waiting to see how it looks on a real 3DS.
-- In dialogue, the letters "a" and "t" sit a little further apart than most pairs. The official English release spaces them the same way.
 - A few Yes, No and OK buttons may still have a wide gap in the middle. I fixed every one I could find and look at, but some sit on screens that need a second console or a late save, and I couldn't reach them.
 - In Inazuma Eleven 2's blog, a player's name or nickname can have a slightly wide gap before a "k", as in Shopkeeper or Bookworm.
 - Two Inazuma Eleven 2 help pictures (the team match screens) show Japanese team names inside their screenshot. The rest of those pictures are English.
 - The captions in Inazuma Eleven 3's promo videos (the ones in the bonus menu) are part of the video and are still Japanese.
+- Some Inazuma Eleven 2 pictures on the local wireless and StreetPass screens may still be Japanese. The ones a single console reaches are English; the rest need a second console, so I haven't seen them.
+- One tester's Azahar crashed right after the opening song on Route 3, and Route 2 booted fine on the same setup. I haven't been able to make it crash here. If Route 3 crashes in Azahar for you, undo it and use Route 2.
+- A tester's console once crashed when choosing side tackle in the first Inazuma Eleven 1 match, on an early build where the console was skipping my update. I expect it's gone, but I haven't checked, so please tell me if it still happens.
+
+## Good to know
+
+These aren't bugs. Some follow the official English releases, and some are how a route or the name entry works.
+
+- In dialogue, the letters "a" and "t" sit a little further apart than most pairs. The official English release spaces them the same way.
 - I've seen the fix for long special-move names on the bonus screen after a match in Inazuma Eleven 1 and 2. Inazuma Eleven 3 and the Japanese-voice files use the same fix, but I've only checked those by running the code, not by seeing the screen.
 - A few long names in Inazuma Eleven 3 use the short forms from the official European release.
-- Some Inazuma Eleven 2 pictures on the local wireless and StreetPass screens may still be Japanese. The ones a single console reaches are English; the rest need a second console, so I haven't seen them.
 - Accented letters in a name take the room of two ordinary letters, and a name with one shows odd characters on a game without this patch, over wireless included. Team names can't have them.
 - If you continue a save from the unpatched Japanese Inazuma Eleven 1 or 3, the place name and Task line should be English straight away. I've only seen that on one Inazuma Eleven 1 test save.
 - On a real 3DS, use Route 3's base pack. The with_update pack is for Azahar with the update installed, and on a console it can crash right after the Inazuma Eleven 1 opening video.
-- One tester's Azahar crashed right after the opening song on Route 3, and Route 2 booted fine on the same setup. I haven't been able to make it crash here. If Route 3 crashes in Azahar for you, undo it and use Route 2.
-- A tester's console once crashed when choosing side tackle in the first Inazuma Eleven 1 match, on an early build where the console was skipping my update. I expect it's gone, but I haven't checked, so please tell me if it still happens.
 - On Routes 2 and 3 the HOME banner and Manual stay Japanese. I've seen that on Route 3 on an original 3DS, and I expect the same on Route 2.
 
 ## If something goes wrong
