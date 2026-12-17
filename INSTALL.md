@@ -135,7 +135,7 @@ The save belongs to the base title, not the update. To go back, install your own
 
 ### What I checked and what I didn't
 
-- **Azahar, both voice files:** on earlier builds, all three games starting in English, and the saves staying the same (apart from the game select's own `Menu.sav`, which remembers your last pick). For version 5 I installed each file over the v1.4.0 update, and the game select and Inazuma Eleven 1's New Game menu came up in English.
+- **Azahar, both voice files:** on earlier builds, all three games starting in English, and the saves staying the same (apart from the game select's own `Menu.sav`, which remembers your last pick). For version 5 I installed each file over the v1.4.0 update, and the game select and Inazuma Eleven 1's title screen came up in English.
 - **My original 3DS, English-voice file of version 5:** installed with FBI over the game, started, and the game select opening played with its subtitles. The Inazuma Eleven 2 recruit scene that used to crash a console played through on a late build of version 5.
 - **Not checked:** on a real 3DS, the Japanese-voice file, and anything past the English-voice file's game select opening, such as long play, saving and loading. On Azahar with version 5, anything past Inazuma Eleven 1's title menu. Azahar's Install CIA menu (I installed from the command line). A cartridge copy. The voices and title music on Azahar. Whether HOME shows the English extra-data icon.
 
