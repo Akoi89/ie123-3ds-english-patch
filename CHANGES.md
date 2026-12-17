@@ -65,6 +65,7 @@ This is the change list for version 5, the first version for everyone rather tha
 
 ### Movies
 
+- The openings have English subtitles that match the song you hear: the game select opening in both voice versions, and in the Japanese-voice version the four game openings (Inazuma Eleven 1, Inazuma Eleven 2 Firestorm and Blizzard, and Inazuma Eleven 3 Bomber).
 - The Inazuma Eleven 1 opening has English lyric subtitles.
 - The Inazuma Eleven 2 Firestorm and Blizzard openings have English lyrics and the English logo.
 - The Inazuma Eleven 1 and 2 cutscene movies have English subtitles in place of the Japanese ones.

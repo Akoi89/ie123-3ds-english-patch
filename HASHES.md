@@ -8,22 +8,22 @@ Sizes are in bytes, for version 5. Back to the [front page](README.md) or the [i
 | Base game after decrypting on the PC | 1,914,769,408 | varies, see the note below |
 | Update, encrypted CIA (v1.4.0), the dump to start from | 9,855,936 | 21088b326ca4971d5b534114a463c332bb5cef758b7c3749d8cf004cd1f93c19 |
 | Update after decrypting on the PC | 9,855,936 | varies, see the note below |
-| IE123_EN_base.xdelta | 951,240,908 | 977b2d779e499a77722847712d55c061c2ae382e7c432d71d2f73c8c5e4884e6 |
-| IE123_EN_base_jpvoices.xdelta | 728,624,903 | 27e5e933246c2b789ea611a92ba3d7fcb3638d57eaa6ad5492e718a5f3cf62e6 |
-| IE123_EN_update.xdelta | 4,861,675 | 0857a871361526b10b950908c9b29ce4c2c59272808e61b4eaf1aab983f779f1 |
-| IE123_EN_update_jpvoices.xdelta | 4,861,698 | 9e8c5dc571c996dd92378015b1457d042ddf1a56c40a806ae6fae2631b0d8875 |
-| Patched base, English voices (.cci) | 2,643,271,680 | 98e2008d050dece851991bc6f27954558c0e65ed41d8645e61a59847e8a668fd |
-| Patched base, Japanese voices (.cci) | 2,631,983,104 | 47017e641723772f9d85036a6e3e79741d9323b92c6f83a5588803b7ed56c7b3 |
-| Patched update, English voices (.cia) | 9,868,224 | 2c9eb2219b6de4f4aad92814141ffa88d9da974daa13f2b9c809d4ddede453ff |
-| Patched update, Japanese voices (.cia) | 9,868,224 | 9bbb9c7445db147305d117202472e81c956874a874b9aee155b6cbf0ef5f151c |
-| Route 2, English voices, download: IE123_EN_update_v1.5.0.7z | 1,943,576,908 | 71d4ceed83730d2a7b606adaced7317dfdfab46f6b28a5ce3f6e0a614c758d88 |
-| Route 2, Japanese voices, download: IE123_EN_update_v1.5.0_jpvoices.7z | 1,934,627,604 | 22fc3f2405f0fbe75e4cabe0b32399d3b0236548dc875f03efb771fff8cac260 |
-| Route 2, English voices: IE123_EN_update_v1.5.0.cia | 2,643,104,704 | c9507b7cd91e6a72cbec20874be7a2bed9468f144ba902e487d6118348f5b930 |
-| Route 2, Japanese voices: IE123_EN_update_v1.5.0_jpvoices.cia | 2,631,717,824 | c0b235163e84d14a3d34dcc43994602cf5af5fcce3381598fe17b241cf3ddf38 |
-| Route 3, real 3DS, English voices: IE123_EN_luma_base.zip | 2,042,872,184 | a4b8a5f50546a0f4b8e96e04423ffc75de11c77cd45cf6e6b7c46b593ba65974 |
-| Route 3, real 3DS, Japanese voices: IE123_EN_luma_base_jpvoices.zip | 1,680,532,744 | f8a7e9dacfff9b09ae7123d01399830cb421101bc3c90423f4f463f44cd895f8 |
-| Route 3, Azahar with the update, English voices: IE123_EN_luma_with_update.zip | 2,042,872,665 | daa7155bde2681748855e724fdb58f2d31225e225778afb5f2a6a34f3f4ce35e |
-| Route 3, Azahar with the update, Japanese voices: IE123_EN_luma_with_update_jpvoices.zip | 1,680,533,224 | 0208af28498301f5869491ad834a7bea3063bdaf8efdf6c6f8d9d9bf5c3e1652 |
+| IE123_EN_base.xdelta | 951,238,846 | f97cc2035276194e7ffdafbd4f26cedb697059b6ebeea3e3c2dee0a18bb7af08 |
+| IE123_EN_base_jpvoices.xdelta | 728,863,693 | 9ccb4f7724157170f72c8c42b9fbb8c4e55dbb98d0dbce66511c52247858350e |
+| IE123_EN_update.xdelta | 4,861,676 | e3acf8d25e8de61d1da714fce3f48398befeaa616ac2aaea26a6925feaaca29b |
+| IE123_EN_update_jpvoices.xdelta | 4,861,693 | 150a496d1fed190e1cd876967516ef03b64cb9f6306df645c06ca15246032d5a |
+| Patched base, English voices (.cci) | 2,643,271,680 | 2ef5a99b206687f2438a84db9a21506c469add0ac0d203d773d8f7c1122c7b63 |
+| Patched base, Japanese voices (.cci) | 2,673,254,400 | 86fb605e48df65f0d43a0d4d4fbdb3dd5a094cb2ee2ffc8ab6c105bd09573ad5 |
+| Patched update, English voices (.cia) | 9,868,224 | 5874fa19235769c6288b4e60faf322b50d5e0b29b5dceb03084d2b89e5938145 |
+| Patched update, Japanese voices (.cia) | 9,868,224 | d782afac4f8e31d4ac533e09ce37f06cbdcd3f38c6c969617869e723762ae83b |
+| Route 2, English voices, download: IE123_EN_update_v1.5.0.7z | 1,943,558,792 | b6a6d227f4cd31815e3e5c4e0bf7a7a1fdc57594553a4483bb7ebc3e14441816 |
+| Route 2, Japanese voices, download: IE123_EN_update_v1.5.0_jpvoices.7z | 1,961,438,940 | 63ce1ecb2daa0a9a0f2baa8fe405a75806e87d911fbefac8fe7a35e1add767f2 |
+| Route 2, English voices: IE123_EN_update_v1.5.0.cia | 2,643,104,704 | e1dcaa58af68cc6c9e2b4ed4395da80f7bcb4c37bca38489424e47d0205caa9f |
+| Route 2, Japanese voices: IE123_EN_update_v1.5.0_jpvoices.cia | 2,672,985,024 | c320db899118ebf9e74dc79facc2742f88f5c9c39362dd54cc5bd85bc63fa148 |
+| Route 3, real 3DS, English voices: IE123_EN_luma_base.zip | 2,042,856,191 | 306f71026c17df20f90a78a1f37106c86fd1ec3e945084d4f1db9fb70e78ed98 |
+| Route 3, real 3DS, Japanese voices: IE123_EN_luma_base_jpvoices.zip | 1,680,872,851 | afdb037414fa96e48ee846bd7388aea36206990780688d03582e23816c4fd34f |
+| Route 3, Azahar with the update, English voices: IE123_EN_luma_with_update.zip | 2,042,856,669 | 1fd95b01d98384937c41ca7d2158c7d1fe21cbf353ca6283fea2d590c9e4e985 |
+| Route 3, Azahar with the update, Japanese voices: IE123_EN_luma_with_update_jpvoices.zip | 1,680,873,328 | 07c460ef31979eb1e3ee219c30d7e84c2cebba612ea39a85ddd0e98dacc3eb0c |
 
 The rows down to the patched update files are for Route 1. The last eight are for Routes 2 and 3.
 
@@ -36,10 +36,10 @@ For Route 3, check the unzipped folder too. The big game file is `romfs\archive.
 
 | Inside the pack | Size (bytes) | SHA-256 |
 |---|---:|---|
-| English voices, `romfs\archive.fa` | 2,017,780,078 | c74bcb1e3f041d65737df57a53b4f54b431af22074902eb5d9fa993cc2e024a5 |
-| Japanese voices, `romfs\archive.fa` | 2,019,550,526 | 64ea306093561cf40b4c51d761bd3f677293e59e669c5c973a0e7ce99655399c |
+| English voices, `romfs\archive.fa` | 2,017,780,078 | 1f1c80b7c866b3801bc9f7ef4532cd7c0ef3363c5682729ba1c3879e2fa7679a |
+| Japanese voices, `romfs\archive.fa` | 2,060,496,001 | 5af04998904d78da43e3b3dc9f27e5e9bf859fb4133847b75e887468b5315262 |
 
-Unzipped, the English packs are 1233 files and the Japanese packs 8 files. In bytes: English base pack 2,442,511,450, English with_update pack 2,442,511,450, Japanese base pack 2,028,079,114, Japanese with_update pack 2,028,079,114.
+Unzipped, the English packs are 1233 files and the Japanese packs 8 files. In bytes: English base pack 2,442,511,450, English with_update pack 2,442,511,450, Japanese base pack 2,069,024,589, Japanese with_update pack 2,069,024,589.
 
 ### Checking a file in Windows PowerShell
 
