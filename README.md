@@ -83,7 +83,7 @@ Every route has new files. Route 1 needs both patches again, from your original 
 
 Finished: every patch rebuilds its target byte for byte from my own dump, from a copy with the file header scrambled, and from a fresh decrypt. The files of every route have been installed and started on the Azahar emulator with both voice sets, and I've looked at the changes on screen wherever a save reached them.
 
-On a real 3DS (my original 3DS, eShop base v2.5.0), I ran the final version 5 files on all three routes with both voice versions, and went through the HOME Manual, the videos and the menus of every game. The English HOME Menu voice and text came up as they should. Earlier builds have been on my original 3DS too.
+On a real 3DS (my original 3DS, eShop base v2.5.0), I ran the final version 5 files on all three routes: Route 1 and Route 2 with English voices, Route 3 with Japanese voices. On Route 1 I went through the HOME Manual, the videos and the menus of every game, and the English HOME Menu voice and text came up as they should. Earlier builds have been on my original 3DS too.
 
 Cartridge copies aren't supported, and I don't have a second console, so most local wireless and StreetPass screens haven't been seen on real hardware. If you play it, I'd like to hear how it goes, including if it just works. Screenshots and problems go to the [Issues page](https://github.com/Akoi89/ie123-3ds-english-patch/issues), and the [testing page](TESTING.md) lists what I'd most like someone to look at.
 
