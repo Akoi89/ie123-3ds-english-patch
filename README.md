@@ -174,6 +174,7 @@ What you should end up with:
 - Everyone on Discord who tried the tester builds and told me what broke. A lot of the fixes in version 5 started with your reports.
 - Official English text, pictures and audio from the European and American releases and the DS versions are the reference wherever this patch matches them.
 - GodMode9, Batch CIA 3DS Decryptor, xdelta3, makerom, Luma3DS, FBI and Checkpoint.
+- How I built version 5, step by step: [BUILD.md](BUILD.md). The format tools are in [tools/](tools/).
 
 The tooling was written with LLM assistance (Claude, through Claude Code). That's stated here rather than buried. Most of what ships is the official English from the European, American and DS releases, respelled into British and shortened or reworded with Claude's help where a line didn't fit. Lines with no official English, like the collection menus, were drafted with Claude, and Gemini drafted the opening song subtitles. The pictures still in Japanese were re-lettered with Claude's help, mostly from the games' own English lettering, with an inpainting model (LaMa) filling in the art behind. The voices are the official recordings, though a separation model (Demucs) removed a Japanese shout from under half a second of one movie. I directed the work and decided what went in.
 
