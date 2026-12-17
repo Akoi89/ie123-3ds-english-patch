@@ -24,6 +24,8 @@ Sizes are in bytes, for version 5. Back to the [front page](README.md) or the [i
 | Route 3, real 3DS, Japanese voices: IE123_EN_luma_base_jpvoices.zip | 1,680,872,851 | afdb037414fa96e48ee846bd7388aea36206990780688d03582e23816c4fd34f |
 | Route 3, Azahar with the update, English voices: IE123_EN_luma_with_update.zip | 2,042,856,669 | 1fd95b01d98384937c41ca7d2158c7d1fe21cbf353ca6283fea2d590c9e4e985 |
 | Route 3, Azahar with the update, Japanese voices: IE123_EN_luma_with_update_jpvoices.zip | 1,680,873,328 | 07c460ef31979eb1e3ee219c30d7e84c2cebba612ea39a85ddd0e98dacc3eb0c |
+| Route 1 for romhacking.net, English voices: IE123_EN_RHDN_v5.zip | 956,107,986 | 717d99b2157f3abb34c5a03d7335274d9134dee564f4abb2a31b4c5ff2048c7e |
+| Its readme on its own: IE123_EN_README_v5.txt | 17,423 | df5939f06d3c2f2d1742618aae9e5c5cd2678da02dbc474bb35861983af35580 |
 
 The rows down to the patched update files are for Route 1. The last eight are for Routes 2 and 3.
 

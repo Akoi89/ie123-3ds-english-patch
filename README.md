@@ -153,6 +153,10 @@ The files on the release page:
 | IE123_EN_luma_base_jpvoices.zip | 1,680,872,851 | afdb037414fa96e48ee846bd7388aea36206990780688d03582e23816c4fd34f |
 | IE123_EN_luma_with_update.zip | 2,042,856,669 | 1fd95b01d98384937c41ca7d2158c7d1fe21cbf353ca6283fea2d590c9e4e985 |
 | IE123_EN_luma_with_update_jpvoices.zip | 1,680,873,328 | 07c460ef31979eb1e3ee219c30d7e84c2cebba612ea39a85ddd0e98dacc3eb0c |
+| IE123_EN_RHDN_v5.zip | 956,107,986 | 717d99b2157f3abb34c5a03d7335274d9134dee564f4abb2a31b4c5ff2048c7e |
+| IE123_EN_README_v5.txt | 17,423 | df5939f06d3c2f2d1742618aae9e5c5cd2678da02dbc474bb35861983af35580 |
+
+IE123_EN_RHDN_v5.zip is the romhacking.net copy of Route 1: the two English-voice patches above plus a readme that covers only that route. The same readme is also on its own as IE123_EN_README_v5.txt.
 
 The two .7z files each hold one .cia, named IE123_EN_update_v1.5.0.cia and IE123_EN_update_v1.5.0_jpvoices.cia. Check the .cia after unpacking against the "Route 2 .cia" rows below.
 
