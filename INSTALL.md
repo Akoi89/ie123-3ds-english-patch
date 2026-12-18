@@ -12,7 +12,7 @@ All three routes use the same Japanese game:
 
 Anything else is untested. A different version is a different file, so Route 1's patch tool refuses it with "target window checksum mismatch".
 
-To check on a 3DS, open FBI, go to Titles (not SD) and highlight each entry of the game; the Title ID and Version are on the top screen. The update should say 1088 (1.4.0). If it's missing or lower, install Nintendo's v1.4.0 update first.
+To check on a 3DS, open FBI, go to Titles (not SD) and highlight each entry of the game; the Title ID and Version are on the top screen. The base game should say 2128 (2.5.0) and the update 1088 (1.4.0). If the update is missing or lower, install Nintendo's v1.4.0 update first; it won't change the base game's number. If the base game shows a lower number, use Route 2: Route 1's patch won't accept that base, and Route 3's base pack can crash on a real 3DS as soon as the game starts. Route 2 should work on an older base too, because its update takes priority, but I haven't tried it yet, so please tell me how it goes.
 
 ## Coming from a tester build
 
@@ -145,7 +145,7 @@ Luma3DS can load replacement game files from the SD card in place of the ones in
 
 **Pick the pack by where you play.**
 
-- **Real 3DS:** the base pack, whether or not the v1.4.0 update is installed. The console doesn't use that update with the v2.5.0 base game, because the base carries a newer revision number, so it runs the base game's code.
+- **Real 3DS:** the base pack, whether or not the v1.4.0 update is installed, as long as the base game is v2.5.0. The console doesn't use that update with the v2.5.0 base game, because the base carries a newer revision number, so it runs the base game's code. With an older base game and the update installed, the console runs the update's code instead, which the base pack isn't built for, so the game can crash as soon as it starts. With an older base, use Route 2 (see [Which game version you need](#which-game-version-you-need)).
 - **Azahar:** it uses the update whenever it's installed, so take the with_update pack if it is and the base pack if it isn't.
 
 The wrong pack can crash, for example right after the Inazuma Eleven 1 opening video.

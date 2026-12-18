@@ -39,12 +39,12 @@ The files are on the [Releases page](https://github.com/Akoi89/ie123-3ds-english
 | 3. Luma pack, Azahar with the v1.4.0 update | `IE123_EN_luma_with_update.zip` | `IE123_EN_luma_with_update_jpvoices.zip` |
 | 1. Patch your dump (you need both files) | `IE123_EN_base.xdelta` and `IE123_EN_update.xdelta` | `IE123_EN_base_jpvoices.xdelta` and `IE123_EN_update_jpvoices.xdelta` |
 
-Routes 1 and 2 need Nintendo's v1.4.0 update installed. Route 3's base pack works on a real 3DS with or without it. To check on a 3DS, open FBI, go to Titles (not SD) and find the game. It should have two entries. Highlight each one and read its Title ID and Version on the top screen:
+Routes 1 and 2 need Nintendo's v1.4.0 update installed. With the v2.5.0 base game, Route 3's base pack works on a real 3DS with or without it. To check on a 3DS, open FBI, go to Titles (not SD) and find the game. It should have two entries. Highlight each one and read its Title ID and Version on the top screen:
 
-- Base game: Title ID 00040000000BB800
+- Base game: Title ID 00040000000BB800, Version 2128 (2.5.0)
 - Update: Title ID 0004000E000BB800, Version 1088 (1.4.0)
 
-If there's no update entry, or its version is lower than 1088 (1.4.0), install Nintendo's v1.4.0 update first. In Azahar, you install the update with File, Install CIA.
+If there's no update entry, or its version is lower than 1088 (1.4.0), install Nintendo's v1.4.0 update first. In Azahar, you install the update with File, Install CIA. If the base game shows a lower number than 2128 (2.5.0), use Route 2. Installing the update doesn't change that number, Route 1's patch won't accept that base, and Route 3's base pack can crash on a real 3DS as soon as the game starts. Route 2 should work on an older base too, because its update takes priority, but I haven't tried it yet.
 
 ## The steps
 
@@ -59,7 +59,7 @@ If there's no update entry, or its version is lower than 1088 (1.4.0), install N
 
 **Route 3, Luma pack** ([full steps](INSTALL.md#route-3-luma-pack))
 
-On a real 3DS, use the base pack, whether or not the v1.4.0 update is installed. The console doesn't use that update with this base game, so it runs the base game's code, and the base pack is built for that. In Azahar, use the with_update pack if the update is installed and the base pack if it isn't. The wrong pack can crash.
+On a real 3DS, use the base pack, whether or not the v1.4.0 update is installed. The console doesn't use that update with the v2.5.0 base game, so it runs the base game's code, and the base pack is built for that. In Azahar, use the with_update pack if the update is installed and the base pack if it isn't. The wrong pack can crash.
 
 1. On a 3DS, unzip the pack onto the root of the SD card. The zip already holds the `luma/titles/00040000000BB800` folders, so the files land in the right place. Merge it with the `luma` folder that's already there; don't replace the whole folder. You need about 2.5 GB free for English voices, 2.1 GB for Japanese.
 2. In Azahar the files go somewhere else, so follow the [install guide](INSTALL.md#install-it-1) instead of unzipping the whole pack.
@@ -119,7 +119,7 @@ These aren't bugs. Some follow the official English releases, and some are how a
 - **"target window checksum mismatch" (Route 1).** It's almost always the source file, not the patch: the dump was decrypted the wrong way, usually with GodMode9's own decrypt or trim, which gives a file of the right size with different bytes. Dump again as an encrypted CIA (Build CIA (legit)), decrypt it on the PC, and check the hash.
 - **The game stays Japanese (Route 2).** Check the file's size and SHA-256, and remove any Luma folder for this game from the SD card.
 - **The game stays Japanese (Route 3).** Check that game patching is on, the folder is named exactly `00040000000BB800`, and you have the right pack.
-- **It crashes on Route 3.** On a console, use the base pack, not the with_update one. In Azahar it's the other way round when the v1.4.0 update is installed: the base pack there can crash as soon as a game starts loading, so use the with_update pack.
+- **It crashes on Route 3.** On a console, use the base pack, not the with_update one. In Azahar it's the other way round when the v1.4.0 update is installed: the base pack there can crash as soon as a game starts loading, so use the with_update pack. A crash on a console as soon as the game starts can also mean an older base game: check FBI shows 2128 (2.5.0) for it, and see the [troubleshooting page](TROUBLESHOOTING.md) if it doesn't.
 
 Everything else is on the [troubleshooting page](TROUBLESHOOTING.md).
 
