@@ -1,5 +1,7 @@
 # How version 5 was built
 
+Version 5.1 was built the same way, with the fixes on the [change list](CHANGES.md) added.
+
 People have asked for the source and the build process, so here's how I put version 5 together, step by step. The reusable tools are in [tools/](tools/). Where a step used a third-party program, I name it. Where it used one-off scripts I wrote for a single job, I say so.
 
 ## What this can and can't do

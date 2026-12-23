@@ -2,12 +2,13 @@
 
 Back to the [front page](README.md).
 
-This is the change list for version 5, the first version for everyone rather than just testers, of my English patch for Inazuma Eleven 1, 2, 3!! on 3DS. Part A is what you'll see compared with the Japanese game, apart from the few spots listed on the [testing page](TESTING.md). Part B is where I followed the official English releases (the DS games, the American 3DS Inazuma Eleven 1 and the European 3DS Inazuma Eleven 3), and where I didn't.
+This is the change list for version 5.1 of my English patch for Inazuma Eleven 1, 2, 3!! on 3DS. Part A is what you'll see compared with the Japanese game, apart from the few spots listed on the [testing page](TESTING.md). Part B is where I followed the official English releases (the DS games, the American 3DS Inazuma Eleven 1 and the European 3DS Inazuma Eleven 3), and where I didn't.
 
 **What you need:** your own eShop copy of the game (base v2.5.0 plus the v1.4.0 update), and a 3DS with custom firmware or the Azahar emulator on PC. Cartridge dumps aren't supported.
 
 ## Version history
 
+- 5.1: a bug in the original Inazuma Eleven 1 that could delete a reserve when you swapped players is fixed. Also in Inazuma Eleven 1, long names in the Special Moves partner list show whole, the question about losing an old move is shorter, and shop titles show whole. Player names on the shop's top screen are evenly spaced in all three games, and so are the stat words in Inazuma Eleven 1's. The main program file matches version 5's, but some game code in the data changed, so don't mix old and new files.
 - 5: the first version for everyone, with a batch of fixes I finished before tester build 4 that never made it into that build; the detail is in Part A below. The program file changed, so new and old files must not be mixed.
 - 4: the scout search screens in Inazuma Eleven 1 and 2 are fixed (Inazuma Eleven 1's school name plate broke up, Inazuma Eleven 2's school plates had wrong letters and its header now shows the school name, "Search again" no longer spills onto the Cancel button, and Inazuma Eleven 2's "Same search / Change search / Cancel" screen no longer overprints), the name tags over players on the pitch in Inazuma Eleven 1 and 3 are evenly spaced, long team names no longer run into the page number on Inazuma Eleven 1's Rival Teams list, team names on the pre-match plates, full names on Inazuma Eleven 1's binder cards, the "Team name" label, the key item message, and stray letters on an Ogre result card are fixed. The Player Binder's squeezed "Confirm" button reads OK, Inazuma Eleven 2's Inablog "Comment" label, the God Hand and Majin lines on its Commands screen, its item pickup messages and the training "cleared!" pop-up are fixed, the "Friends" label on its Organise team screen no longer touches the L button, "0 Wins" and "4 mins" on Inazuma Eleven 3's save slots have a gap before the word, the SD Card Link title and a museum picture in Extras are cleaned up, and some lettering was smoothed. The main program file matches 3.1's, but some game code in the data changed.
 - 3.1: Inazuma Eleven 1's Equip screen no longer crashes a real 3DS on Route 3's base pack or on Route 1 without the update; the Swap Members messages in Inazuma Eleven 1 show in full; a few song pictures in Extras are cleaned up.
@@ -31,6 +32,10 @@ This is the change list for version 5, the first version for everyone rather tha
 - In Inazuma Eleven 3, team lists sort by English names.
 - In Inazuma Eleven 2, a console could crash when a scouted player joined the team. I moved the message, and the recruit scene now plays through on my original 3DS.
 - The English is British in all three games. Where the official English text says "soccer", I kept it, except in the subtitles of Inazuma Eleven 1's story movies (see Part B).
+
+### Bugs in the original game
+
+- In Inazuma Eleven 1, some story scenes (the start of chapter 4 is one) put a player from Stock into the group of four you walk around with. Swapping anyone on the team screen after that could delete a different reserve and list the walking player twice. That bug is in the original game. A swap keeps everyone now, but the update can't bring back a player you've already lost, and one you already have twice stays that way.
 
 ### Menus and pictures
 
@@ -95,6 +100,11 @@ This is the change list for version 5, the first version for everyone rather tha
 - The Objective line shown before an Inazuma Eleven 2 match is centred and no longer loses its first letter.
 - Place names in Inazuma Eleven 1 and Ogre sit centred in their bars.
 - The name-entry screens in all three games have an English keyboard with Confirm and Back buttons and a Name label. Both letter pages have an extra row of accented letters (á é í ó ú ñ ü ç à è ö ä, and the capitals with ¡ and ¿).
+- In Inazuma Eleven 1's Special Moves screen, long partner names were cut after five letters and ran into the next row ("Natha" and "n"). They show whole, and so does the player box above the list.
+- In Inazuma Eleven 1, the question when a new move replaces an old one was a letter too long for its first line, which pushed its last line over the Yes and No buttons. I've shortened it to two lines, "The old move" and "will be lost. OK?".
+- In Inazuma Eleven 1's shops, the title was cut: the school shop read "y Raimon" with "Bu" in the box beside it. It's "School Shop" now, with Buy or Sell beside it, and the longest shop name fits as well.
+- On the shop's top screen in all three games, the player names had letters touching or splitting inside a name ("Na than", "Ke vin"). My own font change caused that. They're evenly spaced now.
+- When you pick a piece of equipment in Inazuma Eleven 1's shop, the letters of the stat word on the top screen (such as "Guard") touched. They're spaced the same way now, and the word is centred.
 
 ## Part B: where it follows or differs from the official English releases
 

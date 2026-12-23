@@ -1,26 +1,24 @@
-# Inazuma Eleven 1, 2, 3!! English patch (3DS), version 5
+# Inazuma Eleven 1, 2, 3!! English patch (3DS), version 5.1
 
-This is an unofficial English patch for the Japanese 3DS Inazuma Eleven 1, 2 and 3!! collection, and version 5 is the first version I'm putting out for everyone rather than for testers. New players should start with the README.
+Version 5.1 follows version 5 with fixes for the team screen, the Special Moves screen and the shops in the Japanese 3DS Inazuma Eleven 1, 2 and 3!! collection. If you're new to this unofficial English patch, start with the README.
 
 ## What this build fixes
 
-Changes since tester build 4, including a batch of fixes I'd finished before it that missed that build:
+Changes since version 5:
 
-- **A crash on a real 3DS.** In Inazuma Eleven 2, a console could crash when a scouted player joined the team. I moved the message, and the recruit scene played through on my original 3DS.
-- **Long text that broke or spilled.** Lines that ran long once a name was filled in could split mid-word or run past their box. They wrap between words now, including "<name> is leaving the team.", the reward box, the stat rise box, the sell prompt and Inazuma Eleven 2's "Learn" prompt.
-- **Cut-off names, kits and manuals.** Team Strip lists no longer cut names off after ten letters. Move manual names are whole, and long names show in full on the Items screens and player cards.
-- **Scout cards, recruit cards and name plates.** Inazuma Eleven 1 and 2 full names use proper English letters, evenly spaced on scout lists and cards. Inazuma Eleven 1's scout card no longer pushes a long name's nickname onto the plate edge, and its Items screen centres names. Inazuma Eleven 2's recruit card spells Hokkaido right, and Ogre's name plate no longer draws a "Q" over the portrait.
-- **Small text and spacing.** Small lettering is spaced better. On Inazuma Eleven 1's wireless cards, "R a i mon" reads "Raimon" now, and the letters on the Zombie and Nathan plate and in "Condor" no longer touch. I redrew %, Q, W and w, and removed a faint fringe around some menu letters. The points box cut "pts" in two with a six-figure total and reads "999999 P" now.
-- **Buttons, scout mail and blog.** Yes, No and OK buttons had a wide hole in the middle, like "N o". I closed it wherever I could find one. The scout message in Inazuma Eleven 1 and 2 puts the player's name on its own line and says where to type it. Blog posts use the game's own "Connect Mode" wording.
-- **Leftover Japanese, spellings and codes.** I corrected many spellings. Leftover Japanese in item names and descriptions, and in Inazuma Eleven 3 and Ogre tournament names, is English. Inazuma Eleven 1's objective "Hit thelocker" reads "Hit the locker", and a line that showed a code ("%1FO") reads in full.
-- **Openings.** The opening videos have English subtitles that match the song you hear: the opening on the game select screen in both voice versions, and in the Japanese-voice version the four game openings, which used to play the Japanese songs under lyrics written for the English dub.
-- **Inazuma Eleven 3.** Team lists sort by English names. In Spark and Ogre, the Super Link help pictures are English. Two overflows, in the substitution banner and Ogre's points shop, are fixed.
+- **Vanishing players in Inazuma Eleven 1.** Some story scenes (the start of chapter 4 is one) put a player from Stock into the group of four you walk around with. If you then swapped anyone on the team screen, a different reserve could be deleted and the walking player listed twice. The bug is in the original game. The update stops it, but a player you've already lost doesn't come back, and one you already have twice stays that way.
+- **Special Moves partner list in Inazuma Eleven 1.** Long names were cut after five letters ("Natha", "Talis") and the rest ran into the next row. Every name shows whole now, and so does the player box above the list.
+- **Overwrite question in Inazuma Eleven 1.** When a new move replaced an old one, the first line was a letter too long, so the "e" of "move" dropped onto its own line and pushed the rest over the Yes and No buttons. I've shortened it to two lines, "The old move" and "will be lost. OK?".
+- **Shop titles in Inazuma Eleven 1.** The school shop's header read "y Raimon" and the box beside it "Bu". It's "School Shop" now, with Buy or Sell beside it, and the longest shop name, "Big Sports Shop", fits too.
+- **Shop player names in all three games.** On the shop's top screen, letters touched or split inside a name ("Na than", "Ke vin"). That one came from my own patch, and it was there in earlier versions too. The names are evenly spaced now.
+- **Equipment stat words in Inazuma Eleven 1.** When you pick a piece of equipment in the shop, the stat it raises shows on the top screen, and words like "Guard" had letters touching. They're spaced like the names now, and the word is centred.
 
 The full list is on the [change list](CHANGES.md).
 
 ## Version history
 
-- **5:** what's listed above, the first version for everyone.
+- **5.1:** a bug in the original Inazuma Eleven 1 that could delete a player on a team swap, the Special Moves partner list, the overwrite question, shop titles, and letter spacing on the shops' top screen in all three games.
+- **5:** the first version for everyone, with a real 3DS crash fixed in Inazuma Eleven 2, long text and names that no longer break or get cut, better letter spacing, and subtitles on the openings.
 - **4:** scout search screens, pitch name tags, names that didn't fit, several Inazuma Eleven 2 menus, save slot and Extras clean-ups.
 - **3.1:** no more real 3DS crash on Inazuma Eleven 1's Equip screen; Swap Members messages show in full; some song pictures cleaned up.
 - **3:** scout screens, duel plates, move banners, accents, name entry and many small pictures.
@@ -38,11 +36,11 @@ Pick English voices (default) or Japanese; all else is the same. Sizes and hashe
 
 You need your own eShop copy of the game (base v2.5.0 plus the v1.4.0 update) and a 3DS with custom firmware, or Azahar. Cartridge dumps aren't supported. Route 1 needs an encrypted GodMode9 dump that you decrypt on your PC. A dump decrypted inside GodMode9 gives a file of the right size that the patch rejects.
 
-Redo your route with the new files and don't mix them with old ones, as the game's program file changed. Saves carry over.
+Redo your route with the new files and don't mix them with old ones. The main program file is the same as version 5's, but some game code in the data changed. The game select should then read exactly `v5.1`, with nothing after it; `v5.13m` is the older version 5. Saves carry over.
 
 ## Known problems
 
-The testing status is on the [testing page](TESTING.md).
+The testing status is on the [testing page](TESTING.md). I've seen the fixes above working on the Azahar emulator, some in the final 5.1 files and the rest in test builds just before it, and the school shop's Buy title on my original 3DS in one of those builds. I've also started the final 5.1 files of every route on Azahar with both voice sets. The team screen fix also worked on my original 3DS with a test save, using 5.1's English-voice Route 2 update. I haven't run the other patch files on a console yet.
 
 - A few small-font words still have a loose gap, as does a name with a "k" in Inazuma Eleven 2's blog.
 - A few Yes, No and OK buttons may still have a wide gap, on screens I couldn't reach.

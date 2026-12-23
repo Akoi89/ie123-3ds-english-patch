@@ -1,4 +1,4 @@
-# Inazuma Eleven 1, 2, 3!! English patch (3DS), version 5
+# Inazuma Eleven 1, 2, 3!! English patch (3DS), version 5.1
 
 An unofficial English patch for the Japanese 3DS collection with Inazuma Eleven 1, 2 and 3!!. It translates all three games, including Firestorm, Blizzard, Spark, Bomber and Ogre, into British English and follows the official English releases wherever they exist. You need your own copy of the game: Route 1 patches a dump you make yourself, and Routes 2 and 3 go on top of the game you already have installed.
 
@@ -54,7 +54,7 @@ If there's no update entry, or its version is lower than 1088 (1.4.0), install N
 2. Remove any Luma game-patching folder for this game from the SD card.
 3. On a 3DS, back up your save with Checkpoint first.
 4. Azahar: File, Install CIA. 3DS: open FBI and choose Install CIA, over the game you already have.
-5. Start the game from its normal icon. The game select screen comes first and should show a version that starts with `v5` in the bottom right corner. If it still says Ver.1.1, the update didn't apply, and if it shows an older test number, you're still on an old file. Pick a game: its title screen should be in English (New Game, Continue).
+5. Start the game from its normal icon. The game select screen comes first and should show exactly `v5.1`, with nothing after it, in the bottom right corner. `v5.13m` looks newer, but it's the older version 5, so if you see that, the old files are still in use. If it still says Ver.1.1, the update didn't apply, and if it shows an older test number, you're still on an old file. Pick a game: its title screen should be in English (New Game, Continue).
 6. If the menus are still Japanese, the update entry is missing, or its version in FBI still says 1088 (1.4.0), the patch didn't apply. Tell me on the [Issues page](https://github.com/Akoi89/ie123-3ds-english-patch/issues) which route you used, which device (for example New 3DS, Old 3DS, 2DS or Azahar), and what FBI or Azahar said at the end of the install.
 
 **Route 3, Luma pack** ([full steps](INSTALL.md#route-3-luma-pack))
@@ -70,22 +70,26 @@ On a real 3DS, use the base pack, whether or not the v1.4.0 update is installed.
 **Route 1, patch your dump** ([full steps](INSTALL.md#route-1-patch-your-dump-xdelta))
 
 1. Dump the base game and the v1.4.0 update with GodMode9 as encrypted CIAs (Build CIA (legit)), and copy them to your PC.
-2. Decrypt the base CIA on the PC with Batch CIA 3DS Decryptor, then check the result against the [sizes and hashes](#sizes-and-hashes). The update doesn't need decrypting. If the hash is different, don't patch it; dump again.
+2. Check both encrypted CIAs against the [sizes and hashes](#sizes-and-hashes), then decrypt the base CIA on the PC with Batch CIA 3DS Decryptor. The decrypted file's hash is different every time, so don't compare that one. The update doesn't need decrypting.
 3. Apply the base patch and the update patch with xdelta3 (the same voices for both).
 4. Check the outputs against the [sizes and hashes](#sizes-and-hashes).
 5. In Azahar, install the patched update and open the patched game. For a real 3DS, the install guide shows how to turn it into a CIA for FBI. Back up your save with Checkpoint first.
 
-## Updating from a tester build
+## Updating from an older version
 
 Every route has new files. Route 1 needs both patches again, from your original dumps. Route 2 needs the new file installed over the old one. Route 3 needs the old folder deleted and the new pack unzipped. Your saves carry over. What changed is on the [change list](CHANGES.md).
 
 ## How tested it is
 
-Finished: every patch rebuilds its target byte for byte from my own dump, from a copy with the file header scrambled, and from a fresh decrypt. On the Azahar emulator I started the final files of every route with both voice sets, apart from Route 3's base packs, and over the whole project I've looked at the changes on screen wherever a save reached them.
+Finished: every patch rebuilds its target byte for byte from my own dump, from a copy with the file header scrambled, and from a fresh decrypt. On the Azahar emulator I started version 5's final files on every route with both voice sets, apart from Route 3's base packs, and over the whole project I've looked at the changes on screen wherever a save reached them.
 
-On a real 3DS (my original 3DS, eShop base v2.5.0), I ran the final version 5 files on all three routes: Route 1 and Route 2 with English voices, and Route 3 (with the update deleted) with Japanese voices. On Route 1 I went through the HOME Manual, the videos and the menus of every game, and the English HOME Menu voice and text came up as they should. On Route 2 I checked the game select opening, and on Route 3 the game select opening and all four game openings. Earlier builds have been on my original 3DS too. Not run on a console with version 5 yet: Route 1 and Route 2 with Japanese voices, Route 3 with English voices, and long play or saves.
+Version 5.1 is version 5 plus the fixes listed under 5.1 on the [change list](CHANGES.md#version-history). I've seen each of those working on Azahar, some in the final 5.1 files and the rest in test builds just before it. I've also started the final 5.1 files of every route there with both voice sets, and opened all three games in each, apart from Route 3's English base pack, where I only opened Inazuma Eleven 1. On my original 3DS I ran 5.1's English-voice Route 2 update and tried the team screen fix with a save set up to hit the bug: after a swap, and again after saving, closing the game and reopening it, all 32 players were there and nobody was listed twice. I haven't run 5.1's other patch files on a console yet.
+
+On a real 3DS (my original 3DS, eShop base v2.5.0), I ran the final version 5 files on all three routes: Route 1 and Route 2 with English voices, and Route 3 (with the update deleted) with Japanese voices. On Route 1 I went through the HOME Manual, the videos and the menus of every game, and the English HOME Menu voice and text came up as they should. On Route 2 I checked the game select opening, and on Route 3 the game select opening and all four game openings. Earlier builds have been on my original 3DS too. I haven't run these on a console myself with version 5 yet: Route 1 and Route 2 with Japanese voices, Route 3 with English voices, and long play or saves.
 
 People on Discord have been testing the earlier tester builds on their own New 3DS and New 2DS consoles and on Azahar, and a lot of the fixes in version 5 came from bugs they found and reported, including a crash that only happened on a real console.
+
+NightTunes02 has played Inazuma Eleven 1 to the end of chapter 10, the last one, on their own 2DS with version 5, and is now on the postgame. One of their players went missing along the way and the game crashed before the last match, so they finished it with a save I repaired. Their reports led me to the team screen bug that 5.1 fixes.
 
 Cartridge copies aren't supported, and I don't have a second console, so most local wireless and StreetPass screens haven't been seen on real hardware. If you play it, I'd like to hear how it goes, including if it just works. Screenshots and problems go to the [Issues page](https://github.com/Akoi89/ie123-3ds-english-patch/issues), and the [testing page](TESTING.md) lists what I'd most like someone to look at.
 
@@ -143,20 +147,20 @@ The files on the release page:
 
 | File | Size (bytes) | SHA-256 |
 |---|---:|---|
-| IE123_EN_base.xdelta | 951,238,846 | f97cc2035276194e7ffdafbd4f26cedb697059b6ebeea3e3c2dee0a18bb7af08 |
-| IE123_EN_base_jpvoices.xdelta | 728,863,693 | 9ccb4f7724157170f72c8c42b9fbb8c4e55dbb98d0dbce66511c52247858350e |
-| IE123_EN_update.xdelta | 4,861,676 | e3acf8d25e8de61d1da714fce3f48398befeaa616ac2aaea26a6925feaaca29b |
-| IE123_EN_update_jpvoices.xdelta | 4,861,693 | 150a496d1fed190e1cd876967516ef03b64cb9f6306df645c06ca15246032d5a |
-| IE123_EN_update_v1.5.0.7z | 1,943,558,792 | b6a6d227f4cd31815e3e5c4e0bf7a7a1fdc57594553a4483bb7ebc3e14441816 |
-| IE123_EN_update_v1.5.0_jpvoices.7z | 1,961,438,940 | 63ce1ecb2daa0a9a0f2baa8fe405a75806e87d911fbefac8fe7a35e1add767f2 |
-| IE123_EN_luma_base.zip | 2,042,856,191 | 306f71026c17df20f90a78a1f37106c86fd1ec3e945084d4f1db9fb70e78ed98 |
-| IE123_EN_luma_base_jpvoices.zip | 1,680,872,851 | afdb037414fa96e48ee846bd7388aea36206990780688d03582e23816c4fd34f |
-| IE123_EN_luma_with_update.zip | 2,042,856,669 | 1fd95b01d98384937c41ca7d2158c7d1fe21cbf353ca6283fea2d590c9e4e985 |
-| IE123_EN_luma_with_update_jpvoices.zip | 1,680,873,328 | 07c460ef31979eb1e3ee219c30d7e84c2cebba612ea39a85ddd0e98dacc3eb0c |
-| IE123_EN_RHDN_v5.zip | 956,108,006 | 372abcbc31c15ada2cccbea236fdb7eaff27e0f7a05200c510f022afdf1b2c14 |
-| IE123_EN_README_v5.txt | 17,534 | f03a609c543451af14400702de2425e79855f22df3cbe75e15002b5beb8765c9 |
+| IE123_EN_base.xdelta | 951,239,985 | 4cf718ce4c6f13bb0addafa9fb4f24e4f0aa346ded0e408a1ec507c3dea7da31 |
+| IE123_EN_base_jpvoices.xdelta | 728,864,675 | 183d479d67a65e82c4c46d77e2765312411925178ac0435708fa3bbf9f46158f |
+| IE123_EN_update.xdelta | 4,862,454 | b8143ad8ea4922e983d4dbf6e256830767b86e49dee8e0c024b266d8b85dba21 |
+| IE123_EN_update_jpvoices.xdelta | 4,862,496 | a5bf36188afbaebba0e3a48ae5639033a142f418e4dde80433bbfe69998c951b |
+| IE123_EN_update_v1.5.0.7z | 1,943,557,776 | bef5c85bb720b03223dd31ec383b911824d8b69098b1b31b9d7578585aa4b523 |
+| IE123_EN_update_v1.5.0_jpvoices.7z | 1,961,437,296 | a1b229979da5fafe74cc627fe9ac0045394d2e064759cc5bc45abd1d323fb53f |
+| IE123_EN_luma_base.zip | 2,042,856,895 | a63b822583f20aa480d488d1da413ce437dd00bab0a661ae21496432fbdc89c8 |
+| IE123_EN_luma_base_jpvoices.zip | 1,680,873,555 | 4309f5f6d76bc92deb53069d45ca1e9facc6250edbd9c57b73dbe4f6991c3b0c |
+| IE123_EN_luma_with_update.zip | 2,042,857,363 | 55066826a6dedc617d75fc1ccc61436196e6aec2906f93b8c5385547a92691fb |
+| IE123_EN_luma_with_update_jpvoices.zip | 1,680,874,026 | 40d1bdf4864451bfa0e2a3a721ef2a8b40ffd43e00cbe75b2f987305ec977c81 |
+| IE123_EN_RHDN_v5.1.zip | 956,110,465 | 316aa74c31f46abf4ce5637850f225941fb54689604ef5eddf735c98401fe9f9 |
+| IE123_EN_README_v5.1.txt | 18,896 | 8d5027ff067979aa746e9ad4ea81e58c8f8e1fb2fffedc53112add679eb74822 |
 
-IE123_EN_RHDN_v5.zip is the romhacking.net copy of Route 1: the two English-voice patches above plus a readme that covers only that route. The same readme is also on its own as IE123_EN_README_v5.txt.
+IE123_EN_RHDN_v5.1.zip is the romhacking.net copy of Route 1: the two English-voice patches above plus a readme that covers only that route. The same readme is also on its own as IE123_EN_README_v5.1.txt.
 
 The two .7z files each hold one .cia, named IE123_EN_update_v1.5.0.cia and IE123_EN_update_v1.5.0_jpvoices.cia. Check the .cia after unpacking against the "Route 2 .cia" rows below.
 
@@ -164,12 +168,12 @@ What you should end up with:
 
 | File | Size (bytes) | SHA-256 |
 |---|---:|---|
-| Patched base, English voices (.cci) | 2,643,271,680 | 2ef5a99b206687f2438a84db9a21506c469add0ac0d203d773d8f7c1122c7b63 |
-| Patched base, Japanese voices (.cci) | 2,673,254,400 | 86fb605e48df65f0d43a0d4d4fbdb3dd5a094cb2ee2ffc8ab6c105bd09573ad5 |
-| Patched update, English voices (.cia) | 9,868,224 | 5874fa19235769c6288b4e60faf322b50d5e0b29b5dceb03084d2b89e5938145 |
-| Patched update, Japanese voices (.cia) | 9,868,224 | d782afac4f8e31d4ac533e09ce37f06cbdcd3f38c6c969617869e723762ae83b |
-| Route 2 .cia inside the .7z, English voices | 2,643,104,704 | e1dcaa58af68cc6c9e2b4ed4395da80f7bcb4c37bca38489424e47d0205caa9f |
-| Route 2 .cia inside the .7z, Japanese voices | 2,672,985,024 | c320db899118ebf9e74dc79facc2742f88f5c9c39362dd54cc5bd85bc63fa148 |
+| Patched base, English voices (.cci) | 2,643,271,680 | b8c18f7d9cee267f2f9b372ad2d164a4623ff44332d11d7331a88cff62645f92 |
+| Patched base, Japanese voices (.cci) | 2,673,254,400 | fa0f0d069270e5bb7602a4f0a747d908cd0c1d1d7e46f424de69ab2a214ec5c9 |
+| Patched update, English voices (.cia) | 9,868,224 | ce2be5e8c2393f21b1a712314d0f917d658b5200988a6081e2508f8048a29b51 |
+| Patched update, Japanese voices (.cia) | 9,868,224 | 4f352cb18b21c44d0dbedfd82588666a3e7b2e428e9201ad14eb7765fbc5d70a |
+| Route 2 .cia inside the .7z, English voices | 2,643,104,704 | b4857c52712ed111530f9026c27a3e1e9e7e414d48cea3d4080ff8df74e7cf3f |
+| Route 2 .cia inside the .7z, Japanese voices | 2,672,985,024 | ca2257438c206a6420baba79d8e527e226150e3f6502c1fe0f4571edda3c2122 |
 
 ## Credits
 

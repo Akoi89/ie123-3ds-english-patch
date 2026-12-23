@@ -14,7 +14,7 @@ Anything else is untested. A different version is a different file, so Route 1's
 
 To check on a 3DS, open FBI, go to Titles (not SD) and highlight each entry of the game; the Title ID and Version are on the top screen. The base game should say 2128 (2.5.0) and the update 1088 (1.4.0). If the update is missing or lower, install Nintendo's v1.4.0 update first; it won't change the base game's number. If the base game shows a lower number, use Route 2: Route 1's patch won't accept that base, and Route 3's base pack can crash on a real 3DS as soon as the game starts. Route 2 should work on an older base too, because its update takes priority, but I haven't tried it yet, so please tell me how it goes.
 
-## Coming from a tester build
+## Coming from an older version
 
 Every route has new files, so redo the route you used. Your saves carry over.
 
@@ -22,7 +22,7 @@ Every route has new files, so redo the route you used. Your saves carry over.
 - **Route 2:** install the new `.cia` over the old one.
 - **Route 3:** delete the old `00040000000BB800` folder, then unzip the new pack.
 
-If the game select screen doesn't show a version starting with `v5`, an old copy is still in use. Tester builds 1 and 2 had a revision number a real 3DS didn't accept, so the console skipped the update. Build 2.1 fixed it.
+The game select screen should show exactly `v5.1`, with nothing after it. If it shows anything else, an old copy is still in use. `v5.13m` looks newer, but it's the older version 5. Tester builds 1 and 2 had a revision number a real 3DS didn't accept, so the console skipped the update. Build 2.1 fixed it.
 
 ## Route 1: patch your dump (xdelta)
 
@@ -39,7 +39,7 @@ The patch is built against one specific file: an **encrypted** GodMode9 dump, **
 - A Japanese 3DS with custom firmware and the eShop game installed, or your own dumps from one: the base game (v2.5.0) and the v1.4.0 update, both as encrypted CIAs.
 - GodMode9 on the console. Batch CIA 3DS Decryptor and xdelta3 on the PC.
 - xdelta3 from its [official releases page](https://github.com/jmacd/xdelta/releases). On Windows get `xdelta3-3.2.2-windows-x86_64.zip` (I used 3.2.0; any 3.x should work). Unzip it and run the commands below from that folder.
-- About 6 GB free on the PC for one base patch run.
+- About 8 GB free on the PC for one base patch run. You need less if you delete files as you go.
 - Somewhere to play: Azahar, or a 3DS (see [Installing on a 3DS console](#installing-on-a-3ds-console)).
 
 ### Choose your patch
@@ -76,7 +76,7 @@ The patch is built against one specific file: an **encrypted** GodMode9 dump, **
 
 ### Installing on a 3DS console
 
-I ran this route on my original 3DS with the English-voice version 5 files and went through the HOME Manual, the videos and the menus of every game. The Japanese-voice patch hasn't been on a console yet, though I checked every file it makes on the PC, and I haven't done long play or saves there. Please tell me how it goes on yours. You need Luma3DS and FBI (the usual 3ds.hacks.guide setup) and about 8 GB free on the PC. The patched game won't run without Luma3DS.
+I ran this route on my original 3DS with the English-voice version 5 files and went through the HOME Manual, the videos and the menus of every game. The Japanese-voice patch hasn't been on a console yet, though I checked every file it makes on the PC, and I haven't done long play or saves there. Please tell me how it goes on yours. You need Luma3DS and FBI (the usual 3ds.hacks.guide setup) and about 13 GB free on the PC in all, or less if you delete files as you go. The patched game won't run without Luma3DS.
 
 A 3DS can't install the patched `.cci`, so turn it into a `.cia` with two tools already in your Batch CIA 3DS Decryptor folder:
 
@@ -123,9 +123,9 @@ One update file carries the patched game files and is numbered v1.5.0, newer tha
 
 ### How to tell it worked
 
-- The game select screen comes first and shows a version starting with `v5` in the bottom right corner. If it still says Ver.1.1, the update isn't in use. If it shows an older test number, an old file is still installed.
+- The game select screen comes first and shows exactly `v5.1`, with nothing after it, in the bottom right corner. If it shows `v5.13m`, that's the older version 5 and the new file isn't in use. If it still says Ver.1.1, the update isn't in use. If it shows an older test number, an old file is still installed.
 - The title screens are in English: New Game, Continue, and Multiplayer (Connect in Inazuma Eleven 3).
-- On a 3DS, the update entry in FBI's Titles should say 1104 (1.5.0). Tester builds from 2.1 on share that number, so go by the game select.
+- On a 3DS, the update entry in FBI's Titles should say 1104 (1.5.0). Version 5 and the tester builds from 2.1 on share that number, so go by the game select.
 
 If you still see はじめから / つづきから, there's no update entry, or it still says 1088 (1.4.0), the patch didn't apply. Tell me on the [Issues page](https://github.com/Akoi89/ie123-3ds-english-patch/issues) which route, which device, and what FBI or Azahar said at the end of the install.
 
