@@ -21,12 +21,26 @@ step 1, `crr` does step 2, `check` proves both.
 The update title (v1.4.0) carries its own copies of the CROs and static.crr,
 so a patch for the update has to be made against those files too.
 
-Where a string can grow: a literal can only use the bytes up to the next
-relocation or import patch site, because the loader writes a pointer into
-that word at load time and overwrites whatever you put there. `room` reports
-that limit. If you move a string somewhere else and repoint the code at it,
-keep the new address 4-byte aligned: some readers copy strings with aligned
-vector loads, which fault on real hardware but not in emulators.
+Where a string can grow: a literal can use its own bytes plus the zero bytes
+after it, up to whichever comes first: the next non-zero byte (usually the next
+string), an address the module's own pointers refer to (other data starts
+there, even if it is all zeros), a relocation or import patch site (the loader
+writes a pointer into that word at load time and overwrites whatever you put
+there), or the end of the segment. `room` reports that limit.
+
+A pointer can also lead into the middle of a string, so that "Okinawa" is read
+from the tail of "Fukuoka/Okinawa". Changing the bytes from there on changes
+that second string too, so `room` warns and `patch` refuses without --force.
+
+Zero bytes are not always free. A few after a string are normal alignment
+padding, but a longer run may be other data that happens to be zero (a table,
+an empty string, the low bytes of a number), and this tool cannot tell which.
+`room` also prints how much fits inside the string's own 4-byte alignment;
+stay within that unless you know what the zeros after it are.
+
+If you move a string somewhere else and repoint the code at it, keep the new
+address 4-byte aligned: some readers copy strings with aligned vector loads,
+which fault on real hardware but not in emulators.
 
 Commands
   info   CRO
@@ -34,10 +48,16 @@ Commands
   rehash CRO OUT
   crr    CRR OUT CRO [CRO ...]       (give every CRO the CRR lists, e.g. all four)
   room   CRO OFFSET                  (OFFSET in file bytes, hex with 0x)
+                                     bytes a new string can have there,
+                                     its end mark (NUL) included
   patch  CRO OUT --at OFFSET (--text TEXT [--encoding cp932] | --hex HEX)
-         [--keep-tail]               writes the bytes plus a NUL, zeroes the
+         [--keep-tail] [--force]     writes the bytes plus a NUL, zeroes the
                                      rest of the old string unless --keep-tail,
-                                     refuses to cross a patch site, rehashes.
+                                     rehashes. Refuses to cover a patch site, a
+                                     non-zero or pointed-at byte past the old string,
+                                     or to change a string a pointer reads from the
+                                     middle of the old one; --force does it anyway
+                                     and lists it. Never crosses the segment end.
 """
 import argparse
 import hashlib
@@ -57,7 +77,20 @@ def load(path):
         d = f.read()
     if d[0x80:0x84] != b'CRO0':
         raise SystemExit('%s: no CRO0 magic at 0x80' % path)
+    if not complete(d):
+        raise SystemExit('%s: truncated or damaged CRO (a header points past the end of the file)' % path)
     return d
+
+
+def complete(d):
+    """True if everything the header points to is inside the file."""
+    if len(d) < 0x138 or len(d) < u32(d, 0x90):
+        return False
+    ends = [u32(d, 0xB8) + u32(d, 0xBC), u32(d, 0xC0) + u32(d, 0xC4)]
+    ends += [u32(d, hdr) + 12 * u32(d, hdr + 4) for hdr in (0xC8, 0xF8, 0x128)]
+    if max(ends) > len(d):
+        return False
+    return all(so + sz <= len(d) for so, sz, ty in segments(d) if ty != 3)
 
 
 def regions(d):
@@ -98,6 +131,18 @@ def patch_sites(d):
     return sorted(set(sites))
 
 
+def pointed_at(d):
+    """File offsets the internal relocations point to: each is the start of some data."""
+    segs = segments(d)
+    off, n = u32(d, 0x128), u32(d, 0x12C)
+    out = set()
+    for k in range(n):
+        seg, addend = d[off + 12 * k + 5], u32(d, off + 12 * k + 8)
+        if seg < len(segs) and segs[seg][2] != 3:
+            out.add(segs[seg][0] + addend)
+    return sorted(out)
+
+
 def crr_table(crr):
     if crr[:4] != b'CRR0':
         raise SystemExit('no CRR0 magic')
@@ -106,9 +151,16 @@ def crr_table(crr):
 
 def segment_of(d, off):
     for k, (so, sz, ty) in enumerate(segments(d)):
-        if so <= off < so + sz:
+        # bss (type 3) is memory only: its file offset is 0, over the header.
+        if ty != 3 and so <= off < so + sz:
             return k, so, sz, ty
     return None
+
+
+def string_end(d, off, seg_end):
+    """Offset of the NUL that ends the string at off (seg_end if there is none)."""
+    end = d.find(b'\0', off, seg_end)
+    return seg_end if end < 0 else end
 
 
 def room(d, off):
@@ -120,7 +172,59 @@ def room(d, off):
     after = [s for s in sites if s >= off]
     limit = min([so + sz] + after[:1])
     # A site is a 4-byte word: an offset anywhere inside one is overwritten too.
-    return seg, limit, any(s <= off < s + 4 for s in sites)
+    on_site = any(s <= off < s + 4 for s in sites)
+    if on_site:
+        limit = off
+    # After the string only zero bytes are free: stop at the next non-zero one,
+    # or earlier if a pointer says other data starts inside the zeros.
+    end = min(string_end(d, off, so + sz), limit)
+    limit = min([limit] + [t for t in pointed_at(d) if t > end][:1])
+    limit = end + len(d[end:limit]) - len(d[end:limit].lstrip(b'\0'))
+    return seg, limit, on_site
+
+
+def inside_pointers(d, off, end):
+    """Pointers into the middle of the string [off, end], its end mark included."""
+    return [t for t in pointed_at(d) if off < t <= end]
+
+
+def outer_warning(d, off, seg_start, seg_end):
+    """Warning text if off is in the middle of a longer string, else None."""
+    start = d.rfind(b'\0', seg_start, off) + 1 or seg_start
+    if start >= off:
+        return None
+    return ('WARNING: 0x%x is in the middle of a longer string that starts at or after 0x%x (%r); '
+            'changing it changes that one too' % (off, start, bytes(d[start:string_end(d, off, seg_end)])))
+
+
+def shared_changes(d, after, off, old_end):
+    """Which of those would read something else once d has become after."""
+    return ['the string a pointer reads from 0x%x: %r' % (t, bytes(d[t:old_end]))
+            for t in inside_pointers(d, off, old_end) if after[t:old_end + 1] != d[t:old_end + 1]]
+
+
+def number(text, what):
+    try:
+        return int(text, 0)
+    except ValueError:
+        raise SystemExit('%s: %r is not a number (use hex with 0x)' % (what, text))
+
+
+def covered(d, off, stop, old_end):
+    """What writing [off, stop) would destroy: patch sites and non-zero bytes past the old string."""
+    found = ['patch site word at 0x%x (the loader overwrites it)' % s
+             for s in patch_sites(d) if s < stop and s + 4 > off]
+    found += ['data at 0x%x that a pointer refers to' % t for t in pointed_at(d) if old_end < t < stop]
+    i = old_end
+    while i < stop:
+        if d[i]:
+            j = i
+            while j < stop and d[j]:
+                j += 1
+            found.append('%d non-zero bytes at 0x%x: %r' % (j - i, i, bytes(d[i:j])))
+            i = j
+        i += 1
+    return found
 
 
 # ---------------------------------------------------------------- commands
@@ -190,32 +294,62 @@ def cmd_crr(a):
 
 def cmd_room(a):
     d = load(a.cro)
-    off = int(a.offset, 0)
+    off = number(a.offset, 'OFFSET')
     (k, so, sz, ty), limit, on_site = room(d, off)
-    end = d.index(b'\0', off)
+    end = string_end(d, off, so + sz)
     print('segment %d (%s 0x%x..0x%x)' % (k, SEG_NAMES.get(ty, ty), so, so + sz))
     print('current bytes %d (to the first NUL): %s' % (end - off, d[off:end].hex()))
-    print('room to the next patch site or segment end: %d bytes (0x%x..0x%x)' % (limit - off, off, limit))
+    print('room: a new string can have %d bytes including its end mark (0x%x..0x%x)' % (limit - off, off, limit))
+    aligned = (end + 4) & ~3
+    if limit > aligned:
+        print('note: only %d of those are certainly string plus alignment padding; the zeros after that '
+              'may belong to other data' % (aligned - off))
+    outer = outer_warning(d, off, so, so + sz)
+    if outer:
+        print(outer)
+    for t in inside_pointers(d, off, end):
+        print('WARNING: a pointer reads %r from 0x%x inside this string; keep the bytes from there on '
+              'as they are, or patch needs --force' % (bytes(d[t:end]), t))
     if on_site:
         print('WARNING: 0x%x is inside a patch site word; the loader overwrites it' % off)
 
 
 def cmd_patch(a):
     d = bytearray(load(a.cro))
-    off = int(a.at, 0)
-    new = bytes.fromhex(a.hex) if a.hex is not None else a.text.encode(a.encoding)
-    _seg, limit, on_site = room(d, off)
-    if on_site:
-        raise SystemExit('0x%x is inside a patch site word' % off)
+    off = number(a.at, '--at')
+    try:
+        new = bytes.fromhex(a.hex) if a.hex is not None else a.text.encode(a.encoding)
+    except (ValueError, LookupError) as e:
+        raise SystemExit('%s: %s' % ('--hex' if a.hex is not None else '--text', e))
+    (_k, so, sz, _ty), limit, on_site = room(d, off)
     need = len(new) + 1
-    if off + need > limit:
-        raise SystemExit('%d bytes + NUL do not fit: room is %d bytes' % (len(new), limit - off))
-    old_end = d.index(b'\0', off)
-    d[off:off + len(new)] = new
-    d[off + len(new)] = 0
-    if not a.keep_tail and old_end > off + len(new):
-        d[off + len(new):min(old_end, limit)] = bytes(min(old_end, limit) - off - len(new))
+    if off + need > so + sz:
+        raise SystemExit('%d bytes + NUL run past the end of the segment at 0x%x' % (len(new), so + sz))
+    old_end = string_end(d, off, so + sz)
+    after = bytearray(d)
+    after[off:off + need] = new + b'\0'
+    tail_end = min([old_end] + [s for s in patch_sites(d) if s >= off][:1])
+    if not a.keep_tail and tail_end > off + len(new):
+        after[off + len(new):tail_end] = bytes(tail_end - off - len(new))
+    over = covered(d, off, off + need, old_end)
+    shared = shared_changes(d, after, off, old_end)
+    lost = over + shared
+    if lost and not a.force:
+        if on_site:
+            what = '0x%x is inside a patch site word' % off
+        elif over:
+            what = '%d bytes + NUL do not fit: room is %d bytes' % (len(new), limit - off)
+        else:
+            what = 'a pointer reads from the middle of this string'
+        raise SystemExit('%s\nwould overwrite %s\nnothing written (--force to do it anyway)'
+                         % (what, '\nwould overwrite '.join(lost)))
+    outer = outer_warning(d, off, so, so + sz)
+    if outer:
+        print(outer)
+    d = after
     write_new(a.out, rehash(bytes(d)))
+    for line in lost:
+        print('--force: overwrote %s' % line)
     print('%s: %d bytes at 0x%x, rehashed; now run crr' % (a.out, len(new), off))
 
 
@@ -226,13 +360,17 @@ def main():
     p = sub.add_parser('check'); p.add_argument('cro', nargs='+'); p.add_argument('--crr')
     p = sub.add_parser('rehash'); p.add_argument('cro'); p.add_argument('out')
     p = sub.add_parser('crr'); p.add_argument('crr'); p.add_argument('out'); p.add_argument('cro', nargs='+')
-    p = sub.add_parser('room'); p.add_argument('cro'); p.add_argument('offset')
+    p = sub.add_parser('room', description='Bytes a new string can have at OFFSET, end mark included. '
+                       'Zero bytes past 4-byte alignment may belong to other data, so be careful with them.')
+    p.add_argument('cro'); p.add_argument('offset')
     p = sub.add_parser('patch')
     p.add_argument('cro'); p.add_argument('out'); p.add_argument('--at', required=True)
     g = p.add_mutually_exclusive_group(required=True)
     g.add_argument('--text'); g.add_argument('--hex')
     p.add_argument('--encoding', default='cp932')
     p.add_argument('--keep-tail', action='store_true')
+    p.add_argument('--force', action='store_true',
+                   help='overwrite patch sites, other data or a shared string end, and say which')
     a = ap.parse_args()
     rc = {'info': cmd_info, 'check': cmd_check, 'rehash': cmd_rehash, 'crr': cmd_crr,
           'room': cmd_room, 'patch': cmd_patch}[a.cmd](a)

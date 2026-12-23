@@ -1,6 +1,6 @@
 # How version 5 was built
 
-Version 5.1 was built the same way, with the fixes on the [change list](CHANGES.md) added.
+Versions 5.1 and 6.0 were built the same way, with the fixes on the [change list](CHANGES.md) added.
 
 People have asked for the source and the build process, so here's how I put version 5 together, step by step. The reusable tools are in [tools/](tools/). Where a step used a third-party program, I name it. Where it used one-off scripts I wrote for a single job, I say so.
 
@@ -47,7 +47,7 @@ Every English line has to fit the room the original used, or be moved somewhere 
 Some of the fixes are changes to the game's code rather than its data: more room for strings, wrapping and centring English lines, and letter spacing.
 
 - **The code modules (CRO files).** I patched bytes inside them, then redid the checksums each one carries and the list of checksums in `static.crr`. The update has its own copies of these files, so they're patched too. `tools/cro_tool.py` does the checksum part and simple string patches. The bigger code changes were one-off work, made one at a time and each checked in an emulator or by running the patched code.
-- **The main program (code.bin, the game's executable).** Some of the spacing and layout fixes live here instead. In the Luma route they ship as a small IPS patch, `code.ips`, which Luma3DS applies when the game starts. In the xdelta and update CIA routes the same change is built straight into `code.bin`, including the update's copy. `tools/ips_tool.py` makes and applies IPS patches.
+- **The main program (code.bin, the game's executable).** Some of the spacing and layout fixes live here instead, and so do the save-error messages. In the Luma route they ship as a small IPS patch, `code.ips`, which Luma3DS applies when the game starts. In the xdelta and update CIA routes the same change is built straight into `code.bin`, including the update's copy. `tools/ips_tool.py` makes and applies IPS patches.
 
 ## 6. Fonts
 
@@ -64,7 +64,7 @@ The pictures are textures inside the `.arc` containers. I swapped them in with o
 ## 8. Movies and voices
 
 - **English voices (the default).** These are the official English recordings, taken from the DS versions first and the American 3DS release where a DS recording was missing. They were fitted into the 3DS game's own sound files. The second game's movie sound also comes from the DS English version, cut to match the picture where the two differ.
-- **Japanese voices.** A second version keeps the original voices, credits song and credits length. The text, menus and pictures are the same, apart from the opening movies' English lyric subtitles, which follow the Japanese songs.
+- **Japanese voices.** A second version keeps the original voices, credits song and credits length. The text and menus are the same. Two things differ in the pictures: the opening movies' English lyric subtitles follow the Japanese songs, and some of the credits stay in Japanese (the voice cast in Inazuma Eleven 1 and 2, the theme songs in 2, and all the staff names in 3).
 - **Movies.** For the movies that had Japanese subtitles burned into the picture, I removed those and burned in English subtitles, using the official English text where there is one. The opening movies also got English lyric subtitles burned in. That meant decoding and re-encoding each movie with ffmpeg and the Mobiclip encoder, then putting it back in the game's movie format. In one movie, a separation model (Demucs) also removed a Japanese shout from under half a second of audio.
 
 Those steps used one-off scripts.
@@ -87,7 +87,7 @@ The packing scripts themselves are one-offs.
 - **Path scan.** Every file I publish is scanned for my own folder and user names (`tools/scan_paths.py`).
 - **Byte checks.** The new build is compared against the previous one, so only the intended files changed and every fix accepted earlier is still in. These checks are one-off scripts.
 - **Emulator.** Builds ran on Azahar throughout, driven by one-off scripts, and the final version 5 files were started there with both voice sets, apart from Route 3's base packs.
-- **Hardware.** The final version 5 files ran on my own original 3DS. The README's "How tested it is" section says which routes and voice sets that covered and what hasn't been run on a console yet. Discord testers ran earlier tester builds on their own New 3DS, New 2DS and Azahar.
+- **Hardware.** The final version 5 files ran on my own original 3DS, and so did 6.0's Route 2 update and Route 1 base game with English voices. The README's "How tested it is" section says which routes and voice sets that covered and what hasn't been run on a console yet. Discord testers ran earlier tester builds on their own New 3DS, New 2DS and Azahar.
 
 ## Credits
 
