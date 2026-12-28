@@ -2,6 +2,10 @@
 
 Full steps for the three routes. The [front page](README.md) says which file to download. Sizes and SHA-256 hashes are on the [hashes page](HASHES.md), and fixes for common problems are on the [troubleshooting page](TROUBLESHOOTING.md).
 
+## Switching routes
+
+Undo the route you used before you start another one: [Route 1](#undoing-route-1), [Route 2](#going-back) or [Route 3](#going-back-1). On a real 3DS, a Route 3 pack can crash the game if Route 1 or 2 is installed.
+
 ## Which game version you need
 
 All three routes use the same Japanese game:
@@ -103,6 +107,10 @@ A 3DS can't install the patched `.cci`, so turn it into a `.cia` with two tools 
 7. In FBI, install the base game `.cia` first, then the update `.cia` ("Install CIA"). You don't need to remove the Japanese game yourself.
 8. Restore your save with Checkpoint before you start the game.
 
+### Undoing Route 1
+
+Back up your save, install your own unpatched base game and v1.4.0 update again, and restore the save before you start the game. I haven't tried undoing Route 1 on a console.
+
 ## Route 2: install-over update CIA
 
 One update file carries the patched game files and is numbered v1.5.0, newer than the v1.4.0 update, so it installs over your Japanese game the way an update does. You don't need a dump or any PC patching.
@@ -111,7 +119,7 @@ One update file carries the patched game files and is numbered v1.5.0, newer tha
 
 - The Japanese game installed as a title (see [Which game version you need](#which-game-version-you-need)).
 - On a 3DS: Luma3DS and FBI. The file isn't signed by Nintendo, so a console without custom firmware won't install it. In Azahar: the Install CIA command.
-- About 2.7 GB free on the SD card or Azahar drive. The `.cia` is 2.64 GB.
+- About 2.7 GB free on the SD card or Azahar drive for the installed game, plus the same again on the SD card for the `.cia` until you delete it. The `.cia` is 2.64 GB.
 - Something that opens `.7z` files: 7-Zip, or File Explorer on Windows 11. GitHub doesn't take files over about 2.1 GB, so the `.cia` comes in a `.7z` of about 1.9 to 2 GB. Unpacking needs about 2.7 GB more on the PC.
 - One download: `IE123_EN_update_v1.5.0.7z` (English voices, the default) or `IE123_EN_update_v1.5.0_jpvoices.7z` (Japanese voices). Both are the same update with the same text, menus and pictures; only the voices, music and some videos differ.
 

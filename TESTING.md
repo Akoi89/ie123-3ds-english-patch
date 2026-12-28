@@ -156,6 +156,7 @@ These aren't bugs. Some follow the official English releases, some are how a rou
 - Team names can't have accented letters, and one other name entry screen in the second and third games doesn't offer them either.
 - Searching for a player by name won't find anyone if you type an accented letter.
 - If you continue a save from the unpatched Japanese Inazuma Eleven 1 or 3, the place name in the top left and the Task line should be English straight away. I've only seen that on one Inazuma Eleven 1 test save, so if yours still starts in Japanese, please tell me. New games and saves made with the patch aren't affected, and Inazuma Eleven 2 isn't either.
+- A short name that ends in a dot, like "Vacan.", is shortened to fit, which the official games do too. When you search for a player to scout, type it without the dot.
 - On Inazuma Eleven 3, a few long names use the short forms from the official European release to fit, like "Stonew'l".
 - Routes 2 and 3: the HOME Menu banner and HOME Manual stay Japanese on these routes. I've seen that on Route 3 on an original 3DS, and I expect the same on Route 2. Use Route 1 if you want them.
 - Route 3: the English title in HOME's Data Management only appears for extra data created after you install the pack.

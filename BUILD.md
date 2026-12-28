@@ -87,7 +87,7 @@ The packing scripts themselves are one-offs.
 - **Path scan.** Every file I publish is scanned for my own folder and user names (`tools/scan_paths.py`).
 - **Byte checks.** The new build is compared against the previous one, so only the intended files changed and every fix accepted earlier is still in. These checks are one-off scripts.
 - **Emulator.** Builds ran on Azahar throughout, driven by one-off scripts, and the final version 5 files were started there with both voice sets, apart from Route 3's base packs.
-- **Hardware.** The final version 5 files ran on my own original 3DS, and so did 6.0's Route 2 update and Route 1 base game with English voices. The README's "How tested it is" section says which routes and voice sets that covered and what hasn't been run on a console yet. Discord testers ran earlier tester builds on their own New 3DS, New 2DS and Azahar.
+- **Hardware.** The final version 5 files ran on my own original 3DS, and so did 6.0's Route 2 update and Route 1 base game with English voices. The [testing page](TESTING.md) says which routes and voice sets that covered and what hasn't been run on a console yet. Discord testers ran earlier tester builds on their own New 3DS, New 2DS and Azahar.
 
 ## Credits
 
