@@ -123,7 +123,7 @@ The main install. The other files, your own dumps and how to check a hash are on
 - [TROUBLESHOOTING.md](TROUBLESHOOTING.md): fixes for common problems
 - [HASHES.md](HASHES.md): the size and SHA-256 of every file, and how to check them
 - [RELEASE_NOTES.md](RELEASE_NOTES.md): what's new in 6.0
-- [CHANGES.md](CHANGES.md): everything the patch changes, version by version
+- [CHANGES.md](CHANGES.md): everything the patch changes, game by game
 - [TESTING.md](TESTING.md): what's been tested, what hasn't, and known problems
 - [BUILD.md](BUILD.md): how I built it, step by step. The format tools are in [tools/](tools/).
 
