@@ -1,6 +1,6 @@
 # How version 5 was built
 
-Versions 5.1 and 6.0 were built the same way, with the fixes on the [change list](CHANGES.md) added.
+Versions 5.1, 6.0 and 6.1 were built the same way, with the fixes on the [change list](CHANGES.md) added.
 
 People have asked for the source and the build process, so here's how I put version 5 together, step by step. The reusable tools are in [tools/](tools/). Where a step used a third-party program, I name it. Where it used one-off scripts I wrote for a single job, I say so.
 
@@ -64,7 +64,7 @@ The pictures are textures inside the `.arc` containers. I swapped them in with o
 ## 8. Movies and voices
 
 - **English voices (the default).** These are the official English recordings, taken from the DS versions first and the American 3DS release where a DS recording was missing. They were fitted into the 3DS game's own sound files. The second game's movie sound also comes from the DS English version, cut to match the picture where the two differ.
-- **Japanese voices.** A second version keeps the original voices, credits song and credits length. The text and menus are the same. Two things differ in the pictures: the opening movies' English lyric subtitles follow the Japanese songs, and some of the credits stay in Japanese (the voice cast in Inazuma Eleven 1 and 2, the theme songs in 2, and all the staff names in 3).
+- **Japanese voices.** A second version keeps the original voices, credits song and credits length. The text and menus are the same. Two things differ in the pictures: the opening movies' English lyric subtitles follow the Japanese songs, and Inazuma Eleven 3's staff names stay in Japanese in the credits.
 - **Movies.** For the movies that had Japanese subtitles burned into the picture, I removed those and burned in English subtitles, using the official English text where there is one. The opening movies also got English lyric subtitles burned in. That meant decoding and re-encoding each movie with ffmpeg and the Mobiclip encoder, then putting it back in the game's movie format. In one movie, a separation model (Demucs) also removed a Japanese shout from under half a second of audio.
 
 Those steps used one-off scripts.

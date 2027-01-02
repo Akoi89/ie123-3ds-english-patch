@@ -26,7 +26,7 @@ Every route has new files, so redo the route you used. Your saves carry over, bu
 - **Route 2:** delete any Luma folder for this game (step 2 of [Route 2](#install-it)), then install the new `.cia` over the old one.
 - **Route 3:** delete the old `00040000000BB800` folder, then unzip the new pack.
 
-The game select screen should show exactly `v6.0`, with nothing after it. If it shows anything else, an old copy is still in use. `v5.13m` looks newer, but it's the older version 5. Tester builds 1 and 2 had a revision number a real 3DS didn't accept, so the console skipped the update. Build 2.1 fixed it.
+The game select screen should show exactly `v6.1`, with nothing after it. If it shows anything else, an old copy is still in use. `v5.13m` looks newer, but it's the older version 5. Tester builds 1 and 2 had a revision number a real 3DS didn't accept, so the console skipped the update. Build 2.1 fixed it.
 
 ## Route 1: patch your dump (xdelta)
 
@@ -80,7 +80,7 @@ The patch is built against one specific file: an **encrypted** GodMode9 dump, **
 
 ### Installing on a 3DS console
 
-I ran this route on my original 3DS with the English-voice version 5 files and went through the HOME Manual, the videos and the menus of every game. With 6.0 I opened all three games again from the patched base game alone. Neither 6.0's patched update nor the Japanese-voice patch has been on a console yet, though I checked every file they make on the PC, and I haven't done long play or saves on this route there. Please tell me how it goes on yours. You need Luma3DS and FBI (the usual 3ds.hacks.guide setup) and about 13 GB free on the PC in all, or less if you delete files as you go. The patched game won't run without Luma3DS.
+I ran this route on my original 3DS with the English-voice version 5 files and went through the HOME Manual, the videos and the menus of every game. With 6.0 I opened all three games again from the patched base game alone. NightTunes02 installed the Japanese-voice 6.0 this way on their 2DS, base game and update, and finished Inazuma Eleven 2 (Blizzard) on it. I haven't run 6.1 on a console yet. I also haven't run 6.0's patched update on my own 3DS, only checked every file it makes on the PC, and I haven't done long play or saves on this route myself. Please tell me how it goes on yours. You need Luma3DS and FBI (the usual 3ds.hacks.guide setup) and about 13 GB free on the PC in all, or less if you delete files as you go. The patched game won't run without Luma3DS.
 
 On a 3DS, delete the folder `luma/titles/00040000000BB800` from the SD card if it's there (those are zeros, not the letter O), and leave the rest of the `luma` folder alone. It holds Route 3's files or other mods for this game, not your save. Any Route 3 pack left there, even this version's, can crash the game or bring back old text. In Azahar, delete `load/mods/00040000000BB800` instead.
 
@@ -120,7 +120,7 @@ One update file carries the patched game files and is numbered v1.5.0, newer tha
 - The Japanese game installed as a title (see [Which game version you need](#which-game-version-you-need)).
 - On a 3DS: Luma3DS and FBI. The file isn't signed by Nintendo, so a console without custom firmware won't install it. In Azahar: the Install CIA command.
 - About 2.7 GB free on the SD card or Azahar drive for the installed game, plus the same again on the SD card for the `.cia` until you delete it. The `.cia` is 2.64 GB.
-- Something that opens `.7z` files: 7-Zip, or File Explorer on Windows 11. GitHub doesn't take files over about 2.1 GB, so the `.cia` comes in a `.7z` of about 1.9 to 2 GB. Unpacking needs about 2.7 GB more on the PC.
+- Something that opens `.7z` files: 7-Zip, or File Explorer on Windows 11. GitHub doesn't take files over about 2.1 GB, so the `.cia` comes in a `.7z` of about 1.9 GB. Unpacking needs about 2.7 GB more on the PC.
 - One download: `IE123_EN_update_v1.5.0.7z` (English voices, the default) or `IE123_EN_update_v1.5.0_jpvoices.7z` (Japanese voices). Both are the same update with the same text, menus and pictures; only the voices, music and some videos differ.
 
 ### Install it
@@ -133,9 +133,9 @@ One update file carries the patched game files and is numbered v1.5.0, newer tha
 
 ### How to tell it worked
 
-- The game select screen comes first and shows exactly `v6.0`, with nothing after it, in the bottom right corner. If it shows `v5.13m`, that's the older version 5 and the new file isn't in use. If it still says Ver.1.1, the update isn't in use. If it shows an older test number, an old file is still installed.
+- The game select screen comes first and shows exactly `v6.1`, with nothing after it, in the bottom right corner. If it shows `v5.13m`, that's the older version 5 and the new file isn't in use. If it still says Ver.1.1, the update isn't in use. If it shows an older number, like `v6.0`, an old file is still installed.
 - The title screens are in English: New Game, Continue, and Multiplayer (Connect in Inazuma Eleven 3).
-- On a 3DS, the update entry in FBI's Titles should say 1104 (1.5.0). Versions 5 and 5.1 and the tester builds from 2.1 on share that number, so go by the game select.
+- On a 3DS, the update entry in FBI's Titles should say 1104 (1.5.0). Versions 5, 5.1 and 6.0 and the tester builds from 2.1 on share that number, so go by the game select.
 
 If you still see はじめから / つづきから, there's no update entry, or it still says 1088 (1.4.0), the patch didn't apply. Tell me on the [Issues page](https://github.com/Akoi89/ie123-3ds-english-patch/issues) which route, which device, and what FBI or Azahar said at the end of the install.
 
@@ -148,9 +148,9 @@ The save belongs to the base title, not the update. To go back, install your own
 - **Azahar, both voice files:** on earlier builds, all three games starting in English, and the saves staying the same (apart from the game select's own `Menu.sav`, which remembers your last pick). For version 5 I installed each file over the v1.4.0 update, and the game select and Inazuma Eleven 1's title screen came up in English.
 - **My original 3DS, English-voice file of version 5:** installed with FBI over the game, started, and the game select opening played with its subtitles. The Inazuma Eleven 2 recruit scene that used to crash a console played through on a late build of version 5.
 - **My original 3DS, English-voice file of version 5.1:** a team swap in Inazuma Eleven 1, saved and reloaded, with nobody missing.
-- **Version 6.0, both voice files:** installed on Azahar, and all three games opened in English.
+- **Version 6.1, both voice files:** installed on Azahar, and all three games opened in English.
 - **My original 3DS, English-voice file of version 6.0:** all three games opened, and I walked around, saved and loaded.
-- **Not checked:** on a real 3DS, the Japanese-voice file and long play. Azahar's Install CIA menu (I installed from the command line). A cartridge copy. The voices and title music on Azahar. Whether HOME shows the English extra-data icon.
+- **Not checked:** on a real 3DS, version 6.1, the Japanese-voice file and long play. Azahar's Install CIA menu (I installed from the command line). A cartridge copy. The voices and title music on Azahar. Whether HOME shows the English extra-data icon.
 
 ## Route 3: Luma pack
 
@@ -198,11 +198,11 @@ Delete `SD:\luma\titles\00040000000BB800`. The game goes back to Japanese and no
 - **Azahar, same folder layout Luma uses, both voice packs, earlier builds:** all three games reached English title screens and first text boxes, and the log showed every file in the pack being picked up. For version 5 I started the two packs for use with the update and watched the openings with their subtitles. Every file inside the zips matches what I built. I couldn't judge the voices, only the screen.
 - **My original 3DS with real Luma3DS, base pack with English voices, earlier tester builds:** Inazuma Eleven 1 to the football club, Inazuma Eleven 2 and 3 walking around town, and the Equip screen from Friends, all in English with no crash, with or without the v1.4.0 update installed. With the update installed, the with_update pack crashed after the Inazuma Eleven 1 opening video, which is why a console needs the base pack.
 - **My original 3DS with real Luma3DS, Japanese-voice base pack of version 5, update deleted:** the game select opening and all four game openings played with their subtitles.
-- **Not checked:** anything past the openings on that pack, the Japanese-voice pack with the v1.4.0 update installed, the English-voice base pack of version 5 and both base packs of version 6.0 on a real 3DS, and how Luma copes with its 1,233 loose files on a slow SD card.
+- **Not checked:** anything past the openings on that pack, the Japanese-voice pack with the v1.4.0 update installed, the English-voice base pack of version 5 and both base packs of versions 6.0 and 6.1 on a real 3DS, and how Luma copes with its 1,233 loose files on a slow SD card.
 
 ## Known differences between the routes
 
-All three give English text, menus and pictures, with English or Japanese voices. With the Japanese voices, some of the credits are still in Japanese: the voice cast in Inazuma Eleven 1 and 2, the theme songs in 2, and all the staff names in 3.
+All three give English text, menus and pictures, with English or Japanese voices. With the Japanese voices, Inazuma Eleven 3's staff names are still in Japanese in the credits.
 
 - **Route 1** gives the English HOME banner, Manual and Data Management name. It needs a dump, a PC and custom firmware, and it changes your game.
 - **Routes 2 and 3** need custom firmware but no dump. Route 2 installs over the update; Route 3 changes nothing, and deleting the folder undoes it.

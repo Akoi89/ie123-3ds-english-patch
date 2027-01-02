@@ -1,8 +1,18 @@
-# Testing status and known problems
+# Testing status, what to expect and reported issues
 
 Back to the [front page](README.md).
 
 ## Testing status
+
+### Version 6.1
+
+Finished: every patch, applied to my own dump, to a second independent decrypt and to copies with the file header scrambled, makes exactly the file it should. I compared every file in the game with 6.0, and only the ones I meant to change are different.
+
+Seen on Azahar with the final files: every install option, with both sets of voices, shows `v6.1` on the game select and starts a new game in Inazuma Eleven 1, Inazuma Eleven 2 (Firestorm) and Inazuma Eleven 3 (Ogre), up to the first dialogue. The voices were the right ones each time. I also looked at Inazuma Eleven 2's title menu and town map, Ogre's Player Binder buttons and System menu, and a scout card in Inazuma Eleven 1. The card shows the school year, but without a space before it ("Royal Academy2yr").
+
+Seen in a test version with the same fixes: full names on Inazuma Eleven 1's Equip and Team Strip screens, and the school year in its Player Binder.
+
+I haven't run 6.1 on a console yet. Its program code is 6.0's with a few numbers and short messages changed and one small fix extended to three more screens.
 
 ### Version 6.0
 
@@ -31,7 +41,7 @@ Seen in late test versions, before the last fixes:
 
 Not seen yet:
 
-- On a real 3DS: Route 3, Route 1's patched update, the Japanese voices, and long play.
+- On a real console: Route 3, Route 2 with the Japanese voices, Route 1's patched update with the English voices, and long play in anything but Blizzard, which NightTunes02 finished with the Japanese voices.
 - The corrected scouting, recruiting and other lines coming up in play. I checked them in the files.
 - The whole offside picture and the picture for a draw, in any of the games, and the picture for a loss in Inazuma Eleven 1.
 - Whether the retimed subtitles match the voices. I couldn't tell just from watching.
@@ -48,7 +58,7 @@ On my original 3DS (eShop base v2.5.0) I ran the final version 5 files on all th
 
 People on Discord have been testing the earlier tester builds on their own New 3DS and New 2DS consoles and on Azahar, and a lot of the fixes in version 5 came from bugs they found and reported, including a crash that only happened on a real console.
 
-NightTunes02 has played Inazuma Eleven 1 to the end of chapter 10, the last one, on their own 2DS with version 5, and is now on the postgame. One of their players went missing along the way and the game crashed before the last match, so they finished it with a save I repaired. Their reports led me to the team screen bug that 5.1 fixes and, in 6.0, the cut training title, the doubled offside picture and the cut-off pictures in Inazuma Eleven 2. They're playing Blizzard now.
+NightTunes02 has played Inazuma Eleven 1 to the end of chapter 10, the last one, on their own 2DS with version 5, and is now on the postgame. One of their players went missing along the way and the game crashed before the last match, so they finished it with a save I repaired. Their reports led me to the team screen bug that 5.1 fixes and, in 6.0, the cut training title, the doubled offside picture and the cut-off pictures in Inazuma Eleven 2. They've since finished the main story of Inazuma Eleven 2 (Blizzard) too, on 6.0 with the Japanese voices, with the base game and the update both patched on Route 1, and are on its postgame.
 
 Apart from the runs above, version 5 is tested on Azahar only, and I played only as far as my saves reach. There I started its final files on every route with both English and Japanese voices, apart from Route 3's base packs. On a real 3DS, Route 3 needs the base pack (see the [install guide](INSTALL.md#route-3-luma-pack)).
 
@@ -62,6 +72,12 @@ If you hit a crash, garbled text or a line that doesn't fit its box, I'd like to
 
 I don't have saves that far in or a second console, so I haven't seen these. If you get there, please tell me how they look:
 
+- New in 6.1: after Special Training in any of the games, check that the message tells you the whole result, such as which stat went up. This is the biggest fix in 6.1 that I haven't seen on screen.
+- New in 6.1: in Inazuma Eleven 1 and 2, the message when your bag is too full to buy something, and "Choose a player." when you trade with a friend. Both should be whole.
+- New in 6.1: on the results after a match in Inazuma Eleven 1 or 2, look at a player with an eight-letter name, like LaChance. The last two letters shouldn't show up again over a portrait.
+- New in 6.1: Inazuma Eleven 1's credits with the Japanese voices. The voice cast should be in English letters, with nothing cut off or overlapping.
+- New in 6.1: Inazuma Eleven 3's card question ("row 2, column C"). It should name a different column from time to time, and the right one.
+- New in 6.1: in Inazuma Eleven 2, scouting hints that mention Shopping Alley. Check that the player is really there.
 - New in 6.0: in a match in Inazuma Eleven 1 or 3 (including Ogre), watch the pictures for offside, a foul, and the win, lose or draw at the end. You should only see the English one. I've seen the foul picture in all three games, the win in Inazuma Eleven 1 and the loss in Ogre, but not the offside picture in full or a draw.
 - New in 6.0: when a character tells you to open a menu or go somewhere, check that the menu is really there and the place is the right one. These lines were checked against the Japanese text and most of the menus, but I haven't seen them come up in play.
 - New in 6.0: in Inazuma Eleven 2, ask around for players to scout and check that the place named is the right one. There are hundreds of these lines, so I haven't seen them all.
@@ -120,27 +136,32 @@ I don't have saves that far in or a second console, so I haven't seen these. If 
 - Later Inazuma Eleven 2: the training result labels and the Friends page.
 - Inazuma Eleven 3 (Ogre and Spark) past the first chapter: the team screens, the pre-match team intros, Continue after a lost match, a team of 11 or more players, the Spark Premium Link screen and the Spark Extras.
 - A save from the unpatched Japanese Inazuma Eleven 2: whether the first screen after Continue shows the English place name and Task line. For Inazuma Eleven 1 and 3, see Good to know.
-- Inazuma Eleven 3 Bomber and Inazuma Eleven 2 Blizzard: they share their files with Spark and Firestorm and their openings are in English. NightTunes02 is playing Blizzard now, but I haven't heard from anyone past Bomber's opening.
+- Inazuma Eleven 3 Bomber and Inazuma Eleven 2 Blizzard: they share their files with Spark and Firestorm and their openings are in English. NightTunes02 has finished Blizzard's main story, but I haven't heard from anyone who has finished Firestorm or got past Bomber's opening.
 - The Ogre Info, Records and Album pages.
 - The names on the match screen in the bigger font, especially letter pairs like "co", "as" and "ea". They should sit close without touching.
 - Anything over local wireless with a second console: hosting, joining, trading, team plates on linked screens and the result screens, in all three games.
 - StreetPass.
-- A real 3DS with the voices I haven't run there: Route 1 or Route 2 with Japanese voices, or Route 3 with English voices. Whether all three games start and play.
+- A real 3DS with the voices nobody has reported on yet: Route 2 with Japanese voices, or Route 3 with English voices. Whether all three games start and play.
 - On any route, on a real 3DS: the team names and Objective line before an Inazuma Eleven 2 match.
 
-## Known problems
+## <a name="known-problems"></a>What to expect
 
 - A few words in the small font still have a slightly loose gap between two letters. That includes some Special Move, item and player profile descriptions.
 - A few Yes, No and OK buttons may still have a wide gap in the middle. I fixed every one I could find, but some sit on screens that need a second console or a late save, and a few help pictures I left alone.
 - In Inazuma Eleven 2's blog, a player's name or nickname can have a wide gap before a "k", as in Shopkeeper or Bookworm.
 - Some long special-move names on the bonus screen after a match are squeezed to fit their bar. I've seen that in Inazuma Eleven 1 and 2.
-- With the Japanese voices, some of the credits are still in Japanese: the voice cast in Inazuma Eleven 1 and 2, the theme songs in 2, and all the staff names in 3. With the English voices they're in English.
+- With the Japanese voices, Inazuma Eleven 3's staff names are still in Japanese in the credits. With the English voices they're in English.
 - With the Japanese voices, some Inazuma Eleven 1 cutscene subtitles can still come a little early or late.
 - With the Japanese voices, a short speech near the start of one Inazuma Eleven 3 cutscene has no subtitle (two lines that the English-voice version shows).
 - The captions in Inazuma Eleven 3's promo videos (the ones in the bonus menu) are part of the video and are still Japanese.
 - Some Inazuma Eleven 2 pictures and messages on the local wireless and StreetPass screens may still be Japanese. I've seen the ones a single console reaches (team name and emblem, Organise team, and the StreetPass sign-up question) and they're in English. The rest need a second console, so I haven't seen them.
 - On Inazuma Eleven 2's "Organise team" screen, very long player names are still shortened, though far fewer than before.
 - A couple of the song cards in Inazuma Eleven 1's museum still have a faint smudge.
+
+## Reported issues
+
+One person ran into each of these. If you do, tell me on the [Issues page](https://github.com/Akoi89/ie123-3ds-english-patch/issues) which version you have and how you installed it.
+
 - One tester's Azahar crashed right after the opening song on Route 3, and Route 2 booted fine on the same setup. I haven't been able to make it crash here. If Route 3 crashes in Azahar for you, undo it and use Route 2.
 - A tester's console crashed when choosing side tackle in the first Inazuma Eleven 1 match. That was Route 1 with build 2, while the console was skipping my update and running my patched base game on its own. From 2.1 on, the console uses the update, so I expect it's gone, but I haven't checked, so please tell me if it still happens.
 
@@ -148,16 +169,15 @@ I don't have saves that far in or a second console, so I haven't seen these. If 
 
 These aren't bugs. Some follow the official English releases, some are how a route or the name entry works, and some are notes on what I've checked.
 
-- If you tried build 1 or 2 on a console, the console skipped my update. On Route 2 you saw the plain Japanese game, and on Route 1 my patched base game ran on its own. Azahar doesn't check this, which is why my tests missed it. Build 2.1 fixed it and later builds keep the fix. On Route 2 the game select shows exactly `v6.0`, with nothing after it, once the new update is in use. `v5.13m` is the older version 5. If it still shows Ver.1.1, the update isn't in use.
-- In dialogue, the letters "a" and "t" sit a little further apart than most pairs, as in "tha t". The official English release spaces them the same way.
+- If you tried build 1 or 2 on a console, the console skipped my update. On Route 2 you saw the plain Japanese game, and on Route 1 my patched base game ran on its own. Azahar doesn't check this, which is why my tests missed it. Build 2.1 fixed it and later builds keep the fix. On Route 2 the game select shows exactly `v6.1`, with nothing after it, once the new update is in use. `v5.13m` is the older version 5. If it still shows Ver.1.1, the update isn't in use.
 - Three Inazuma Eleven 1 team names have a lowercase "shadow" ("Dark shadow", "Shearer shadow", "Wintersea shadow"). That is how the official DS release spells them too.
 - Accented letters in a name take the room of two ordinary ones, and once a name is full, pressing another key does nothing.
 - On a game without this patch, a name with an accented letter shows unrelated Japanese characters. That includes older builds and the Japanese original, and could include another player's console over wireless or StreetPass.
 - Team names can't have accented letters, and one other name entry screen in the second and third games doesn't offer them either.
 - Searching for a player by name won't find anyone if you type an accented letter.
 - If you continue a save from the unpatched Japanese Inazuma Eleven 1 or 3, the place name in the top left and the Task line should be English straight away. I've only seen that on one Inazuma Eleven 1 test save, so if yours still starts in Japanese, please tell me. New games and saves made with the patch aren't affected, and Inazuma Eleven 2 isn't either.
-- A short name that ends in a dot, like "Vacan.", is shortened to fit, which the official games do too. When you search for a player to scout, type it without the dot.
-- On Inazuma Eleven 3, a few long names use the short forms from the official European release to fit, like "Stonew'l".
+- A player's short name only goes up to 8 letters, so longer ones are cut down, like "Stonew'l" for Stonewall or "Cracksh." for Crackshot. Inazuma Eleven 3 uses the short forms from the official European release, apart from "Vacan." for Vacancies, which is mine. The DS versions of 1 and 2 had room for a few more letters.
+- When you search for a player to scout and their short name ends in a dot, like "Vacan.", type it without the dot.
 - Routes 2 and 3: the HOME Menu banner and HOME Manual stay Japanese on these routes. I've seen that on Route 3 on an original 3DS, and I expect the same on Route 2. Use Route 1 if you want them.
 - Route 3: the English title in HOME's Data Management only appears for extra data created after you install the pack.
 - On a real 3DS, use Route 3's base pack. The with_update pack is for Azahar with the update installed. On a console it can crash right after the Inazuma Eleven 1 opening video, because the console runs the base game's code.

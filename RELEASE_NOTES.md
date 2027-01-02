@@ -1,24 +1,25 @@
-# Inazuma Eleven 1, 2, 3!! English patch (3DS), version 6.0
+# Inazuma Eleven 1, 2, 3!! English patch (3DS), version 6.1
 
-Version 6.0 fixes text, pictures and movie subtitles in the Japanese 3DS Inazuma Eleven 1, 2 and 3!! collection. New to this unofficial patch? Start with the README.
+Version 6.1 is a round of small fixes, many of them from players' reports, for the Japanese 3DS Inazuma Eleven 1, 2 and 3!! collection. New to this unofficial patch? Start with the README.
 
 ## What this build fixes
 
-Changes since version 5.1:
+Changes since version 6.0:
 
-- **Lines that said the wrong thing.** The scripts were checked against the Japanese again, and more than 500 lines are corrected. Some said the opposite of what they should. Inazuma Eleven 2 scouting directions that sent you to Fuji Forest name the right place now.
-- **Messages and titles that were cut off.** Pop-ups that lost the end of a sentence fit now, and so do "Flash Training Facility" and long goal lists. Team titles like "Fitnss Fans" are spelled out.
-- **Descriptions and saves.** Wrong item and player text is fixed, Inazuma Eleven 3's Premium Scouting list is in English, and so are the save-error messages.
-- **Movie subtitles.** Many Inazuma Eleven 3 cutscenes now follow the Japanese voices, not the English dub. A few English-voice lines are fixed too.
-- **Pictures.** No more Japanese under the offside, foul and result pictures, or on a few menu and help pictures. Cut-off ones are whole, Inazuma Eleven 1's pictures use British wording ("Football Blog"), and the museum song cards are tidied up, with a faint smudge left on a couple.
-- **Line-ups and Inazuma Eleven 3 screens.** Line-up names sit better, player card names stay inside their plates, bracket names aren't drawn twice, and the Training Facility texts and a Move Binder title are fixed.
-- **Leftover Luma files.** An old `luma/titles/00040000000BB800` folder could crash Routes 1 and 2 on a real 3DS, because Luma3DS wrote over my code. I've moved that code, but leftover Route 3 files can still clash, so delete the folder first. On my original 3DS, 6.0 runs with an empty folder there.
+- **Special Training results.** In Inazuma Eleven 1 and 2 the box cut off the end, so it said "Mark's Guard" and not what happened to it. In 3, the message for a stat already at its highest lost its last line. The whole message fits now.
+- **Names.** Inazuma Eleven 1's Equip and Team Strip screens cut names after six letters, and after a match in Inazuma Eleven 1 or 2 the end of an eight-letter name could turn up again over a portrait. Players from schools with long names show their school year again.
+- **Dialogue letters.** The a, e and s stuck out a little above or below the line, and "that" looked like "tha t". They sit level now, and the gap is gone.
+- **Messages that lost a line.** The trade prompt and the full bag message in Inazuma Eleven 1 and 2 fit now.
+- **Hints and questions.** Inazuma Eleven 3's card question always said column A. It names the right column now. Some scouting hints called Shopping Alley "Entertainment Alley", and a few said "tickets" for maps.
+- **Credits with the Japanese voices.** The voice cast in Inazuma Eleven 1 and 2 and the theme songs in 2 are in English letters. Inazuma Eleven 3's staff names are still Japanese.
+- **Pictures.** In Inazuma Eleven 2, the Raimon label on the town map isn't covered any more, Multiplayer is centred on the title menu, and the help page headings have no stray specks. Ogre's binder buttons and Special Training header are tidied up.
 
 The full list is on the [change list](CHANGES.md).
 
 ## Version history
 
-- **6.0:** text, subtitle and picture fixes.
+- **6.1:** small fixes, many of them from players' reports, and, with the Japanese voices, English letters in more of the credits.
+- **6.0:** more than 500 corrected lines, retimed subtitles, and pictures and pop-ups that were cut off or partly Japanese.
 - **5.1:** a team swap bug in the original Inazuma Eleven 1, and spacing fixes.
 - **5:** first public version, with a console crash fix and opening subtitles.
 - **4:** scout search screens, name tags and menu clean-ups.
@@ -40,21 +41,28 @@ You need your own eShop copy (base v2.5.0), not a cartridge dump. Routes 1 and 2
 
 To update: install the new Route 2 `.cia` over the old one; for Route 3, delete the old folder and unzip the new pack; for Route 1, patch your original dumps again.
 
-`IE123_EN_RHDN_v6.0.zip` and `IE123_EN_README_v6.0.txt` are the romhacking.net copy of Route 1.
+`IE123_EN_RHDN_v6.1.zip` and `IE123_EN_README_v6.1.txt` are the romhacking.net copy of Route 1.
 
-Don't mix new and old files, as program code changed. The game select should read `v6.0` exactly (`v5.13m` is version 5). Saves carry over, but on a 3DS back yours up with Checkpoint first, because installing a patched dump can remove the save.
+Don't mix new and old files, as program code changed. The game select should read `v6.1` exactly (`v5.13m` is version 5). Saves carry over, but on a 3DS back yours up with Checkpoint first, because installing a patched dump can remove the save. Restore it before you start the game.
 
-## Known problems
+## Testing
 
-I tested 6.0 on the Azahar emulator, and what I did and didn't see is on the [testing page](TESTING.md). On my original 3DS I ran 6.0's English-voice install-over update (Route 2) on top of Route 1's patched base game. I walked around in all three games, and saved and loaded, and everything my saves could reach worked. Then I deleted the update and opened all three games again on the patched base game alone. On a console, I haven't run 6.0 with the Japanese voices, with Route 1's patched update or on Route 3 yet, and I haven't played it for long.
+I tested 6.1 on the Azahar emulator, and what I did and didn't see is on the [testing page](TESTING.md). I haven't run it on a console yet. On my original 3DS, 6.0's English-voice update (Route 2) ran well in all three games on top of Route 1's patched base game. NightTunes02 finished Inazuma Eleven 2 (Blizzard) on their own 2DS with 6.0's Japanese-voice patches (Route 1). Nobody has told me about Route 3 on a console with 6.0 yet.
+
+## <a name="known-problems"></a>What to expect
 
 - A few words and Yes, No or OK buttons may still have a loose gap.
-- With the Japanese voices, some of the credits are still in Japanese: the voice cast in Inazuma Eleven 1 and 2, the theme songs in 2, and all the staff names in 3.
+- Player short names only go up to 8 letters, so longer ones are cut down, like "Stonew'l".
+- With the Japanese voices, Inazuma Eleven 3's staff names are still in Japanese in the credits.
 - With the Japanese voices, some Inazuma Eleven 1 cutscene subtitles can still come a little early or late.
 - With the Japanese voices, a short speech near the start of one Inazuma Eleven 3 cutscene has no subtitle (two lines).
 - The captions in Inazuma Eleven 3's promo videos are part of the video and are still Japanese.
 - Some Inazuma Eleven 2 wireless and StreetPass pictures may still be Japanese.
-- One tester's Azahar crashed on Route 3; if it happens, use Route 2.
+
+## Reported issues
+
+- One tester's Azahar crashed on Route 3, and I haven't been able to make it happen here. If it does for you, delete the folder and use Route 2.
+- One tester's console crashed on a side tackle in the first Inazuma Eleven 1 match, on an early build. I expect it's gone but haven't checked.
 
 A screenshot and where you were is plenty for the [Issues page](https://github.com/Akoi89/ie123-3ds-english-patch/issues).
 
