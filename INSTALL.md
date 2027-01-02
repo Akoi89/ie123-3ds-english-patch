@@ -36,7 +36,7 @@ The patch is built against one specific file: an **encrypted** GodMode9 dump, **
 
 - In GodMode9, build the CIA with **Build CIA (legit)**. Don't pick Build CIA (standard), because that one decrypts while it builds.
 - GodMode9's own decrypt or trim gives you a file of exactly the right size with different bytes. The patch then fails with "target window checksum mismatch", and running the PC decryptor on that file afterwards doesn't fix it.
-- A matching file size proves nothing. Only the hash does.
+- A matching file size doesn't mean the dump is right. The check that counts is the SHA-256 of each patched file in step 6.
 
 ### What you need
 
@@ -48,7 +48,7 @@ The patch is built against one specific file: an **encrypted** GodMode9 dump, **
 
 ### Choose your patch
 
-**English voices is the default.** Japanese voices keeps the original voices, credits song and credits length. Use the update patch that matches your base patch.
+**The English-voice edition is the default.** The Japanese-voice edition keeps the original voices, credits song and credits length. Use the update patch that matches your base patch.
 
 | Variant | Base game patch | Update patch |
 |---|---|---|
@@ -62,16 +62,16 @@ The patch is built against one specific file: an **encrypted** GodMode9 dump, **
 3. Put the base CIA in the Batch CIA 3DS Decryptor folder and run `Batch CIA 3DS Decryptor.bat`. It writes `<name>-decrypted.cci`, 1,914,769,408 bytes. Its hash differs from one decrypt to the next, so don't compare it with anyone else's.
 
    The update doesn't need decrypting; its patch works on the encrypted dump. If you decrypt it anyway, it comes out as `<name> (Patch)-decrypted.cia`, 9,855,936 bytes, and that works too.
-4. Apply the base patch:
+4. Put both game files and both patches in the folder that holds `xdelta3.exe`. Rename the decrypted base game to `base.cci` and the encrypted update to `update.cia`. If Windows hides file extensions, type only `base` and `update`. Open that folder in File Explorer, click the address bar, type `powershell` and press Enter. Then apply the base patch:
 
-   ```
-   xdelta3.exe -d -s <decrypted base .cci> IE123_EN_base.xdelta <output .cci>
+   ```powershell
+   .\xdelta3.exe -d -s base.cci IE123_EN_base.xdelta base-english.cci
    ```
 
 5. Apply the update patch to the update CIA:
 
-   ```
-   xdelta3.exe -d -s <update .cia> IE123_EN_update.xdelta <output .cia>
+   ```powershell
+   .\xdelta3.exe -d -s update.cia IE123_EN_update.xdelta update-english.cia
    ```
 
    For Japanese voices, use the `_jpvoices` patches in both commands.
@@ -82,12 +82,12 @@ The patch is built against one specific file: an **encrypted** GodMode9 dump, **
 
 I ran this route on my original 3DS with the English-voice version 5 files and went through the HOME Manual, the videos and the menus of every game. With 6.0 I opened all three games again from the patched base game alone. NightTunes02 installed the Japanese-voice 6.0 this way on their 2DS, base game and update, and finished Inazuma Eleven 2 (Blizzard) on it. I haven't run 6.1 on a console yet. I also haven't run 6.0's patched update on my own 3DS, only checked every file it makes on the PC, and I haven't done long play or saves on this route myself. Please tell me how it goes on yours. You need Luma3DS and FBI (the usual 3ds.hacks.guide setup) and about 13 GB free on the PC in all, or less if you delete files as you go. The patched game won't run without Luma3DS.
 
-On a 3DS, delete the folder `luma/titles/00040000000BB800` from the SD card if it's there (those are zeros, not the letter O), and leave the rest of the `luma` folder alone. It holds Route 3's files or other mods for this game, not your save. Any Route 3 pack left there, even this version's, can crash the game or bring back old text. In Azahar, delete `load/mods/00040000000BB800` instead.
+On a 3DS, delete the folder `luma/titles/00040000000BB800` from the SD card if it's there (those are zeros, not the letter O), and leave the rest of the `luma` folder alone. It holds Route 3's files or other mods for this game, not your save. Any Route 3 pack left there, even this version's, can crash the game or bring back old text. In Azahar, delete `load/mods/00040000000BB800` instead. If you keep other mods for this game in that folder, move it somewhere else rather than deleting it.
 
 A 3DS can't install the patched `.cci`, so turn it into a `.cia` with two tools already in your Batch CIA 3DS Decryptor folder:
 
 1. Copy the patched `.cci` into that folder (the one with `decrypt.exe` and `makerom.exe`) and rename it `ie123.cci`.
-2. Open a Command Prompt there (click the address bar, type `cmd`, press Enter) and run:
+2. Open a Command Prompt there (click the address bar, type `cmd.exe`, press Enter) and run:
 
    ```
    echo | .\decrypt.exe ie123.cci
@@ -126,7 +126,7 @@ One update file carries the patched game files and is numbered v1.5.0, newer tha
 ### Install it
 
 1. Unpack the `.7z` on your PC. FBI can't install the `.7z` itself. Check the `.cia`'s size and SHA-256 on the hashes page (the PowerShell commands are [there too](HASHES.md#checking-a-file-in-windows-powershell)).
-2. On a 3DS, delete the folder `luma/titles/00040000000BB800` from the SD card if it's there (those are zeros, not the letter O), and leave the rest of the `luma` folder alone. It holds Route 3's files or other mods for this game, not your save. Any Route 3 pack left there, even this version's, can crash the game or bring back old text. In Azahar, delete `load/mods/00040000000BB800` instead.
+2. On a 3DS, delete the folder `luma/titles/00040000000BB800` from the SD card if it's there (those are zeros, not the letter O), and leave the rest of the `luma` folder alone. It holds Route 3's files or other mods for this game, not your save. Any Route 3 pack left there, even this version's, can crash the game or bring back old text. In Azahar, delete `load/mods/00040000000BB800` instead. If you keep other mods for this game in that folder, move it somewhere else rather than deleting it.
 3. On a console, back up your save with Checkpoint first. It's a precaution; I haven't checked how FBI treats the save.
 4. Azahar: File, Install CIA, and pick the file. 3DS: copy it to the SD card (a folder called `cia` works), open FBI and choose "Install CIA", over the game you already have.
 5. Start the game from the normal game icon. There's no new icon for the update.
@@ -150,7 +150,7 @@ The save belongs to the base title, not the update. To go back, install your own
 - **My original 3DS, English-voice file of version 5.1:** a team swap in Inazuma Eleven 1, saved and reloaded, with nobody missing.
 - **Version 6.1, both voice files:** installed on Azahar, and all three games opened in English.
 - **My original 3DS, English-voice file of version 6.0:** all three games opened, and I walked around, saved and loaded.
-- **Not checked:** on a real 3DS, version 6.1, the Japanese-voice file and long play. Azahar's Install CIA menu (I installed from the command line). A cartridge copy. The voices and title music on Azahar. Whether HOME shows the English extra-data icon.
+- **Not checked:** on a real 3DS, version 6.1, the Japanese-voice file and long play. Azahar's Install CIA menu (I installed from the command line). A cartridge copy. The title music on Azahar. Whether HOME shows the English extra-data icon.
 
 ## Route 3: Luma pack
 
@@ -191,7 +191,7 @@ You get the English title menu, then English field screens and menus. If it's st
 
 ### Going back
 
-Delete `SD:\luma\titles\00040000000BB800`. The game goes back to Japanese and nothing else changes.
+If you keep other mods for this game in the same folder, take out only the pack's files. Otherwise, on a 3DS, delete `SD:\luma\titles\00040000000BB800`, or in Azahar, delete `load\mods\00040000000BB800`. The game goes back to Japanese and nothing else changes.
 
 ### What I checked and what I didn't
 

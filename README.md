@@ -1,6 +1,6 @@
 # Inazuma Eleven 1, 2, 3!! - English Patch for Nintendo 3DS
 
-Level-5's 3DS collection of the first three Inazuma Eleven games never came out in English. This unofficial patch translates all six versions and the collection's own menus into British English, and comes in two editions: one with the English voice cast and one with the original Japanese voices. Where an official English release exists, the text, names and graphics follow it.
+Level-5's 3DS collection of the first three Inazuma Eleven games never came out in English. This unofficial patch translates all six versions and the collection's own menus into British English, and comes in two editions: one with the English voice cast and one with the original Japanese voices. Where an official English release exists, the text, names and graphics follow it. It needs the Japanese eShop version of the collection, not a cartridge.
 
 **[Download version 6.1](https://github.com/Akoi89/ie123-3ds-english-patch/releases/latest)** | [Installation](#installation) | [Changelog](CHANGES.md) | [Report a bug](https://github.com/Akoi89/ie123-3ds-english-patch/issues)
 
@@ -98,7 +98,7 @@ The patch is version 6.1, but the main file is named v1.5.0. That's the update n
 On a 3DS, back up your save with Checkpoint first. Delete your old patch downloads too, because most of the new files have the same names, but keep your own dumps. Then follow the route you used before:
 
 - Installed over your game (Route 2): follow the [installation steps](#installation) again. The new file installs over the old one.
-- Luma folder (Route 3): delete the old `luma/titles/00040000000BB800` folder (`load/mods/00040000000BB800` in Azahar), then add the new copy of [the pack for your device](INSTALL.md#route-3-luma-pack).
+- Luma folder (Route 3): delete the old `luma/titles/00040000000BB800` folder (`load/mods/00040000000BB800` in Azahar), then add the new copy of [the pack for your device](INSTALL.md#route-3-luma-pack). If you keep other mods for this game in that folder, take out only the old pack's files.
 - Patched from your own dump (Route 1): delete any Luma folder for this game, then apply both new patches to your original dumps, not to the patched game. On a 3DS, installing the new base game can remove the save, so restore it with Checkpoint before you start the game.
 
 Saves from older versions carry over. The game select screen should then say v6.1. If it says `v5.13m`, that's the older version 5 and the new file isn't in use.
@@ -122,9 +122,9 @@ Saves from older versions carry over. The game select screen should then say v6.
 
 | Problem | What to check |
 |---|---|
-| Still Japanese after installing over your game | Check the file's [size and hash](HASHES.md), make sure the v1.4.0 update was installed first, and delete any leftover Luma folder for this game. |
+| Still Japanese after installing over your game | Check the file's [size and hash](HASHES.md), make sure the v1.4.0 update was installed first, and delete or move any leftover Luma folder for this game. |
 | Still Japanese with the Luma folder | Check that Enable game patching is on in Luma3DS, the folder is named exactly `00040000000BB800`, and you have [the right pack](INSTALL.md#route-3-luma-pack). |
-| Crashes on a real 3DS after installing over your game | Look for a leftover `luma/titles/00040000000BB800` folder on the SD card and delete it. |
+| Crashes on a real 3DS after installing over your game | Look for a leftover `luma/titles/00040000000BB800` folder on the SD card and delete it, or move it if it holds other mods. |
 | Crashes with the Luma folder | On a real 3DS, use the base pack. In Azahar with the v1.4.0 update installed, use the with_update pack, because the base pack can crash as soon as a game starts loading. |
 | "target window checksum mismatch" (Route 1 only) | The source file isn't the one the patch was made for. Check [how you dumped and decrypted it](INSTALL.md#dump-it-the-right-way-first). |
 

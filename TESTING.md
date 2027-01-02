@@ -163,7 +163,7 @@ I don't have saves that far in or a second console, so I haven't seen these. If 
 One person ran into each of these. If you do, tell me on the [Issues page](https://github.com/Akoi89/ie123-3ds-english-patch/issues) which version you have and how you installed it.
 
 - One tester's Azahar crashed right after the opening song on Route 3, and Route 2 booted fine on the same setup. I haven't been able to make it crash here. If Route 3 crashes in Azahar for you, undo it and use Route 2.
-- A tester's console crashed when choosing side tackle in the first Inazuma Eleven 1 match. That was Route 1 with build 2, while the console was skipping my update and running my patched base game on its own. From 2.1 on, the console uses the update, so I expect it's gone, but I haven't checked, so please tell me if it still happens.
+- A tester's console crashed when choosing side tackle in the first Inazuma Eleven 1 match. That was Route 1 with build 2, while the console was skipping my update and running my patched base game on its own. From 2.1 on, the console uses the update. I haven't checked whether it still happens, so please tell me if it does.
 
 ## Good to know
 
@@ -175,11 +175,11 @@ These aren't bugs. Some follow the official English releases, some are how a rou
 - On a game without this patch, a name with an accented letter shows unrelated Japanese characters. That includes older builds and the Japanese original, and could include another player's console over wireless or StreetPass.
 - Team names can't have accented letters, and one other name entry screen in the second and third games doesn't offer them either.
 - Searching for a player by name won't find anyone if you type an accented letter.
-- If you continue a save from the unpatched Japanese Inazuma Eleven 1 or 3, the place name in the top left and the Task line should be English straight away. I've only seen that on one Inazuma Eleven 1 test save, so if yours still starts in Japanese, please tell me. New games and saves made with the patch aren't affected, and Inazuma Eleven 2 isn't either.
+- If you continue a save from the unpatched Japanese Inazuma Eleven 1 or 3, the place name in the top left and the Task line should be English straight away. I've only seen that on one Inazuma Eleven 1 test save, so if yours still starts in Japanese, please tell me. New games and saves made with the patch aren't affected. I haven't checked a Japanese Inazuma Eleven 2 save.
 - A player's short name only goes up to 8 letters, so longer ones are cut down, like "Stonew'l" for Stonewall or "Cracksh." for Crackshot. Inazuma Eleven 3 uses the short forms from the official European release, apart from "Vacan." for Vacancies, which is mine. The DS versions of 1 and 2 had room for a few more letters.
 - When you search for a player to scout and their short name ends in a dot, like "Vacan.", type it without the dot.
 - Routes 2 and 3: the HOME Menu banner and HOME Manual stay Japanese on these routes. I've seen that on Route 3 on an original 3DS, and I expect the same on Route 2. Use Route 1 if you want them.
 - Route 3: the English title in HOME's Data Management only appears for extra data created after you install the pack.
 - On a real 3DS, use Route 3's base pack. The with_update pack is for Azahar with the update installed. On a console it can crash right after the Inazuma Eleven 1 opening video, because the console runs the base game's code.
-- Routes 2 and 3: I couldn't judge the voices on Azahar, only the screen. On my original 3DS I've heard the English voices on Route 2 (and on Route 3 with earlier builds), and the Japanese opening songs on Route 3. I haven't heard the Japanese voices in play on either route.
+- Routes 2 and 3, before 6.1: I couldn't judge the voices on Azahar, only the screen. On my original 3DS I've heard the English voices on Route 2 (and on Route 3 with earlier builds), and the Japanese opening songs on Route 3. I haven't heard the Japanese voices in play on either route.
 - Route 1: the English HOME Menu voice, text and Manual came up right on my original 3DS. If yours, or the banner or icon, looks wrong, tell me what you see.

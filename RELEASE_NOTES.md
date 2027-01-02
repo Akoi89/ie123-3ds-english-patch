@@ -61,7 +61,7 @@ I tested 6.1 on the Azahar emulator, and what I did and didn't see is on the [te
 ## Reported issues
 
 - One tester's Azahar crashed on Route 3, and I haven't been able to make it happen here. If it does for you, delete the folder and use Route 2.
-- One tester's console crashed on a side tackle in the first Inazuma Eleven 1 match, on an early build. I expect it's gone but haven't checked.
+- One tester's console crashed on a side tackle in the first Inazuma Eleven 1 match, on an early build. I haven't checked whether it still happens.
 
 A screenshot and where you were is plenty for the [Issues page](https://github.com/Akoi89/ie123-3ds-english-patch/issues).
 
