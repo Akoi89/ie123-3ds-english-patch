@@ -121,7 +121,7 @@ One update file carries the patched game files and is numbered v1.5.0, newer tha
 - On a 3DS: Luma3DS and FBI. The file isn't signed by Nintendo, so a console without custom firmware won't install it. In Azahar: the Install CIA command.
 - About 2.7 GB free on the SD card or Azahar drive for the installed game, plus the same again on the SD card for the `.cia` until you delete it. The `.cia` is 2.64 GB.
 - Something that opens `.7z` files: 7-Zip, or File Explorer on Windows 11. GitHub doesn't take files over about 2.1 GB, so the `.cia` comes in a `.7z` of about 1.9 GB. Unpacking needs about 2.7 GB more on the PC.
-- One download: `IE123_EN_update_v1.5.0.7z` (English voices, the default) or `IE123_EN_update_v1.5.0_jpvoices.7z` (Japanese voices). Both are the same update with the same text, menus and pictures; only the voices, music and some videos differ.
+- One download: `IE123_EN_update_v1.5.0.7z` (English voices, the default) or `IE123_EN_update_v1.5.0_jpvoices.7z` (Japanese voices). Both are the same update with the same text, menus and graphics; only the voices, music and some videos differ.
 
 ### Install it
 
@@ -202,7 +202,7 @@ Delete `SD:\luma\titles\00040000000BB800`. The game goes back to Japanese and no
 
 ## Known differences between the routes
 
-All three give English text, menus and pictures, with English or Japanese voices. With the Japanese voices, Inazuma Eleven 3's staff names are still in Japanese in the credits.
+All three give English text, menus and graphics, with English or Japanese voices. With the Japanese voices, Inazuma Eleven 3's staff names are still in Japanese in the credits.
 
 - **Route 1** gives the English HOME banner, Manual and Data Management name. It needs a dump, a PC and custom firmware, and it changes your game.
 - **Routes 2 and 3** need custom firmware but no dump. Route 2 installs over the update; Route 3 changes nothing, and deleting the folder undoes it.

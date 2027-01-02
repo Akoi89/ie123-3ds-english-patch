@@ -2,7 +2,7 @@
 
 Back to the [front page](README.md).
 
-This is everything version 6.1 of my English patch changes from the Japanese Inazuma Eleven 1, 2, 3!! on 3DS, sorted by game. If you only want what's new, the [release notes](RELEASE_NOTES.md) are shorter. What to expect, reported issues, and what isn't finished or tested yet are on the [testing page](TESTING.md). [What you need](README.md#what-you-need) to play it is on the front page.
+This is everything version 6.1 of my English patch changes from the Japanese Inazuma Eleven 1, 2, 3!! on 3DS, sorted by game. If you only want what's new, the [release notes](RELEASE_NOTES.md) are shorter. Known issues, reported issues, and what isn't finished or tested yet are on the [testing page](TESTING.md). [What you need](README.md#what-you-need) to play it is on the front page.
 
 **Jump to:** [All three games](#all-three-games) · [Inazuma Eleven 1](#inazuma-eleven-1) · [Inazuma Eleven 2](#inazuma-eleven-2) · [Inazuma Eleven 3](#inazuma-eleven-3) · [Voices and movies](#voices-and-movies) · [Compared with the official English](#compared-with-the-official-english) · [Version history](#version-history)
 
@@ -10,7 +10,7 @@ This is everything version 6.1 of my English patch changes from the Japanese Ina
 
 ### In English now
 
-- **Nearly everything you read:** dialogue, menus, help pages, match text, item names, and the text drawn inside pictures, like the title screens, the "Examine" sign, and the chapter title cards in Inazuma Eleven 1, 2 and Ogre. The few spots still in Japanese are on the [testing page](TESTING.md).
+- **Nearly everything you read:** dialogue, menus, help pages, match text, item names, and the text drawn into graphics, like the title screens, the "Examine" sign, and the chapter title cards in Inazuma Eleven 1, 2 and Ogre. The few spots still in Japanese are on the [testing page](TESTING.md).
 - **Every version in the collection:** Inazuma Eleven 1, Firestorm, Blizzard, Spark, Bomber and Ogre. Blizzard and Bomber use the same text as Firestorm and Spark. I've checked their openings. A player, NightTunes02, has finished Blizzard's main story, but I haven't heard from anyone past Bomber's opening.
 - **The place name in the top left and the Task line** (your current objective). If you continue a save from the unpatched Japanese Inazuma Eleven 1 or 3, they should be in English straight away. I've only seen that on a test save for Inazuma Eleven 1.
 - **Name entry:** an English keyboard with Confirm and Back buttons, a Name label, and an extra row of accented letters (á é í ó ú ñ ü ç à è ö ä, and the capitals with ¡ and ¿).
@@ -38,7 +38,7 @@ This is everything version 6.1 of my English patch changes from the Japanese Ina
 - **The points box** showed "pts" cut in two with a six-figure total. It reads "999999 P" now.
 - **Long speeches.** About sixty split at an awkward spot and carried on in the next box. They split at a natural pause now.
 
-### Letter spacing and small pictures
+### <a name="letter-spacing-and-small-pictures"></a>Letter spacing and small graphics
 
 - **Letters mostly sit evenly** in the game's fonts now, instead of touching or drifting apart. I redrew %, Q, W and w, and removed a faint fringe around some menu letters. The letters on the Zombie and Nathan plate and in "Condor" no longer touch.
 - **Dialogue:** the letters a, e and s stuck out slightly above or below the rest of the line, and "a" and "t" sat too far apart, as in "tha t". They're level now, and the gap is closed.
@@ -61,12 +61,12 @@ This is everything version 6.1 of my English patch changes from the Japanese Ina
 - **Special moves help** told you to pick "Learn move", but the button says "Learn special move". The page matches the button now.
 - **Shops and trading:** the message for a full bag and the "Choose a player" prompt for a trade each lost their second line. They're worded to fit on one now, in Inazuma Eleven 2 as well.
 - **Small text fixes:** "Hit thelocker" reads "Hit the locker", "Wild2yr" reads "Wild 2yr", a line that showed a code on screen reads in full, and a help heading that was still Japanese says "New Team-mates".
-- **British wording in the pictures:** "Football Blog", "Youth Football Journal", "Extra Time", "Offside", "Defence" on the move pictures and "Defence Course".
+- **British wording in the graphics:** "Football Blog", "Youth Football Journal", "Extra Time", "Offside", "Defence" on the move graphics and "Defence Course".
 - **The stat-up message** said GP where the rest of the game says FP.
 
 ### Screens
 
-- **Match pictures:** no more Japanese showing under the offside, foul and result pictures.
+- **Match graphics:** no more Japanese showing under the offside, foul and result graphics.
 - **Move-name banners** (Illusion Ball, Wrath Shot, Death Zone and so on) were cut off at the right edge. They show whole.
 - **Special Moves:** long partner names were cut after five letters and ran into the next row ("Natha" and "n"). They show whole, and so does the player box above the list. The question about losing an old move is two lines now, so it doesn't cover Yes and No. "Emperor Penguin No. 2" fits on one line when a player can learn it.
 - **Equip and Team Strip:** the name between the arrows was cut after six letters. It shows whole.
@@ -108,7 +108,7 @@ This is everything version 6.1 of my English patch changes from the Japanese Ina
 
 ### Screens
 
-- **Pictures with parts missing.** Some English pictures were bigger than the pieces the game cuts them into: the return button when you pick a shot, "FIRED UP" on the scoreboard, the results plates, the Extra Route rematch screen, "Start match?", "Save data?", "Transfer" and "Partner". They're whole now.
+- **Graphics with parts missing.** Some English graphics were bigger than the pieces the game cuts them into: the return button when you pick a shot, "FIRED UP" on the scoreboard, the results plates, the Extra Route rematch screen, "Start match?", "Save data?", "Transfer" and "Partner". They're whole now.
 - **Organise team:** names were cut to five letters ("Natha" for Nathan). They're longer now, though very long ones are still shortened. The "Friends" label no longer touches the L button.
 - **Commands:** the word "Commands" sits inside its button, and the God Hand and Majin lines are fixed. The end of an eight-letter name no longer shows up again above the next card, though I haven't seen that on screen yet.
 - **Special Moves:** long names fit between the arrows, and move banners that lost a letter or two are whole.
@@ -133,7 +133,7 @@ This is everything version 6.1 of my English patch changes from the Japanese Ina
 
 ### Wireless
 
-- The Multiplayer menus are English. Some wireless and StreetPass pictures are still Japanese (see the [testing page](TESTING.md)).
+- The Multiplayer menus are English. Some wireless and StreetPass graphics are still Japanese (see the [testing page](TESTING.md)).
 - The team screen says "Team Level" where it said "Team L", and the Trade screen's frame has no gap on the right.
 - A greyed button that said "Save" says "OK" like the active one, the match rules box doesn't wrap onto Confirm, a stray full stop after "Set" is gone, and the team name question no longer sits far to the right. Most of these screens need a second console, so I've seen some of them only in a local wireless test on Azahar, the PC emulator.
 
@@ -160,7 +160,7 @@ This covers Spark, Bomber and Ogre unless a line names one.
 - **Line-ups:** names no longer sit on top of the element icons. A change of mine had pushed them there.
 - **Player cards:** names on the recruit result, Connection Map and status pages sit inside their plates.
 - **Tournament bracket:** the end of a long team name isn't drawn a second time over the team next to it.
-- **Match pictures:** no more Japanese showing under the offside, foul and result pictures.
+- **Match graphics:** no more Japanese showing under the offside, foul and result graphics.
 - **Name tags** over players on the pitch are evenly spaced.
 - **Training Facility:** "Raise Kick and Body" was cut to "Raise Kick and Bod". The descriptions fit now.
 - **Substitutions:** a long name could overflow the banner and might have crashed a real 3DS. I found that by reading the code and never saw it happen, but it's fixed.
@@ -168,7 +168,7 @@ This covers Spark, Bomber and Ogre unless a line names one.
 - **Player Binder:** the squeezed "Confirm" button reads OK now.
 - **Save slots:** a finished game said "Ch. 1" instead of "Ch.10", and "0 Wins" and "4 mins" have a space before the word now.
 - **Item counts:** a stray Japanese mark after the number of manuals or items you own is gone.
-- **Super Link (Spark and Ogre):** the pages and help pictures are English, with a "2→3 Super Link" logo and "2→3 Premium Scouting" and "2→3 Premium Items" headers in place of "Ogre Premium Link". The Movies list shows one hand pointer instead of two.
+- **Super Link (Spark and Ogre):** the pages and help images are English, with a "2→3 Super Link" logo and "2→3 Premium Scouting" and "2→3 Premium Items" headers in place of "Ogre Premium Link". The Movies list shows one hand pointer instead of two.
 - **"Download" help pages** are numbered out of 4. The first three used to say 1/3, 2/3 and 3/3.
 - **Spark:** the Extras menu, Continue box and save list header are English, and Secret Collection has no stray "2" in its title.
 - **Bomber:** "Alien Invaders Set" is whole.
@@ -202,10 +202,10 @@ This covers Spark, Bomber and Ogre unless a line names one.
 
 I followed the official English releases wherever they exist: the DS games, the American 3DS Inazuma Eleven 1 and the European 3DS Inazuma Eleven 3. These are the choices I made.
 
-- **Spelling** is British in all three games, though I mostly kept "soccer" where the official English dialogue says it. In Inazuma Eleven 1's pictures and story movie subtitles it's "football", apart from one picture of a letter, where the official English says "soccer" too.
+- **Spelling** is British in all three games, though I mostly kept "soccer" where the official English dialogue says it. In Inazuma Eleven 1's graphics and story movie subtitles it's "football", apart from one picture of a letter, where the official English says "soccer" too.
 - **Voices, movie sound and opening lyrics** come from the DS English recordings first. I only used the American 3DS Inazuma Eleven 1 where a DS recording was missing or sounded worse.
 - **Inazuma Eleven 1's screens** follow the American 3DS layout.
-- **Inazuma Eleven 2** never had an English 3DS release, so some pictures reuse art from the European Ogre where the layout is the same.
+- **Inazuma Eleven 2** never had an English 3DS release, so some graphics reuse art from the European Ogre where the layout is the same.
 - **Inazuma Eleven 3** keeps the official European short names for players, even where a longer spelling from the DS games would fit.
 - **The Raimon banner and shirts** in the Inazuma Eleven 2 openings keep their Japanese writing, as in the English DS release.
 - **The name keyboard** follows the American layout, but the accented letters are an extra row, not a separate page.
@@ -216,7 +216,7 @@ I followed the official English releases wherever they exist: the DS games, the 
 Routes 1, 2 and 3 are the [three ways to install](README.md#which-route). From version 4 on, every version changed the main program file, some game code in the data, or both. 6.1 changed the game code in the data, so never mix files from two versions.
 
 - **6.1:** small fixes, many of them from players' reports: Special Training results, cut names on Equip and Team Strip, stray letters after a match, the letters a, e and s in dialogue, and, with the Japanese voices, the Inazuma Eleven 1 and 2 credits in English letters.
-- **6.0:** more than 500 corrected lines, retimed subtitles, and a lot of pictures and pop-ups that were cut off or still partly Japanese. If you use Route 1 or 2, delete the folder `luma/titles/00040000000BB800` from your SD card first if it's there, because old Route 3 files or other mods in it can clash with the patch and crash it. Before 6.0, just having that folder made Luma3DS write over some of my code on a real 3DS. I moved the code, and 6.0 runs on my original 3DS with an empty folder there.
+- **6.0:** more than 500 corrected lines, retimed subtitles, and a lot of graphics and pop-ups that were cut off or still partly Japanese. If you use Route 1 or 2, delete the folder `luma/titles/00040000000BB800` from your SD card first if it's there, because old Route 3 files or other mods in it can clash with the patch and crash it. Before 6.0, just having that folder made Luma3DS write over some of my code on a real 3DS. I moved the code, and 6.0 runs on my original 3DS with an empty folder there.
 - **5.1:** the vanishing player bug in Inazuma Eleven 1, long names in its Special Moves partner list, its shop titles, and even spacing on the shop's top screen in all three games.
 - **5:** the first version for everyone, with a batch of fixes that never made it into tester build 4.
 - **4:** scout search screens, name tags on the pitch, smoother lettering, team names on the pre-match plates, the key item message, the "Team name" label, Player Binder, the SD Card Link title and a museum picture in Extras, and Inazuma Eleven 2's Commands and Organise team screens.

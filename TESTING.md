@@ -1,4 +1,4 @@
-# Testing status, what to expect and reported issues
+# Testing status, known issues and reported issues
 
 Back to the [front page](README.md).
 
@@ -26,7 +26,7 @@ Seen on screen in the final English-voice Luma pack, on Azahar:
 - In Inazuma Eleven 2, a player dismissed, then a save and a restart, with everyone else still there. I used a test shortcut to look at the message about not having enough Friendship points.
 - In Inazuma Eleven 3, the four "Download" help pages.
 - In Inazuma Eleven 2 (Firestorm), the list of goals in a match and on the results screen with four goals in it. It could cut off at the fourth before.
-- One whole match in Ogre, started through a test shortcut: goals, a foul, a substitution, half time and the "YOU LOST!" picture at the end. I saved, restarted and loaded that game afterwards.
+- One whole match in Ogre, started through a test shortcut: goals, a foul, a substitution, half time and the "YOU LOST!" graphic at the end. I saved, restarted and loaded that game afterwards.
 - Also in Ogre, the first text box of the opening with its caption on its own line, the Online Link page and the Move Binder. I used a test shortcut to look at the line-up, the tournament bracket and the Training Facility descriptions.
 
 On my original 3DS I ran 6.0's English-voice install-over update (Route 2) on top of Route 1's patched base game. I walked around in all three games, and saved and loaded, and everything my saves could reach worked. Then I deleted the update and opened all three games again on the patched base game alone. On a console, I haven't run 6.0 with the Japanese voices, with Route 1's patched update or on Route 3 yet, and I haven't played it for long.
@@ -43,14 +43,14 @@ Not seen yet:
 
 - On a real console: Route 3, Route 2 with the Japanese voices, Route 1's patched update with the English voices, and long play in anything but Blizzard, which NightTunes02 finished with the Japanese voices.
 - The corrected scouting, recruiting and other lines coming up in play. I checked them in the files.
-- The whole offside picture and the picture for a draw, in any of the games, and the picture for a loss in Inazuma Eleven 1.
+- The whole offside graphic and the graphic for a draw, in any of the games, and the graphic for a loss in Inazuma Eleven 1.
 - Whether the retimed subtitles match the voices. I couldn't tell just from watching.
 
 ### Versions 5.1 and 5
 
 For 5.1, on the Azahar emulator I saw the new overwrite question, Inazuma Eleven 1's shop names and all three games starting in the final files (the English-voice Luma packs; on the base pack I only started Inazuma Eleven 1). I saw the team screen fix, the partner list, the school shop title, the other two games' shop names and four of the seven stat words working in test builds just before it, and the school shop's Buy title on my original 3DS in one of those too. I've also started the final 5.1 files of every route on Azahar with both voice sets, and opened all three games in each, apart from Route 3's English base pack as above. On my original 3DS I ran 5.1's English-voice Route 2 update and tried the team screen fix with a save set up to hit the bug: after a swap, and again after saving, closing the game and reopening it, all 32 players were there and nobody was listed twice. I haven't run 5.1's other patch files on a console yet.
 
-On Azahar, version 5's game select shows `v5.13m`, and the changes since tester build 4 were looked at on screen wherever a save reached them: the Team Strip lists in Inazuma Eleven 1 and 2, long names on both games' Items screens, the scout mail and blog lists, the Yes, No and OK buttons in the shops and in "Learn this move?", the Trade complete help pictures, the Accessories box, Inazuma Eleven 2's recruit popup, Ogre's shop prompt, the Super Link help pictures in Spark and Ogre (through a test-only copy, because none of my saves had that page unlocked) and Inazuma Eleven 1's two wireless team cards (two emulators joined). Earlier rounds covered Inazuma Eleven 1's player card and Swap Members, Equip and Special Moves screens, the bonus screen after a match in Inazuma Eleven 1 and 2, Inazuma Eleven 2's blog, Inazuma Eleven 1's trade and match refusal boxes, three Inazuma Eleven 2 dialogue boxes that used to run together, Inazuma Eleven 3's "Is that OK?" line, Inazuma Eleven 1's "maid cafe" line and Ogre's Film Link screen.
+On Azahar, version 5's game select shows `v5.13m`, and the changes since tester build 4 were looked at on screen wherever a save reached them: the Team Strip lists in Inazuma Eleven 1 and 2, long names on both games' Items screens, the scout mail and blog lists, the Yes, No and OK buttons in the shops and in "Learn this move?", the Trade complete help images, the Accessories box, Inazuma Eleven 2's recruit popup, Ogre's shop prompt, the Super Link help images in Spark and Ogre (through a test-only copy, because none of my saves had that page unlocked) and Inazuma Eleven 1's two wireless team cards (two emulators joined). Earlier rounds covered Inazuma Eleven 1's player card and Swap Members, Equip and Special Moves screens, the bonus screen after a match in Inazuma Eleven 1 and 2, Inazuma Eleven 2's blog, Inazuma Eleven 1's trade and match refusal boxes, three Inazuma Eleven 2 dialogue boxes that used to run together, Inazuma Eleven 3's "Is that OK?" line, Inazuma Eleven 1's "maid cafe" line and Ogre's Film Link screen.
 
 What I hadn't seen on screen in version 5: the final centred position of the team name on Inazuma Eleven 1's wireless cards (I saw the version just before, which sat a little left of centre), the "is leaving the team" line when a player leaves in the story, Ogre's stat-up and quiz lines, a six-figure points total, Inazuma Eleven 3's scout card names (checked through a test entry only), the substitution fix (checked by running the banner code against real player names, not by playing a substitution), the after-match fix in Inazuma Eleven 3 and in the Japanese-voice files (checked by running the code), and a few shout bubbles in matches ("Come on!", "Oh no...", "Move up!"). The small text spacing change reaches every screen that uses small lettering, so a real 3DS is where I most want a second pair of eyes on it.
 
@@ -58,7 +58,7 @@ On my original 3DS (eShop base v2.5.0) I ran the final version 5 files on all th
 
 People on Discord have been testing the earlier tester builds on their own New 3DS and New 2DS consoles and on Azahar, and a lot of the fixes in version 5 came from bugs they found and reported, including a crash that only happened on a real console.
 
-NightTunes02 has played Inazuma Eleven 1 to the end of chapter 10, the last one, on their own 2DS with version 5, and is now on the postgame. One of their players went missing along the way and the game crashed before the last match, so they finished it with a save I repaired. Their reports led me to the team screen bug that 5.1 fixes and, in 6.0, the cut training title, the doubled offside picture and the cut-off pictures in Inazuma Eleven 2. They've since finished the main story of Inazuma Eleven 2 (Blizzard) too, on 6.0 with the Japanese voices, with the base game and the update both patched on Route 1, and are on its postgame.
+NightTunes02 has played Inazuma Eleven 1 to the end of chapter 10, the last one, on their own 2DS with version 5, and is now on the postgame. One of their players went missing along the way and the game crashed before the last match, so they finished it with a save I repaired. Their reports led me to the team screen bug that 5.1 fixes and, in 6.0, the cut training title, the doubled offside graphic and the cut-off graphics in Inazuma Eleven 2. They've since finished the main story of Inazuma Eleven 2 (Blizzard) too, on 6.0 with the Japanese voices, with the base game and the update both patched on Route 1, and are on its postgame.
 
 Apart from the runs above, version 5 is tested on Azahar only, and I played only as far as my saves reach. There I started its final files on every route with both English and Japanese voices, apart from Route 3's base packs. On a real 3DS, Route 3 needs the base pack (see the [install guide](INSTALL.md#route-3-luma-pack)).
 
@@ -68,7 +68,7 @@ If you try it on a console, please tell me which route you used, your 3DS model,
 
 If you hit a crash, garbled text or a line that doesn't fit its box, I'd like to hear about it. A screenshot and where in the game it happened is plenty.
 
-## Please check these if you get there
+## <a name="please-check-these-if-you-get-there"></a>Screens that still need checking
 
 I don't have saves that far in or a second console, so I haven't seen these. If you get there, please tell me how they look:
 
@@ -78,22 +78,22 @@ I don't have saves that far in or a second console, so I haven't seen these. If 
 - New in 6.1: Inazuma Eleven 1's credits with the Japanese voices. The voice cast should be in English letters, with nothing cut off or overlapping.
 - New in 6.1: Inazuma Eleven 3's card question ("row 2, column C"). It should name a different column from time to time, and the right one.
 - New in 6.1: in Inazuma Eleven 2, scouting hints that mention Shopping Alley. Check that the player is really there.
-- New in 6.0: in a match in Inazuma Eleven 1 or 3 (including Ogre), watch the pictures for offside, a foul, and the win, lose or draw at the end. You should only see the English one. I've seen the foul picture in all three games, the win in Inazuma Eleven 1 and the loss in Ogre, but not the offside picture in full or a draw.
+- New in 6.0: in a match in Inazuma Eleven 1 or 3 (including Ogre), watch the graphics for offside, a foul, and the win, lose or draw at the end. You should only see the English one. I've seen the foul graphic in all three games, the win in Inazuma Eleven 1 and the loss in Ogre, but not the offside graphic in full or a draw.
 - New in 6.0: when a character tells you to open a menu or go somewhere, check that the menu is really there and the place is the right one. These lines were checked against the Japanese text and most of the menus, but I haven't seen them come up in play.
 - New in 6.0: in Inazuma Eleven 2, ask around for players to scout and check that the place named is the right one. There are hundreds of these lines, so I haven't seen them all.
 - New in 6.0: movie subtitles, mostly Inazuma Eleven 3's cutscenes with the Japanese voices. Each line should come up as it's spoken.
 - New in 6.0: menu pop-ups such as the player trading messages and Inazuma Eleven 3's password quiz. No sentence should stop halfway or break inside a word.
 - New in 6.0: if you ever get a save-data error message, or the SD card "data corrupted" box (English since 5), it should be in English. Please don't try to cause one with a save you care about.
-- New in 6.0: in Inazuma Eleven 3 (Spark, Bomber or Ogre), the line-up before a match, the recruit result and Connection Map cards, the tournament bracket, the Training Facility descriptions and the Move Binder. Names should stay inside their nameplates and nothing should be drawn twice. I've seen most of these in Ogre on Azahar (the recruit cards on a late test version), but not the longest names on the Connection Map or the pictures after winning a tournament.
+- New in 6.0: in Inazuma Eleven 3 (Spark, Bomber or Ogre), the line-up before a match, the recruit result and Connection Map cards, the tournament bracket, the Training Facility descriptions and the Move Binder. Names should stay inside their nameplates and nothing should be drawn twice. I've seen most of these in Ogre on Azahar (the recruit cards on a late test version), but not the longest names on the Connection Map or the graphics after winning a tournament.
 - New in 6.0: in Inazuma Eleven 2 and 3, the list of manuals under Special Moves. Nothing should follow the number you own; there used to be a small Japanese mark. I've seen it gone in Inazuma Eleven 2's manuals and in the item and equipment lists, but not yet in Inazuma Eleven 3's manuals.
-- New in 6.0: in Inazuma Eleven 1, the newspaper in the story, and the "Extra Time", "Offside" and "Defence" pictures in matches. They should use British wording and sit where the old ones did. I've checked the pictures themselves. In play I've only caught the first letter of "Offside".
+- New in 6.0: in Inazuma Eleven 1, the newspaper in the story, and the "Extra Time", "Offside" and "Defence" graphics in matches. They should use British wording and sit where the old ones did. I've checked the graphics themselves. In play I've only caught the first letter of "Offside".
 - New in 6.0: in Inazuma Eleven 2, a short team name followed by "& co." in a street battle should have one normal space before the "&". I've seen it look right in Inazuma Eleven 1. On the Connection Map, the message for a player who's already being scouted should show both of its lines whole.
 - New in 6.0: player profiles in all three games, and in Inazuma Eleven 3 the characters who explain the labels on special moves, including "Power Punch". The text should stay inside its box. I've seen 78 profiles across the three games on Azahar and they all fit, but not the special move labels.
 - Since 5.1: in Inazuma Eleven 1, after the start of chapter 4, swap a player on the team screen and look through Friends. Nobody should be missing, and nobody should be listed twice. I've seen that work on Azahar, and on my original 3DS with the English-voice Route 2 update, both with a test save rather than normal play. If you lost a player on an older version, they won't come back.
 - Since 5.1: the player names on the shop's top screen in Inazuma Eleven 3 with a large team, when the list fills two columns. I've only seen one column.
 - New in 5: quit a game back to the collection menu, in each of the three games. The loading logo should be English. I've seen it on Azahar and on my original 3DS.
 - New in 5: in Inazuma Eleven 2, win a scouting battle and let the new player join. The "Add a player" popup should read "Add the new team member.", its OK button should sit tight, and the game should carry on. I've seen this once on a real 3DS; I'd like to know about other saves and the Japanese-voice and Luma files.
-- New in 5: Yes, No and OK buttons in boxes: the shops, "Learn this move?" in Inazuma Eleven 2, the Help pictures called Trade complete, "Loading complete" and "Save complete". The letters should sit together, with no wide gap like "N o" or "O K".
+- New in 5: Yes, No and OK buttons in boxes: the shops, "Learn this move?" in Inazuma Eleven 2, the Help images called Trade complete, "Loading complete" and "Save complete". The letters should sit together, with no wide gap like "N o" or "O K".
 - New in 5: the Items screen in Inazuma Eleven 1 and 2, in the four-player view with long names such as Samantha Moonlight or Charlie Boardfield. Every letter should show in both columns, and each name should sit in the middle of its bar.
 - New in 5: Inazuma Eleven 1's scout message after a StreetPass and the blog's new player and item posts in all three games. The name should be on its own line, and the post titles should say "Connect Mode".
 - New in 5: Inazuma Eleven 1's local wireless, the You and Partner team cards. The team name should read "Raimon" as one word, centred like You and Partner. This needs a second console.
@@ -144,17 +144,17 @@ I don't have saves that far in or a second console, so I haven't seen these. If 
 - A real 3DS with the voices nobody has reported on yet: Route 2 with Japanese voices, or Route 3 with English voices. Whether all three games start and play.
 - On any route, on a real 3DS: the team names and Objective line before an Inazuma Eleven 2 match.
 
-## <a name="known-problems"></a>What to expect
+## <a name="what-to-expect"></a><a name="known-problems"></a>Known issues
 
 - A few words in the small font still have a slightly loose gap between two letters. That includes some Special Move, item and player profile descriptions.
-- A few Yes, No and OK buttons may still have a wide gap in the middle. I fixed every one I could find, but some sit on screens that need a second console or a late save, and a few help pictures I left alone.
+- A few Yes, No and OK buttons may still have a wide gap in the middle. I fixed every one I could find, but some sit on screens that need a second console or a late save, and a few help images I left alone.
 - In Inazuma Eleven 2's blog, a player's name or nickname can have a wide gap before a "k", as in Shopkeeper or Bookworm.
 - Some long special-move names on the bonus screen after a match are squeezed to fit their bar. I've seen that in Inazuma Eleven 1 and 2.
 - With the Japanese voices, Inazuma Eleven 3's staff names are still in Japanese in the credits. With the English voices they're in English.
 - With the Japanese voices, some Inazuma Eleven 1 cutscene subtitles can still come a little early or late.
 - With the Japanese voices, a short speech near the start of one Inazuma Eleven 3 cutscene has no subtitle (two lines that the English-voice version shows).
 - The captions in Inazuma Eleven 3's promo videos (the ones in the bonus menu) are part of the video and are still Japanese.
-- Some Inazuma Eleven 2 pictures and messages on the local wireless and StreetPass screens may still be Japanese. I've seen the ones a single console reaches (team name and emblem, Organise team, and the StreetPass sign-up question) and they're in English. The rest need a second console, so I haven't seen them.
+- Some Inazuma Eleven 2 graphics and messages on the local wireless and StreetPass screens may still be Japanese. I've seen the ones a single console reaches (team name and emblem, Organise team, and the StreetPass sign-up question) and they're in English. The rest need a second console, so I haven't seen them.
 - On Inazuma Eleven 2's "Organise team" screen, very long player names are still shortened, though far fewer than before.
 - A couple of the song cards in Inazuma Eleven 1's museum still have a faint smudge.
 

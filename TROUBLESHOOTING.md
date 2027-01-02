@@ -2,7 +2,7 @@
 
 Back to the [front page](README.md) or the [install guide](INSTALL.md).
 
-## If it doesn't work
+## <a name="if-it-doesnt-work"></a>Common problems
 
 The first five are about Route 1, patching your dump.
 
